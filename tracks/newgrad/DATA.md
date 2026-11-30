@@ -2,41 +2,47 @@
 
 > 🔙 [Back to All New Grad Roles](../../NEWGRAD.md)
 
-Total Listings: **75**
+Total Listings: **74**
 
 | Company | Role | Location | Age |
 | --- | --- | --- | --- |
-| Booz Allen | [Junior Data Scientist](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120?utm_source=Simplify&ref=Simplify) | San Diego, CA | 1d |
-| neurohire.ai | [Data Engineer (Master's)](https://go.vansh.nyc/1Lz?utm_source=github-vansh-ouckah) | Remote, Canada | 1d |
-| Hitachi | [Junior Condition Monitoring & Analytics Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HRERSU-London-Ludgate/Junior-Condition-Monitoring---Analytics-Engineer---12-month-FTC_R0141538?utm_source=Simplify&ref=Simplify) | London, UK | 3d |
-| Booz Allen Hamilton | [Data Scientist, Junior](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0251120?s=gh-new-grad-software-engineering-jobs-2027) | San Diego, CA | 4d |
-| ManTech | [Junior Data Analyst](https://mantech.avature.net/en_US/careers/JobDetail/67285?utm_source=Simplify&ref=Simplify) | Ashburn, VA | 4d |
-| ManTech | [Junior Data Analyst 🇺🇸](https://go.vansh.nyc/1JG?utm_source=github-vansh-ouckah) | Ashburn, VA | 4d |
-| Philips | [New Grad 2027: AI & Analytics Associate](https://go.vansh.nyc/1HL?utm_source=github-vansh-ouckah) | Nashville, TN | 5d |
-| Aon | [New Grad 2027: Health Analytics Specialist](https://go.vansh.nyc/1GK?utm_source=github-vansh-ouckah) | Chicago, IL, Atlanta, GA | 6d |
-| Aon | [Early Careers Health Analytics Specialist](https://jobs.aon.com/jobs/113794?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL Atlanta, GA | 6d |
+| Fifth Third Bank | [Data Scientist New Grad - Decision Sciences Group](https://fifththird.wd5.myworkdayjobs.com/en-US/53careers/job/Cincinnati-OH/Data-Scientist--Decision-Sciences-Group--Graduate-Program-_R75599?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 0d |
+
+<!-- DerexXD 0d divider -->
+
+| Company | Role | Location | Age |
+| --- | --- | --- | --- |
+| Booz Allen | [Junior Data Scientist](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120?utm_source=Simplify&ref=Simplify) | San Diego, CA | 2d |
+| neurohire.ai | [Data Engineer (Master's)](https://go.vansh.nyc/1Lz?utm_source=github-vansh-ouckah) | Remote, Canada | 2d |
+| Hitachi | [Junior Condition Monitoring & Analytics Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/HRERSU-London-Ludgate/Junior-Condition-Monitoring---Analytics-Engineer---12-month-FTC_R0141538?utm_source=Simplify&ref=Simplify) | London, UK | 4d |
+| Booz Allen Hamilton | [Data Scientist, Junior](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0251120?s=gh-new-grad-software-engineering-jobs-2027) | San Diego, CA | 5d |
+| Philips | [New Grad 2027: AI & Analytics Associate](https://go.vansh.nyc/1HL?utm_source=github-vansh-ouckah) | Nashville, TN | 6d |
+| Aon | [New Grad 2027: Health Analytics Specialist](https://go.vansh.nyc/1GK?utm_source=github-vansh-ouckah) | Chicago, IL, Atlanta, GA | 7d |
+| Aon | [Early Careers Health Analytics Specialist](https://jobs.aon.com/jobs/113794?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL Atlanta, GA | 7d |
+| LabCorp | [RCM Data Analyst I - Hybrid](https://zapply.jobs/l/d/workday-labcorp-external-2638586?s=gh-new-grad-software-engineering-jobs-2027) | Burlington NC | 7d |
+| LabCorp | [RCM Data Analyst I - Hybrid](https://zapply.jobs/l/d/workday-labcorp-external-2639189?s=gh-new-grad-software-engineering-jobs-2027) | Burlington NC | 7d |
 | The Travelers Companies | [Data Engineer I (AWS, Python, GenAI)](https://zapply.jobs/l/d/workday-travelers-external-R-53217?s=gh-new-grad-software-engineering-jobs-2027) | CT Hartford | 7d |
-| Daikin Comfort | [Data Engineer 1](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532&utm_source=Simplify&ref=Simplify) | Waller, TX | 9d |
-| Further | [Analytics Developer New Grad](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002?utm_source=Simplify&ref=Simplify) | Cleveland, OH | 9d |
-| Honeywell Aerospace | [New Grad 2027: Information Systems & Data Science 🇺🇸](https://go.vansh.nyc/1Ed?utm_source=github-vansh-ouckah) | Remote | 9d |
-| Specialized | [Early Career Data Engineer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Data-Engineer_R0012117?utm_source=Simplify&ref=Simplify) | Morgan Hill, CA | 10d |
-| Zotec Partners | [Security Platform Engineer I – Splunk, Analytics & Automation](https://go.vansh.nyc/1G4?utm_source=github-vansh-ouckah) | Carmel, IN | 10d |
-| Blue Cross Blue Shield of Michigan | [Data Science Analyst I](https://go.vansh.nyc/1DR?utm_source=github-vansh-ouckah) | Detroit, MI | 11d |
-| BIS Safety Software | [Junior Data Analyst](https://go.vansh.nyc/1BF?utm_source=github-vansh-ouckah) | Sherwood Park, Canada | 12d |
-| BIS Safety Software | [Junior Data Analyst](https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b/apply?utm_source=Simplify&ref=Simplify) | Sherwood Park, AB, Canada | 12d |
-| Booz Allen Hamilton | [New Grad 2027: Data Scientist 🛂](https://go.vansh.nyc/1M7?utm_source=github-vansh-ouckah) | Washington, DC | 12d |
-| Roblox | [Data Scientist – PhD Early Career - Safety 🎓](https://careers.roblox.com/jobs/8384186?gh_jid=8384186&utm_source=Simplify&ref=Simplify) | San Mateo, CA | 13d |
-| UTHealth Houston | [Clinical Business Intelligence Analyst](https://go.vansh.nyc/1zn?utm_source=github-vansh-ouckah) | San Antonio, TX | 15d |
-| Adobe | [Data Scientist New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462?utm_source=Simplify&ref=Simplify) | San Jose, CA | 18d |
-| MITRE | [Associate Data Scientist 🇺🇸](https://go.vansh.nyc/1w6?utm_source=github-vansh-ouckah) | Clarksburg, WV | 18d |
-| Amentum | [Junior Data Engineer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096?utm_source=Simplify&ref=Simplify) | Springfield, VA | 19d |
-| Coreintels | [New Grad: Data Analyst](https://go.vansh.nyc/1rr?utm_source=github-vansh-ouckah) | Remote | 19d |
-| Tidal Wave Auto Spa | [Junior Data Analyst](https://tidalwaveautospa.wd1.myworkdayjobs.com/TWAS/job/Thomaston-GA/Junior-Data-Analyst_R11470?utm_source=Simplify&ref=Simplify) | Birmingham, AL Peachtree Corners, GA Thomaston, GA | 19d |
-| National Grid | [New Grad 2027: Associate Data Analyst, Electric Projects Estimating](https://go.vansh.nyc/1rO?utm_source=github-vansh-ouckah) | Waltham, MA | 20d |
-| Vancouver Coastal Health | [Junior Business Advisor - Data & Analytics](https://careers-vch.icims.com/jobs/170905/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 24d |
-| TikTok | [New Grad 2027: Data Engineer, Monetization Data](https://go.vansh.nyc/160?utm_source=github-vansh-ouckah) | San Jose, CA | 28d |
-| TikTok | [New Grad 2027: Big Data Engineer, TikTok Recommendation Architecture](https://go.vansh.nyc/17m?utm_source=github-vansh-ouckah) | San Jose, CA | 28d |
-| TikTok | [New Grad 2027: Data Engineer, Data Platform - Global Live](https://go.vansh.nyc/174?utm_source=github-vansh-ouckah) | San Jose, CA | 28d |
+| Daikin Comfort | [Data Engineer 1](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8d9f2-0ee7-4ce3-b41e-34a935f42532&utm_source=Simplify&ref=Simplify) | Waller, TX | 10d |
+| Further | [Analytics Developer New Grad](https://job-boards.greenhouse.io/furtherearlycareer/jobs/8932692002?utm_source=Simplify&ref=Simplify) | Cleveland, OH | 10d |
+| Honeywell Aerospace | [New Grad 2027: Information Systems & Data Science 🇺🇸](https://go.vansh.nyc/1Ed?utm_source=github-vansh-ouckah) | Remote | 10d |
+| Specialized | [Early Career Data Engineer](https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site/job/United-States-CA-Morgan-Hill-Office/Early-Career-Data-Engineer_R0012117?utm_source=Simplify&ref=Simplify) | Morgan Hill, CA | 11d |
+| Zotec Partners | [Security Platform Engineer I – Splunk, Analytics & Automation](https://go.vansh.nyc/1G4?utm_source=github-vansh-ouckah) | Carmel, IN | 11d |
+| Blue Cross Blue Shield of Michigan | [Data Science Analyst I](https://go.vansh.nyc/1DR?utm_source=github-vansh-ouckah) | Detroit, MI | 12d |
+| BIS Safety Software | [Junior Data Analyst](https://jobs.lever.co/bis/ce37713b-9922-4a73-999a-f0b8e544540b/apply?utm_source=Simplify&ref=Simplify) | Sherwood Park, AB, Canada | 13d |
+| BIS Safety Software | [Junior Data Analyst](https://go.vansh.nyc/1BF?utm_source=github-vansh-ouckah) | Sherwood Park, Canada | 13d |
+| Booz Allen Hamilton | [New Grad 2027: Data Scientist 🛂](https://go.vansh.nyc/1M7?utm_source=github-vansh-ouckah) | Washington, DC | 13d |
+| Roblox | [Data Scientist – PhD Early Career - Safety 🎓](https://careers.roblox.com/jobs/8384186?gh_jid=8384186&utm_source=Simplify&ref=Simplify) | San Mateo, CA | 14d |
+| UTHealth Houston | [Clinical Business Intelligence Analyst](https://go.vansh.nyc/1zn?utm_source=github-vansh-ouckah) | San Antonio, TX | 16d |
+| Adobe | [Data Scientist New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462?utm_source=Simplify&ref=Simplify) | San Jose, CA | 19d |
+| MITRE | [Associate Data Scientist 🇺🇸](https://go.vansh.nyc/1w6?utm_source=github-vansh-ouckah) | Clarksburg, WV | 19d |
+| Amentum | [Junior Data Engineer](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-VA-Springfield/Jr-Data-Engineer_R0175096?utm_source=Simplify&ref=Simplify) | Springfield, VA | 20d |
+| Coreintels | [New Grad: Data Analyst](https://go.vansh.nyc/1rr?utm_source=github-vansh-ouckah) | Remote | 20d |
+| Tidal Wave Auto Spa | [Junior Data Analyst](https://tidalwaveautospa.wd1.myworkdayjobs.com/TWAS/job/Thomaston-GA/Junior-Data-Analyst_R11470?utm_source=Simplify&ref=Simplify) | Birmingham, AL Peachtree Corners, GA Thomaston, GA | 20d |
+| National Grid | [New Grad 2027: Associate Data Analyst, Electric Projects Estimating](https://go.vansh.nyc/1rO?utm_source=github-vansh-ouckah) | Waltham, MA | 21d |
+| Vancouver Coastal Health | [Junior Business Advisor - Data & Analytics](https://careers-vch.icims.com/jobs/170905/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 25d |
+| TikTok | [New Grad 2027: Data Engineer, Monetization Data](https://go.vansh.nyc/160?utm_source=github-vansh-ouckah) | San Jose, CA | 29d |
+| TikTok | [New Grad 2027: Big Data Engineer, TikTok Recommendation Architecture](https://go.vansh.nyc/17m?utm_source=github-vansh-ouckah) | San Jose, CA | 29d |
+| TikTok | [New Grad 2027: Data Engineer, Data Platform - Global Live](https://go.vansh.nyc/174?utm_source=github-vansh-ouckah) | San Jose, CA | 29d |
 | Amazon | [Data Engineer Early Career](https://amazon.jobs/en/jobs/10559101/data-engineer-early-career-2026-can?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 1mo |
 | Amazon | [Data Engineer](https://go.vansh.nyc/Bh?utm_source=github-vansh-ouckah) | Toronto, Canada | 1mo |
 | Astera Labs | [Data Analyst New Grad](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731994005?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
@@ -50,25 +56,23 @@ Total Listings: **75**
 | MITRE | [Associate Data Scientist](https://go.vansh.nyc/1w7?utm_source=github-vansh-ouckah) | McLean, VA | 1mo |
 | Medpace | [Junior Business Intelligence Analyst](https://careers.medpace.com/jobs/13058?icims=1&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 1mo |
 | Medpace | [Junior Business Intelligence Analyst](https://careers.medpace.com/jobs/12986?icims=1&utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 1mo |
-| Pinterest | [Master's University Graduate Data Scientist 🎓](https://www.pinterestcareers.com/jobs/?gh_jid=8140389&utm_source=Simplify&ref=Simplify) | 4 locationsPalo Alto, CA Seattle, WA SF NYC | 1mo |
-| Pinterest | [Master's University Graduate Data Scientist](https://go.vansh.nyc/1tZ?utm_source=github-vansh-ouckah) | Palo Alto, CA, Seattle, WA, San Francisco, CA, New York, NY | 1mo |
 | Thorlabs | [Data Analyst 1](https://go.vansh.nyc/AO?utm_source=github-vansh-ouckah) | Newton, NJ | 1mo |
 | Veeva Systems | [New Grad 2027: Data Analyst, Marketing Analytics](https://go.vansh.nyc/Ua?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Atlassian | [New Grad 2027: Data Scientist (Master's)](https://go.vansh.nyc/1tY?utm_source=github-vansh-ouckah) | Seattle, WA | 2mo |
 | Frontier Technology | [Early Career Associate Data Scientist](https://careers-ftidefense.icims.com/jobs/7093/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Norfolk, VA | 2mo |
 | ID.me | [Data Scientist New Grad 🎓](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986505003?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2mo |
-| Johns Hopkins Applied Physics Laboratory | [Sensor Systems/Data Analytics New Grad](https://careers.jhuapl.edu/jobs/59770?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 2mo |
-| Johns Hopkins Applied Physics Laboratory | [Data Analyst New Grad - Engagement Optimization](https://careers.jhuapl.edu/jobs/59507?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 2mo |
 | Johns Hopkins Applied Physics Laboratory | [Data Scientist New Grad - Computer Scientist - Decision Systems 🎓](https://careers.jhuapl.edu/jobs/59918?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 2mo |
 | Kearney and Co. | [Data Analyst 🇺🇸](https://go.vansh.nyc/1ug?utm_source=github-vansh-ouckah) | Alexandria, VA | 2mo |
+| Pinterest | [Master's University Graduate Data Scientist](https://go.vansh.nyc/1tZ?utm_source=github-vansh-ouckah) | Palo Alto, CA, Seattle, WA, San Francisco, CA, New York, NY | 2mo |
 | Recidiviz | [Data Analyst](https://go.vansh.nyc/Ik?utm_source=github-vansh-ouckah) | Remote | 2mo |
 | THG Ingenuity | [Graduate / Junior Data Scientist](https://job-boards.eu.greenhouse.io/thgingenuity/jobs/4975587101?utm_source=Simplify&ref=Simplify) | Manchester, UK | 2mo |
 | Texas Instruments | [Data Engineer, Career Accelerator Program](https://go.vansh.nyc/KQ?utm_source=github-vansh-ouckah) | Richardson, TX | 2mo |
 | WTW | [Data Scientist New Grad - Insurance Consulting](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202605389?utm_source=Simplify&ref=Simplify) | London, UK Reigate, UK | 2mo |
 | Global Lending Services | [New Grad 2027: Data Scientist](https://go.vansh.nyc/Px?utm_source=github-vansh-ouckah) | Greenville, SC | 3mo |
-| Johns Hopkins Applied Physics Laboratory | [Software Engineering/ML/Data Scientist New Grad - Intelligence Systems 🎓](https://careers.jhuapl.edu/jobs/59654?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
+| Johns Hopkins Applied Physics Laboratory | [Data Analyst New Grad - Engagement Optimization](https://careers.jhuapl.edu/jobs/59507?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
+| Johns Hopkins Applied Physics Laboratory | [Sensor Systems/Data Analytics New Grad](https://careers.jhuapl.edu/jobs/59770?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
 | Johns Hopkins Applied Physics Laboratory | [Data Scientist/Engineer New Grad - Analytic Capabilities 🎓](https://careers.jhuapl.edu/jobs/59818?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
-| KBR | [Junior Data Engineer](https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Chantilly-Virginia/Data-Engineer--JR_R2128783?utm_source=Simplify&ref=Simplify) | Chantilly, VA | 3mo |
+| Johns Hopkins Applied Physics Laboratory | [Software Engineering/ML/Data Scientist New Grad - Intelligence Systems 🎓](https://careers.jhuapl.edu/jobs/59654?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
 | LPL Financial Holdings | [Data Engineering New Grad](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad---2027---Data-Engineering_R-052493-1?utm_source=Simplify&ref=Simplify) | Austin, TX Fort Mill, SC Charlotte, NC | 3mo |
 | Procter & Gamble | [New Grad 2027: Data Science (Master's)](https://go.vansh.nyc/Pj?utm_source=github-vansh-ouckah) | Cincinnati, OH | 3mo |
 | Smarter Agent | [Junior Data Engineer - Multiple Teams](https://jobs.smartrecruiters.com/SmarterAgent/743999706496509?utm_source=Simplify&ref=Simplify) | Collingswood, NJ | 3mo |
