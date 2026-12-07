@@ -2,297 +2,310 @@
 
 > 🔙 [Back to All Internships](../../README.md)
 
-Total Listings: **484**
+Total Listings: **494**
 
 | Company | Role | Location | Age |
 | --- | --- | --- | --- |
-| Kawartha Dairy | [Sales Analytics Student Intern - Sales Strategy & Business Analytics](https://kawartha.bamboohr.com/careers/694/?utm_source=Simplify&ref=Simplify) | Kawartha Lakes, ON, Canada | 1d |
-| North Carolina's Electric Cooperatives | [Data Analyst Intern](https://go.vansh.nyc/1T6?utm_source=github-vansh-ouckah) | Raleigh, NC | 1d |
-| Arkansas Blue Cross | [Data Engineer Intern](https://go.vansh.nyc/1Sk?utm_source=github-vansh-ouckah) | Little Rock, AR | 2d |
+| ASML | [Internship/Co-op: Data Engineer](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360239?s=gh-internships-2027) | San Diego, CA, USA | 0d |
+| Bristol Myers Squibb | [Summer Intern, Data Science – Pharmacometric Programming](https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609303?s=gh-internships-2027) | Cambridge Crossing MA US | 0d |
+| iCapital Network | [Data Governance, Engineering and Analytics Intern](https://go.vansh.nyc/1U3?utm_source=github-vansh-ouckah) | New York, NY | 0d |
+| iCapital Network | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958773002?s=gh-internships-2027) | New York, New York, United States | 0d |
+
+<!-- DerexXD 0d divider -->
+
+| Company | Role | Location | Age |
+| --- | --- | --- | --- |
+| RTX | [Engine Diagnostics Analytics and Data Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654?utm_source=Simplify&ref=Simplify) | Connecticut East Hartford, CT | 1d |
+| RTX | [Statistics & Data Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089?s=gh-internships-2027) | CT-EAST HARTFORD-ETC | 1d |
+| RTX | [Statistics & Data Analytics Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089?utm_source=Simplify&ref=Simplify) | East Hartford, CT | 1d |
+| Solventum | [Data Science Intern](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929?utm_source=Simplify&ref=Simplify) | Eagan, MN | 1d |
 | Baxter | [Associate Data Scientist Co-op](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Skaneateles-NY/Associate-Software-Engineer-Co-op_JR-207560-1) | Skaneateles, NY | 2d |
-| Baxter International | [Associate Data Scientist Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560?s=gh-internships-2027) | Skaneateles, NY | 2d |
-| Bloom Energy | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25614?s=gh-internships-2027) | San Jose, California | 2d |
-| CoStar Group | [Data Science Intern](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1?utm_source=Simplify&ref=Simplify) | Richmond, VA | 2d |
-| Ekimetrics | [Data Science & Marketing Effectiveness Intern - 6 Months](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply?utm_source=Simplify&ref=Simplify) | London, UK | 2d |
-| First Financial Bank | [Advanced Analytics & Product Delivery Intern](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 2d |
-| Honeywell | [Full Stack Data Engineer (Masters Coop)](https://zapply.jobs/l/d/oracle-honeywell-159301?s=gh-new-grad-software-engineering-jobs-2027) | Atlanta, GA, United States | 2d |
-| Honeywell | [Data Science Engineer (PhD Coop)](https://zapply.jobs/l/d/oracle-honeywell-159328?s=gh-internships-2027) | Atlanta, GA, United States | 2d |
 | JLL | [Data Analytics Summer 2027 Internship - Atlanta, GA](https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549413?s=gh-internships-2027) | Atlanta, GA | 2d |
-| Jones Lang LaSalle | [Data Analytics Intern](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 2d |
+| Kawartha Dairy | [Sales Analytics Student Intern - Sales Strategy & Business Analytics](https://kawartha.bamboohr.com/careers/694/?utm_source=Simplify&ref=Simplify) | Kawartha Lakes, ON, Canada | 2d |
 | Marmon | [Data Scientist Intern](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Hartselle-AL/Data-Scientist-Intern_JR0000047387) | Hartselle, AL | 2d |
 | Marmon | [Data Science and Business Analytics Intern](https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415) | Manchester, NH | 2d |
-| Parsons | [Data Science Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304?utm_source=Simplify&ref=Simplify) | Huntsville, AL | 2d |
-| Reyes Coca-Cola | [Data Science Internship](https://careers-reyescocacola.icims.com/jobs/42963/job) | Irvine, CA | 2d |
+| North Carolina's Electric Cooperatives | [Data Analyst Intern](https://go.vansh.nyc/1T6?utm_source=github-vansh-ouckah) | Raleigh, NC | 2d |
 | Reyes Coca-Cola | [Data Science Internship](https://careers-reyescocacola.icims.com/jobs/42962/job) | Niles, IL | 2d |
-| Reyes Coca-Cola Bottling | [Data Science Intern 🛂](https://go.vansh.nyc/1Tf?utm_source=github-vansh-ouckah) | Irvine, CA | 2d |
-| Stanley Black & Decker | [Intern, Data Analyst & BI, Summer 2027](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052481?s=gh-internships-2027) | Towson, MD, United States | 2d |
-| Starkey | [Systems Engineering Intern – Data Analytics](https://recruiting2.ultipro.com/sta1003stark/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=00064537-7097-40b8-99bd-7e2aac58b816&utm_source=Simplify&ref=Simplify) | Eden Prairie, MN | 2d |
-| Tactile Medical | [Data Analytics Intern - Enablement](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 2d |
-| USAFacts | [Graduate Research and Data Analyst Intern 🎓](https://job-boards.greenhouse.io/usafacts/jobs/4532708009?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 2d |
-| Xometry | [Marketing Analytics Intern](https://job-boards.greenhouse.io/xometry/jobs/5317432007?utm_source=Simplify&ref=Simplify) | Lexington, KY North Bethesda, MD | 2d |
-| Xometry | [Marketing Analytics Intern](https://zapply.jobs/l/d/greenhouse-xometry-5317432007?s=gh-internships-2027) | North Bethesda, MD | 2d |
-| Arch Capital Group | [Data and Analytics Intern](https://zapply.jobs/l/d/workday-archgroup-careers-R26_845?s=gh-internships-2027) | Farmington, CT United States of... | 3d |
+| Reyes Coca-Cola | [Data Science Internship](https://careers-reyescocacola.icims.com/jobs/42963/job) | Irvine, CA | 2d |
+| Arkansas Blue Cross | [Data Engineer Intern](https://go.vansh.nyc/1Sk?utm_source=github-vansh-ouckah) | Little Rock, AR | 3d |
 | Arkansas Blue Cross | [Data Engineer Intern](https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896) | Little Rock, AR | 3d |
-| Blue Cross Blue Shield of Massachusetts | [Healthcare Data Analytics & Cost Reporting Intern](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112?utm_source=Simplify&ref=Simplify) | Hingham, MA | 3d |
-| CME Group | [Data & Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35094?s=gh-internships-2027) | Chicago | 3d |
-| CME Group | [Data & Analytics Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094?utm_source=Simplify&ref=Simplify) | Chicago, IL | 3d |
-| CrowdStrike | [Sales Data Analytics Explorer Intern](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30801?s=gh-internships-2027) | Sunnyvale, CA | 3d |
-| General Dynamics Information Technology | [Technical Writer / Data Analytics Analyst Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170?utm_source=Simplify&ref=Simplify) | Bossier City, LA | 3d |
-| Graco | [Environment, Health and Safety (EHS) Data Analytics Intern](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023530?s=gh-internships-2027) | Dayton, Minnesota, USA | 3d |
+| Baxter International | [Associate Data Scientist Co-op](https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560?s=gh-internships-2027) | Skaneateles, NY | 3d |
+| Bloom Energy | [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25614?s=gh-internships-2027) | San Jose, California | 3d |
+| Ekimetrics | [Data Science & Marketing Effectiveness Intern - 6 Months](https://jobs.lever.co/ekimetrics/f7aff57b-db01-4101-8c13-354cb17def1b/apply?utm_source=Simplify&ref=Simplify) | London, UK | 3d |
+| First Financial Bank | [Advanced Analytics & Product Delivery Intern](https://bankatfirst.wd1.myworkdayjobs.com/ffb/job/OH---Cincinnati---Pictoria-Dr/Intern--Advance-Analytics---Product-Delivery_R9461?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 3d |
 | Graco | [Environment - Health and Safety - EHS Data Analytics Intern](https://graco.wd501.myworkdayjobs.com/en-US/graco_careers/job/Dayton-Minnesota-USA-French-Lake/Environment--Health-and-Safety--EHS--Data-Analytics-Intern_R0023530) | Dayton, MN | 3d |
-| JPMorgan Chase | [2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210774454?s=gh-internships-2027) | Columbus, OH, United States | 3d |
+| Honeywell | [Data Science Engineer (PhD Coop)](https://zapply.jobs/l/d/oracle-honeywell-159328?s=gh-internships-2027) | Atlanta, GA, United States | 3d |
+| Honeywell | [Full Stack Data Engineer (Masters Coop)](https://zapply.jobs/l/d/oracle-honeywell-159301?s=gh-internships-2027) | Atlanta, GA, United States | 3d |
+| Jones Lang LaSalle | [Data Analytics Intern](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Atlanta-GA/Data-Analytics-Summer-2027-Internship---Atlanta--GA_REQ549413?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 3d |
 | McGough Construction | [Internship - Data Science Intern](https://mcgough.wd504.myworkdayjobs.com/en-US/mcgoughglobalcareers/job/NC-Raleigh/Intern_JR132) | Raleigh, NC | 3d |
 | Motorola Solutions | [Data Scientist Intern - Summer 2027 Internship Program](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) | Schaumburg, IL | 3d |
-| Motorola Solutions | [Data Scientist Intern (Summer 2027 Internship Program)](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71024?s=gh-internships-2027) | Schaumburg, IL | 3d |
-| Oshkosh Corporation | [Supply Chain Data Analytics Intern (Year Round)](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-internships-2027) | Greenville, Wisconsin, United... | 3d |
-| Reyes Coca-Cola | [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Niles, IL | 3d |
-| Reyes Coca-Cola | [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Irvine, CA | 3d |
+| Parsons | [Data Science Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---AL-Huntsville/Data-Science-Intern--Summer-2027-_R189304?utm_source=Simplify&ref=Simplify) | Huntsville, AL | 3d |
+| Reyes Coca-Cola Bottling | [Data Science Intern 🛂](https://go.vansh.nyc/1Tf?utm_source=github-vansh-ouckah) | Irvine, CA | 3d |
 | Rivian | [Data Engineering Intern - AI & Analytics - May/June - December 2027](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) | Palo Alto, CA +1 | 3d |
-| Shamrock Foods Company | [Data Science Intern - Workforce Intelligence](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df&utm_source=Simplify&ref=Simplify) | Phoenix, AZ | 3d |
+| Stanley Black & Decker | [Intern, Data Analyst & BI, Summer 2027](https://zapply.jobs/l/d/workday-sbdinc-stanley-black-decker-career-site-REQ-1000052481?s=gh-internships-2027) | Towson, MD, United States | 3d |
 | T-Mobile | [Summer 2027 Data Science Internship](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028) | Frisco, TX +1 | 3d |
-| The Andersons | [Data Analytics Intern - Information Services](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474?utm_source=Simplify&ref=Simplify) | Maumee, OH | 3d |
-| AbbVie | [2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications](https://zapply.jobs/l/d/sr-AbbVie-3743990017189496?s=gh-internships-2027) | North Chicago, IL | 4d |
-| Atlassian | [Financial Data Analyst Intern](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?utm_source=Simplify&ref=Simplify) | SF | 4d |
+| Tactile Medical | [Data Analytics Intern - Enablement](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 3d |
+| USAFacts | [Graduate Research and Data Analyst Intern 🎓](https://job-boards.greenhouse.io/usafacts/jobs/4532708009?utm_source=Simplify&ref=Simplify) | Bellevue, WA | 3d |
+| Xometry | [Marketing Analytics Intern](https://zapply.jobs/l/d/greenhouse-xometry-5317432007?s=gh-internships-2027) | North Bethesda, MD | 3d |
+| Xometry | [Marketing Analytics Intern](https://job-boards.greenhouse.io/xometry/jobs/5317432007?utm_source=Simplify&ref=Simplify) | Lexington, KY North Bethesda, MD | 3d |
+| Arch Capital Group | [Data and Analytics Intern](https://zapply.jobs/l/d/workday-archgroup-careers-R26_845?s=gh-internships-2027) | Farmington, CT United States of... | 4d |
 | Berkley Insurance | [Data Science Intern](https://careers-berkley.icims.com/jobs/15835/data-science-intern/job) | Chesterfield, MO | 4d |
-| Bose | [Data Science Co-op, NLP & GenAI](https://go.vansh.nyc/1Pc?utm_source=github-vansh-ouckah) | Framingham, MA, Atlanta, GA | 4d |
+| Blue Cross Blue Shield of Massachusetts | [Healthcare Data Analytics & Cost Reporting Intern](https://bcbsma.wd5.myworkdayjobs.com/bcbsma/job/Hingham/Student-Intern--Healthcare-Data-Analytics---Cost-Reporting_R09112?utm_source=Simplify&ref=Simplify) | Hingham, MA | 4d |
+| CME Group | [Data & Analytics Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4d |
+| CME Group | [Data & Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-cmegroup-cme-careers-35094?s=gh-internships-2027) | Chicago | 4d |
+| CrowdStrike | [Sales Data Analytics Explorer Intern](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30801?s=gh-internships-2027) | Sunnyvale, CA | 4d |
 | Florida Atlantic University | [Data Analyst Internship](https://fau.wd1.myworkdayjobs.com/en-US/fau/job/Boca-Raton/Data-Analyst-Internship_REQ23060) | Boca Raton, FL | 4d |
+| General Dynamics Information Technology | [Technical Writer / Data Analytics Analyst Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170?utm_source=Simplify&ref=Simplify) | Bossier City, LA | 4d |
 | General Dynamics Mission Systems | [Data Engineering and Analytics Intern](https://careers-gdms.icims.com/jobs/78113/data-engineering-and-analytics-intern/job) | Scottsdale, AZ | 4d |
+| Graco | [Environment, Health and Safety (EHS) Data Analytics Intern](https://zapply.jobs/l/d/workday-graco-graco-careers-R0023530?s=gh-internships-2027) | Dayton, Minnesota, USA | 4d |
 | Granite Construction | [People Analytics Intern - Data Engineering](https://granite.wd1.myworkdayjobs.com/en-US/careers/job/Watsonville-California/People-Analytics-Intern--Data-Engineering-_R0000008545) | Watsonville, CA | 4d |
 | Intuitive | [Data Science & Analytics Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000164668224-data-science-analytics-engineering-intern?oga=true) | Sunnyvale, CA | 4d |
-| Intuitive | [Data Science & Analytics Engineering Intern](https://zapply.jobs/l/d/sr-Intuitive-744000164668224?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, CA | 4d |
 | Intuitive | [Product Analytics & Data Science Intern](https://jobs.smartrecruiters.com/Intuitive/744000164650119-product-analytics-data-science-intern?oga=true) | Sunnyvale, CA | 4d |
-| Moog | [Intern, IT Computer Science - Data Analytics](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-new-grad-software-engineering-jobs-2027) | Buffalo, NY | 4d |
-| RaceTrac | [Operation Data and Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 4d |
-| Red Bull | [2027 Internship, Spring - Data Analytics & CRM](https://zapply.jobs/l/d/sr-RedBull-744000164823832?s=gh-internships-2027) | Harrison, NJ | 4d |
+| JPMorgan Chase | [2027 Focused Analytics Solutions Team (FAST) Intern Associate Program – Analytics Solutions](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210774454?s=gh-internships-2027) | Columbus, OH, United States | 4d |
+| Motorola Solutions | [Data Scientist Intern (Summer 2027 Internship Program)](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71024?s=gh-internships-2027) | Schaumburg, IL | 4d |
+| Oshkosh Corporation | [Supply Chain Data Analytics Intern (Year Round)](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-internships-2027) | Greenville, Wisconsin, United... | 4d |
 | Red Bull | [2027 Internship - Spring - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000164823832-2027-internship-spring-data-analytics-crm?oga=true) | Harrison, NJ | 4d |
-| Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://zapply.jobs/l/d/ashby-rivianvw.tech-bd4056f5-e391-4d27-9314-70122a4fa34c?s=gh-new-grad-software-engineering-jobs-2027) | Palo Alto, California | 4d |
-| TRC Companies | [Data Science Intern](https://go.vansh.nyc/1P1?utm_source=github-vansh-ouckah) | Exton, PA | 4d |
+| Reyes Coca-Cola | [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Niles, IL | 4d |
+| Reyes Coca-Cola | [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Irvine, CA | 4d |
+| Shamrock Foods Company | [Data Science Intern - Workforce Intelligence](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df&utm_source=Simplify&ref=Simplify) | Phoenix, AZ | 4d |
+| T-Mobile | [Summer 2027 Data Science Internship](https://zapply.jobs/l/d/workday-tmobile-external-REQ384028?s=gh-internships-2027) | Frisco Texas | 4d |
 | Tapestry | [Data Analyst Intern](https://tapestry.wd108.myworkdayjobs.com/en-US/tapestry_careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950) | Jacksonville, FL | 4d |
-| Vibrantz Technologies | [Business Intelligence Intern](https://go.vansh.nyc/1Pb?utm_source=github-vansh-ouckah) | Houston, TX | 4d |
-| BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics & Modeling](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344?utm_source=Simplify&ref=Simplify) | NYC | 5d |
-| Bose | [Supply Chain & Data Analytics - Analyst Co-op](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29368?s=gh-internships-2027) | US, GA - Atlanta | 5d |
+| The Andersons | [Data Analytics Intern - Information Services](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474?utm_source=Simplify&ref=Simplify) | Maumee, OH | 4d |
+| AbbVie | [2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications](https://zapply.jobs/l/d/sr-AbbVie-3743990017189496?s=gh-internships-2027) | North Chicago, IL | 5d |
+| Atlassian | [Financial Data Analyst Intern](https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job?utm_source=Simplify&ref=Simplify) | SF | 5d |
+| Bose | [Data Science Co-op, NLP & GenAI](https://go.vansh.nyc/1Pc?utm_source=github-vansh-ouckah) | Framingham, MA, Atlanta, GA | 5d |
 | Breeze Airways | [Data Science Intern](https://flybreeze.wd503.myworkdayjobs.com/en-US/breeze_airways/job/Cottonwood-Heights-UT-Corporate-Headquarters/Data-Science-Intern_JR100483) | Cottonwood Heights, UT | 5d |
-| Breeze Airways | [Data Science Intern](https://go.vansh.nyc/1Or?utm_source=github-vansh-ouckah) | Cottonwood Heights, UT | 5d |
-| Centene Corporation | [Pharmacy Services Data Analytics Intern](https://go.vansh.nyc/1Oe?utm_source=github-vansh-ouckah) | United States | 5d |
-| Engelhart | [Data Engineer Intern](https://job-boards.greenhouse.io/engelhart/jobs/8430171?utm_source=Simplify&ref=Simplify) | London, UK | 5d |
 | GoFundMe | [Data Science Intern - Summer 2027](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | San Francisco, CA | 5d |
-| Intuitive | [Product Analytics & Data Science Intern](https://zapply.jobs/l/d/sr-Intuitive-744000164650119?s=gh-internships-2027) | Sunnyvale, CA | 5d |
-| Intuitive Surgical | [Product Analytics & Data Science Intern](https://jobs.smartrecruiters.com/Intuitive/744000164650119?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 5d |
-| MarshBerry | [Data Analyst Intern](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e&utm_source=Simplify&ref=Simplify) | Beachwood, OH | 5d |
-| Microsoft | [Data Science: PhD Internship Opportunities - Redmond](https://zapply.jobs/l/d/microsoft-200052449?s=gh-internships-2027) | Redmond, Washington, United States | 5d |
-| RaceTrac | [Enterprise Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 5d |
-| RaceTrac | [Data Science Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 5d |
+| Intuitive | [Data Science & Analytics Engineering Intern](https://zapply.jobs/l/d/sr-Intuitive-744000164668224?s=gh-internships-2027) | Sunnyvale, CA | 5d |
+| Moog | [Intern, IT Computer Science - Data Analytics](https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21766?s=gh-internships-2027) | Buffalo, NY | 5d |
+| RaceTrac | [Operation Data and Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Operation-Data-and-Analytics-Intern_R10021034?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 5d |
+| Red Bull | [2027 Internship, Spring - Data Analytics & CRM](https://zapply.jobs/l/d/sr-RedBull-744000164823832?s=gh-internships-2027) | Harrison, NJ | 5d |
+| Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI & Analytics (May/June - December 2027)](https://zapply.jobs/l/d/ashby-rivianvw.tech-bd4056f5-e391-4d27-9314-70122a4fa34c?s=gh-internships-2027) | Palo Alto, California | 5d |
 | SharkNinja | [Applied AI & Analytics Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA | 5d |
-| SharkNinja | [Applied AI & Analytics Intern](https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4730382006?s=gh-internships-2027) | Needham, MA, United States | 5d |
 | State of Wisconsin Investment Board | [Data Scientist Intern](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) | Madison, WI | 5d |
+| TRC Companies | [Data Science Intern](https://go.vansh.nyc/1P1?utm_source=github-vansh-ouckah) | Exton, PA | 5d |
 | Tencent | [Data Science Intern](https://tencent.wd1.myworkdayjobs.com/en-US/tencent_careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213) | Palo Alto, CA | 5d |
-| Tencent | [Data Science Intern](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108213?s=gh-internships-2027) | California-Palo Alto | 5d |
-| Visa | [Consulting & Analytics, MBA Intern - Summer 2027](https://zapply.jobs/l/d/workday-visa-visa-REF091143W?s=gh-internships-2027) | Atlanta, GA | 5d |
+| Vibrantz Technologies | [Business Intelligence Intern](https://go.vansh.nyc/1Pb?utm_source=github-vansh-ouckah) | Houston, TX | 5d |
 | W.W. Grainger | [Data Science Intern](https://jobs.grainger.com/job/LAKE-FOREST-Data-Science-Intern-(Summer-2027)-IL-60045-5202/1454939400/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Lake Forest, IL | 5d |
 | Zoox | [PhD Data Scientist Intern - Summer 2027](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) | Foster City, CA +1 | 5d |
 | Aerospace | [2027 Data Engineer Grad Intern](https://aero.wd5.myworkdayjobs.com/en-US/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) | Colorado Springs, CO | 6d |
-| Aerospace Corporation | [2027 Data Engineer Grad Intern](https://zapply.jobs/l/d/workday-aero-external-R017343?s=gh-internships-2027) | Colorado Springs, CO | 6d |
-| Bank of Montreal | [Data Science Analyst Co-op, Audit AI & Analytics](https://go.vansh.nyc/1N4?utm_source=github-vansh-ouckah) | Toronto, Canada | 6d |
-| Bank of Montreal | [Regulatory Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860?utm_source=Simplify&ref=Simplify) | Chicago, IL | 6d |
-| Bank of Montreal | [Data Analyst Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 6d |
-| Bank of Montreal | [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 6d |
-| Capital One | [Current PhD - Data Science Internship - Summer 2027](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244287?s=gh-internships-2027) | McLean, VA | 6d |
-| Capital One | [Current Master's - Data Science Internship - Summer 2027](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244285?s=gh-internships-2027) | McLean, VA | 6d |
-| Cisco | [Data Engineer I Intern](https://go.vansh.nyc/1Mm?utm_source=github-vansh-ouckah) | Research Triangle Park, NC | 6d |
+| BlackRock | [CUNY Sophomore Intern - Technology - Data Analytics & Modeling](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344?utm_source=Simplify&ref=Simplify) | NYC | 6d |
+| Bose | [Supply Chain & Data Analytics - Analyst Co-op](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29368?s=gh-internships-2027) | US, GA - Atlanta | 6d |
+| Breeze Airways | [Data Science Intern](https://go.vansh.nyc/1Or?utm_source=github-vansh-ouckah) | Cottonwood Heights, UT | 6d |
+| Centene Corporation | [Pharmacy Services Data Analytics Intern](https://go.vansh.nyc/1Oe?utm_source=github-vansh-ouckah) | United States | 6d |
 | Conning | [Investment Data Analyst Intern - Summer 2027](https://conning.wd503.myworkdayjobs.com/en-US/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136) | Hartford, CT | 6d |
+| Crane Co. | [Intern Data Analytics - IT programs](https://zapply.jobs/l/d/workday-cranecompany-careers-JR102977?s=gh-internships-2027) | Lynnwood, Washington | 6d |
 | DraftKings | [Data Engineer Intern - Summer 2027](https://draftkings.wd1.myworkdayjobs.com/en-US/campus_career_portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464) | Boston, MA | 6d |
-| KLA | [Engineering AI Analytics for Robotics Intern](https://go.vansh.nyc/1N3?utm_source=github-vansh-ouckah) | Milpitas, CA | 6d |
-| Lilly | [AI PhD Discovery Data Science Intern](https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761) | Indianapolis, IN | 6d |
+| Engelhart | [Data Engineer Intern](https://job-boards.greenhouse.io/engelhart/jobs/8430171?utm_source=Simplify&ref=Simplify) | London, UK | 6d |
+| Intuitive | [Product Analytics & Data Science Intern](https://zapply.jobs/l/d/sr-Intuitive-744000164650119?s=gh-internships-2027) | Sunnyvale, CA | 6d |
 | Lilly | [AI PhD Visual Analytics PhD Intern](https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/US-Indianapolis-IN/AI-PhD-Visual-Analytics-PhD-Intern_R-115758) | Indianapolis, IN | 6d |
-| Live Nation | [Strategy and Analytics Intern](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94525?s=gh-internships-2027) | Beverly Hills, CA, USA | 6d |
-| RaceTrac | [Payment Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 6d |
-| S&T Bank | [Analytics Intern - Consumer Banking](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802?utm_source=Simplify&ref=Simplify) | United States | 6d |
-| S&T Bank | [Analytics Intern - Commercial Banking](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801?utm_source=Simplify&ref=Simplify) | United States | 6d |
-| Sallie Mae | [Analytics Intern](https://go.vansh.nyc/1Mi?utm_source=github-vansh-ouckah) | Newark, DE | 6d |
-| Sallie Mae | [Analytics Intern](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Analytics-Summer-Intern_R26_000738?utm_source=Simplify&ref=Simplify) | Newark, DE | 6d |
-| Zoox | [PhD Data Scientist Intern \[Summer 2027\]](https://zapply.jobs/l/d/lever-zoox-1e4756a9-74a7-4406-b5d5-6c708db9d92d?s=gh-new-grad-software-engineering-jobs-2027) | Foster City, CA | 6d |
+| Lilly | [AI PhD Discovery Data Science Intern](https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/US-Indianapolis-IN/AI-PhD-Discovery-Data-Science-Intern-_R-115761) | Indianapolis, IN | 6d |
+| MarshBerry | [Data Analyst Intern](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e&utm_source=Simplify&ref=Simplify) | Beachwood, OH | 6d |
+| Microsoft | [Data Science: PhD Internship Opportunities - Redmond](https://zapply.jobs/l/d/microsoft-200052449?s=gh-internships-2027) | Redmond, Washington, United States | 6d |
+| RaceTrac | [Enterprise Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 6d |
+| RaceTrac | [Data Science Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 6d |
+| SharkNinja | [Applied AI & Analytics Intern](https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4730382006?s=gh-internships-2027) | Needham, MA, United States | 6d |
+| State Street | [State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations -...](https://zapply.jobs/l/d/workday-statestreet-global-R-801735?s=gh-internships-2027) | Boston, Massachusetts | 6d |
+| Tencent | [Data Science Intern](https://zapply.jobs/l/d/workday-tencent-tencent-careers-R108213?s=gh-internships-2027) | California-Palo Alto | 6d |
+| Visa | [Consulting & Analytics, MBA Intern - Summer 2027](https://zapply.jobs/l/d/workday-visa-visa-REF091143W?s=gh-internships-2027) | Atlanta, GA | 6d |
 | ASML | [Internship - Data Analyst](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00355833?s=gh-internships-2027) | San Jose, CA, USA | 7d |
-| Crowe | [Data Analytics Developer Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71041?s=gh-new-grad-software-engineering-jobs-2027) | Chicago IL USA | 7d |
+| Aerospace Corporation | [2027 Data Engineer Grad Intern](https://zapply.jobs/l/d/workday-aero-external-R017343?s=gh-internships-2027) | Colorado Springs, CO | 7d |
+| Bank of Montreal | [Regulatory Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860?utm_source=Simplify&ref=Simplify) | Chicago, IL | 7d |
+| Bank of Montreal | [Data Science Analyst Co-op, Audit AI & Analytics](https://go.vansh.nyc/1N4?utm_source=github-vansh-ouckah) | Toronto, Canada | 7d |
+| Bank of Montreal | [Data Analyst Intern Co-op](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 7d |
+| Bank of Montreal | [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 7d |
+| Capital One | [Current Master's - Data Science Internship - Summer 2027](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244285?s=gh-internships-2027) | McLean, VA | 7d |
+| Capital One | [Current PhD - Data Science Internship - Summer 2027](https://zapply.jobs/l/d/workday-capitalone-capital-one-R244287?s=gh-internships-2027) | McLean, VA | 7d |
+| Cisco | [Data Engineer I Intern](https://go.vansh.nyc/1Mm?utm_source=github-vansh-ouckah) | Research Triangle Park, NC | 7d |
+| Crowe | [Data Analytics Developer Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-71041?s=gh-internships-2027) | Chicago IL USA | 7d |
+| KLA | [Engineering AI Analytics for Robotics Intern](https://go.vansh.nyc/1N3?utm_source=github-vansh-ouckah) | Milpitas, CA | 7d |
+| Live Nation | [Strategy and Analytics Intern](https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94525?s=gh-internships-2027) | Beverly Hills, CA, USA | 7d |
 | Lucid Motors | [Sales Strategy, Planning & Analytics Intern](https://zapply.jobs/l/d/greenhouse-lucidmotors-5306856007?s=gh-internships-2027) | Amsterdam, NH | 7d |
 | NBCUniversal | [Universal Studios Hollywood, Finance & Strategy, Business Analytics & Industrial Engineering...](https://zapply.jobs/l/d/sr-NBCUniversal3-744000163602429?s=gh-internships-2027) | Universal City, CALIFORNIA | 7d |
-| NREL | [Graduate Student Intern (Spring Semester) – Commercial Vehicle Logistics and Data Science](https://zapply.jobs/l/d/workday-nrel-nlr-R14649?s=gh-internships-2027) | Golden, CO | 7d |
-| National Interstate Insurance | [Predictive Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-gaig-gaig-external-R9904?s=gh-internships-2027) | Cincinnati, OH | 7d |
-| Applied Materials | [Data Analyst Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 8d |
-| Intercept | [Analytics & Intelligence Co-op](https://intercept.bamboohr.com/careers/50/?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 8d |
+| RaceTrac | [Payment Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 7d |
+| S&T Bank | [Analytics Intern - Commercial Banking](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Commercial-Banking_R-1801?utm_source=Simplify&ref=Simplify) | United States | 7d |
+| S&T Bank | [Analytics Intern - Consumer Banking](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802?utm_source=Simplify&ref=Simplify) | United States | 7d |
+| Sallie Mae | [Analytics Intern](https://go.vansh.nyc/1Mi?utm_source=github-vansh-ouckah) | Newark, DE | 7d |
+| Texas Instruments | [Web Marketing Intern - Digital Experience Analytics](https://zapply.jobs/l/d/oracle-texas-instruments-25020507?s=gh-internships-2027) | Dallas, TX, United States | 7d |
+| Zoox | [PhD Data Scientist Intern \[Summer 2027\]](https://zapply.jobs/l/d/lever-zoox-1e4756a9-74a7-4406-b5d5-6c708db9d92d?s=gh-internships-2027) | Foster City, CA | 7d |
+| Applied Materials | [Data Analyst Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 9d |
+| Intercept | [Analytics & Intelligence Co-op](https://intercept.bamboohr.com/careers/50/?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 9d |
 | Capital Blue Cross | [Intern-Data Science - Analytics & AI](https://careers-capbluecross.icims.com/jobs/5241/intern-data-science%2c-analytics-%26-ai/job) | Harrisburg, PA | 10d |
 | Capital Blue Cross | [Intern-Data Engineering](https://careers-capbluecross.icims.com/jobs/5301/intern-data-engineering/job) | Harrisburg, PA | 10d |
-| Total Quality Logistics | [Data Science & Analytics Intern](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 10d |
-| Celestica | [Engineering Data Analytics Intern](https://go.vansh.nyc/1Jm?utm_source=github-vansh-ouckah) | Toronto, Canada | 11d |
-| ConnectPrep | [Data Analyst Intern](https://go.vansh.nyc/1J5?utm_source=github-vansh-ouckah) | Washington, DC | 11d |
 | ConnectPrep | [Data Analyst Internship](https://apply.workable.com/connectprep/j/9F465A2E1A/) | Washington, DC | 11d |
-| Elevance Health | [Clinical Analytics Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775?utm_source=Simplify&ref=Simplify) | Richmond, VA | 11d |
-| ASML | [Data Analyst Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833?utm_source=Simplify&ref=Simplify) | San Jose, CA | 12d |
+| Total Quality Logistics | [Data Science & Analytics Intern](https://tql.avature.net/en_US/TQLexternalcareers/JobDetail/19764?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 11d |
 | Capital Technology Group | [Summer Internship - Data Engineering and Data Science](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007) | Silver Spring, MD | 12d |
-| Carpenter Technology | [Business Continuity Data Analyst & Reporting Intern](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047?utm_source=Simplify&ref=Simplify) | Reading, PA | 12d |
-| Culver's | [Business Analytics Intern](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79&utm_source=Simplify&ref=Simplify) | Prairie du Sac, WI | 12d |
+| Celestica | [Engineering Data Analytics Intern](https://go.vansh.nyc/1Jm?utm_source=github-vansh-ouckah) | Toronto, Canada | 12d |
+| ConnectPrep | [Data Analyst Intern](https://go.vansh.nyc/1J5?utm_source=github-vansh-ouckah) | Washington, DC | 12d |
 | Danaher | [IT Data Analyst Intern](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Brea-California-United-States/IT-Data-Analyst-Intern_R1316675) | Brea, CA | 12d |
-| Elevance Health | [Undergraduate Clinical Analytics Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774?utm_source=Simplify&ref=Simplify) | Chicago, IL | 12d |
-| Genworth | [Data Analytics Intern 🛂](https://go.vansh.nyc/1Jc?utm_source=github-vansh-ouckah) | Richmond, VA | 12d |
-| Nasdaq | [Data Engineering Intern](https://go.vansh.nyc/1Jl?utm_source=github-vansh-ouckah) | Denver, CO | 12d |
-| PatientPoint | [Data Engineer Intern](https://go.vansh.nyc/1J3?utm_source=github-vansh-ouckah) | Cincinnati, OH | 12d |
-| Samsung | [Data Engineer Intern](https://go.vansh.nyc/1L3?utm_source=github-vansh-ouckah) | Plano, TX | 12d |
-| The Toro Company | [Data Science Intern 🛂](https://go.vansh.nyc/1L5?utm_source=github-vansh-ouckah) | Bloomington, MN | 12d |
-| Capital Technology Group | [Data Engineering and Data Science Intern](https://go.vansh.nyc/1Hu?utm_source=github-vansh-ouckah) | Silver Spring, MD | 13d |
-| Genentech | [Service Data and Analytics Intern](https://go.vansh.nyc/1L0?utm_source=github-vansh-ouckah) | Indianapolis, IN | 13d |
-| Great American Insurance Company | [Predictive Analytics Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 13d |
+| Elevance Health | [Clinical Analytics Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775?utm_source=Simplify&ref=Simplify) | Richmond, VA | 12d |
+| ASML | [Data Analyst Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833?utm_source=Simplify&ref=Simplify) | San Jose, CA | 13d |
+| Carpenter Technology | [Business Continuity Data Analyst & Reporting Intern](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047?utm_source=Simplify&ref=Simplify) | Reading, PA | 13d |
+| Culver's | [Business Analytics Intern](https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79&utm_source=Simplify&ref=Simplify) | Prairie du Sac, WI | 13d |
+| Elevance Health | [Undergraduate Clinical Analytics Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IL-CHICAGO-8600-W-BRYN-MAWR-AVE-10th--11th-FL/Undergraduate-Clinical-Analytics-Intern--Summer-2027_JR210774?utm_source=Simplify&ref=Simplify) | Chicago, IL | 13d |
+| Genworth | [Data Analytics Intern 🛂](https://go.vansh.nyc/1Jc?utm_source=github-vansh-ouckah) | Richmond, VA | 13d |
 | HOPE International | [Data Analytics Intern](https://jobs-hopeinternational.icims.com/jobs/1977/data-analytics-intern/job) | Lancaster, PA | 13d |
-| Lifeway | [Summer Internship - Business Intelligence](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 13d |
+| Nasdaq | [Data Engineering Intern](https://go.vansh.nyc/1Jl?utm_source=github-vansh-ouckah) | Denver, CO | 13d |
+| PatientPoint | [Data Engineer Intern](https://go.vansh.nyc/1J3?utm_source=github-vansh-ouckah) | Cincinnati, OH | 13d |
 | Samsung | [Data Engineer Intern](https://sec.wd3.myworkdayjobs.com/en-US/samsung_careers/job/6555-Excellence-Way-Plano-TX-USA/Data-Engineer-Intern_R122374) | Plano, TX | 13d |
+| Samsung | [Data Engineer Intern](https://go.vansh.nyc/1L3?utm_source=github-vansh-ouckah) | Plano, TX | 13d |
 | Takeda | [2027 Summer Internship Program: Statistics Summer Intern in Clinical Data Science](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Statistics-Summer-Intern-in-Clinical-Data-Science_R0195065) | Boston, MA | 13d |
 | Takeda | [2027 Summer Internship Program: Statistics Clinical Data Science Intern](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/Boston-MA/XMLNAME-2027-Summer-Internship-Program--Statistics-Clinical-Data-Science-Intern_R0195248) | Boston, MA | 13d |
-| The Toro Company | [Data Science Intern](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932?utm_source=Simplify&ref=Simplify) | Bloomington, MN | 13d |
+| The Toro Company | [Data Science Intern 🛂](https://go.vansh.nyc/1L5?utm_source=github-vansh-ouckah) | Bloomington, MN | 13d |
+| Applied Materials | [2027 Spring System Data Scientist /Analyst Co-op, MS or Phd - Gloucester, MA](https://zapply.jobs/l/d/workday-amat-external-R2632175?s=gh-internships-2027) | Gloucester,MA | 14d |
+| Applied Materials | [Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA)](https://zapply.jobs/l/d/workday-amat-external-R2626652?s=gh-internships-2027) | Santa Clara,CA | 14d |
+| Atlantic Health System | [Pharmacy (Data Analytics) Intern](https://zapply.jobs/l/d/oracle-atlantic-health-34551?s=gh-internships-2027) | Morristown, NJ, United States | 14d |
 | Bose | [Data Science Co-Op (NLP & GenAI)](https://zapply.jobs/l/d/workday-boseallaboutme-bose-careers-R29251?s=gh-internships-2027) | MA Framingham | 14d |
+| Capital Technology Group | [Data Engineering and Data Science Intern](https://go.vansh.nyc/1Hu?utm_source=github-vansh-ouckah) | Silver Spring, MD | 14d |
+| Genentech | [Service Data and Analytics Intern](https://go.vansh.nyc/1L0?utm_source=github-vansh-ouckah) | Indianapolis, IN | 14d |
+| Great American Insurance Company | [Predictive Analytics Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Predictive-Analytics-Intern---Summer-2027_R9904?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 14d |
 | Impulse Space | [Supply Chain Data Analytics Intern - Summer 2027](https://impulsespace.pinpointhq.com/en/postings/1f5c4103-b81e-4564-a40d-97b86263169c) | Redondo Beach, CA | 14d |
+| Lifeway | [Summer Internship - Business Intelligence](https://hq-lifeway.icims.com/jobs/27218/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Remote in USA | 14d |
+| NREL | [Graduate Student Intern (Spring Semester) – Commercial Vehicle Logistics and Data Science](https://zapply.jobs/l/d/workday-nrel-nlr-R14649?s=gh-internships-2027) | Golden, CO | 14d |
 | National Interstate Insurance | [Third-Party Risk & Analytics Intern (Year-Round)](https://zapply.jobs/l/d/workday-gaig-gaig-external-R9637?s=gh-internships-2027) | Cincinnati, OH | 14d |
 | National Interstate Insurance | [Data Engineer Developer Intern – Summer 2027](https://zapply.jobs/l/d/workday-gaig-gaig-external-R9919?s=gh-new-grad-software-engineering-jobs-2027) | Cincinnati, OH | 14d |
-| Nelnet | [Intern - Data Analytics](https://zapply.jobs/l/d/workday-nelnet-mynelnet-R23367?s=gh-internships-2027) | Lincoln, NE | 14d |
-| TransUnion | [Data Science & Analytics Internship - Summer 2027](https://zapply.jobs/l/d/workday-transunion-transunion-19043450?s=gh-internships-2027) | Chicago, Illinois | 14d |
-| Advance Auto Parts | [Data Science Intern](https://go.vansh.nyc/1Gi?utm_source=github-vansh-ouckah) | Raleigh, NC | 15d |
-| Canadian Solar | [Data Engineering Intern](https://go.vansh.nyc/1G8?utm_source=github-vansh-ouckah) | Kitchener, Canada | 15d |
-| Great Southern Wood Preserving | [Engineering Intern - Data Analyst](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1&utm_source=Simplify&ref=Simplify) | Abbeville, AL | 15d |
-| Southern Farm Bureau Life Insurance | [Data Analytics Intern 🎓](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e9883574-85bb-4903-94ff-0dd07f24aedf&utm_source=Simplify&ref=Simplify) | Jackson, MS | 15d |
+| National Interstate Insurance | [Predictive Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-gaig-gaig-external-R9904?s=gh-internships-2027) | Cincinnati, OH | 14d |
+| The Toro Company | [Data Science Intern](https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Bloomington-MN/Data-Science-Intern---The-Toro-Company_JR17932?utm_source=Simplify&ref=Simplify) | Bloomington, MN | 14d |
+| onsemi | [Spring 2027 - AI & Data Analytics Intern](https://zapply.jobs/l/d/oracle-onsemi-2507010?s=gh-internships-2027) | Scottsdale, AZ, United States | 14d |
 | Advance Auto Parts | [Data Science Intern](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/Data-Science-Intern_R-0620261-1) | Raleigh, NC | 16d |
-| Avista | [Central Analytics Intern - Multiple Teams](https://recruiting2.ultipro.com/avi1000amast/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/OpportunityDetail?opportunityId=6985c6f8-7b03-4906-8c45-1636863e8a58&utm_source=Simplify&ref=Simplify) | Spokane, WA | 16d |
-| CAS | [Business Data Analytics Intern, AI/ML Focus](https://go.vansh.nyc/1E5?utm_source=github-vansh-ouckah) | Columbus, OH | 16d |
+| Advance Auto Parts | [Data Science Intern](https://go.vansh.nyc/1Gi?utm_source=github-vansh-ouckah) | Raleigh, NC | 16d |
+| Canadian Solar | [Data Engineering Intern](https://go.vansh.nyc/1G8?utm_source=github-vansh-ouckah) | Kitchener, Canada | 16d |
+| Daikin Comfort | [Data Analyst Intern](https://go.vansh.nyc/1Fc?utm_source=github-vansh-ouckah) | Waller, TX | 16d |
 | Daikin Comfort | [Data Analyst Intern](https://recruiting2.ultipro.com/goo1038gomn/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=016d2b83-b435-4bb0-bb74-cb0555970a87&utm_source=Simplify&ref=Simplify) | Waller, TX | 16d |
+| Encore | [IT Data Analyst Intern](https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=00243c22-9228-4aab-8146-9699c52b1fa0&utm_source=Simplify&ref=Simplify) | Schiller Park, IL | 16d |
 | GTI Energy | [Data Science Intern](https://recruiting.ultipro.com/GAS1003/JobBoard/6eb19b1f-4963-9bbd-eff5-d321e7265519/OpportunityDetail?opportunityId=52b782dd-a1b7-4a41-8bde-a39d265fc776&utm_source=Simplify&ref=Simplify) | Des Plaines, IL | 16d |
+| Great Southern Wood Preserving | [Engineering Intern - Data Analyst](https://recruiting2.ultipro.com/GRE1058GRES/JobBoard/45bb5d77-f6b4-402a-ab83-43464bee8ea0/OpportunityDetail?opportunityId=63980dd2-ba31-4338-b0a6-2556736485a1&utm_source=Simplify&ref=Simplify) | Abbeville, AL | 16d |
 | Greenheck Group | [Data Analyst Co-op](https://greenheckgroup.wd504.myworkdayjobs.com/en-US/external/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1) | Schofield, WI | 16d |
-| Honeywell Aerospace | [Information Systems Data Science Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238?utm_source=Simplify&ref=Simplify) | United States | 16d |
-| Honeywell Aerospace | [Information Systems Data Science Intern - IT](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471?utm_source=Simplify&ref=Simplify) | United States | 16d |
 | Jewelers Mutual Group | [Behavioral Analytics Intern](https://recruiting.ultipro.com/JEW1003JEWEL/JobBoard/1ddbeeda-8206-7c8c-a849-dd0e865383de/OpportunityDetail?opportunityId=ee5ca626-0eea-4cb4-95ce-735ab0ebca6e&utm_source=Simplify&ref=Simplify) | Raleigh, NC | 16d |
 | Jewelers Mutual Group | [Data Science Intern](https://go.vansh.nyc/1Fe?utm_source=github-vansh-ouckah) | Neenah, WI | 16d |
 | NinjaHoldings | [Data Science Intern](https://ninjaholdings.breezy.hr/p/85be8c78a2ba-data-science-intern) | Chicago, IL | 16d |
 | Resultant | [Data & Analytics Consultant Intern - Summer 2027 - Hybrid in Indianapolis](https://jobs.smartrecruiters.com/Resultant/744000162782371-data-analytics-consultant-intern-summer-2027-hybrid-in-indianapolis-?oga=true) | Indianapolis, IN | 16d |
-| Resultant | [Data & Analytics Consultant Intern](https://jobs.smartrecruiters.com/Resultant/744000162782371?utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 16d |
+| Southern Farm Bureau Life Insurance | [Data Analytics Intern 🎓](https://recruiting2.ultipro.com/sou1016sfbli/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=e9883574-85bb-4903-94ff-0dd07f24aedf&utm_source=Simplify&ref=Simplify) | Jackson, MS | 16d |
 | Southern Farm Bureau Life Insurance | [Business Intelligence/Data Insights Intern](https://go.vansh.nyc/1Ft?utm_source=github-vansh-ouckah) | Jackson, MS | 16d |
-| Atlantic Health System | [Pharmacy Intern - Data Analytics](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34551?utm_source=Simplify&ref=Simplify) | Morristown, NJ | 17d |
 | Barry's | [Undergraduate Summer Scholar Intern - Data Analyst](https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f?utm_source=Simplify&ref=Simplify) | NYC | 17d |
-| Highmark Health | [Healthcare Interoperability Data Engineer & Analyst Intern](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Data-Engineer---Analyst-enGen-Undergraduate-Intern_J291722?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 17d |
-| NinjaHoldings | [Data Science Intern 🛂](https://go.vansh.nyc/1Kf?utm_source=github-vansh-ouckah) | Chicago, IL | 17d |
-| Piper Sandler | [Data Engineering Intern](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 17d |
-| Piper Sandler | [Data Engineering Intern](https://go.vansh.nyc/1D8?utm_source=github-vansh-ouckah) | Minneapolis, MN | 17d |
-| Publicis Groupe | [Identity Analytics Intern](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 17d |
-| Publicis Groupe | [Identity Analytics Intern](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 17d |
-| State Street | [Data Engineering & Product Intern, Technology 🛂](https://go.vansh.nyc/1Lc?utm_source=github-vansh-ouckah) | Quincy, MA | 17d |
-| TransUnion | [Data Science and Analytics Intern](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450?utm_source=Simplify&ref=Simplify) | Chicago, IL | 17d |
+| CAS | [Business Data Analytics Intern, AI/ML Focus](https://go.vansh.nyc/1E5?utm_source=github-vansh-ouckah) | Columbus, OH | 17d |
+| Honeywell Aerospace | [Information Systems Data Science Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238?utm_source=Simplify&ref=Simplify) | United States | 17d |
+| Honeywell Aerospace | [Information Systems Data Science Intern - IT](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471?utm_source=Simplify&ref=Simplify) | United States | 17d |
+| Resultant | [Data & Analytics Consultant Intern](https://jobs.smartrecruiters.com/Resultant/744000162782371?utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 17d |
+| iA | [Software Data Engineer Intern](https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 17d |
 | DriveWealth | [AI Consulting Associate Program - AI CAP People Analytics Intern - Summer 2027](https://boards.greenhouse.io/drivewealth/jobs/8200548003?gh_jid=8200548003) | Chicago, IL | 18d |
 | Elas | [Data Science Intern](https://app.dover.io/apply/job/f67bc3e2-50c2-46d2-a7dc-bb6b60af59bd/) | Pleasanton, CA | 18d |
-| Great American Insurance Company | [Data Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 18d |
 | IDEMIA | [Financial Data Analyst Internship](https://uscareers-idemia.icims.com/jobs/8706/financial-data-analyst-internship/job) | Reston, VA | 18d |
+| NinjaHoldings | [Data Science Intern 🛂](https://go.vansh.nyc/1Kf?utm_source=github-vansh-ouckah) | Chicago, IL | 18d |
+| Piper Sandler | [Data Engineering Intern](https://go.vansh.nyc/1D8?utm_source=github-vansh-ouckah) | Minneapolis, MN | 18d |
+| Publicis Groupe | [Identity Analytics Intern](https://careers.publicisgroupe.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 18d |
+| Publicis Groupe | [Identity Analytics Intern](https://publicisgroupe.jibeapply.com/jobs/182970?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chicago, IL | 18d |
 | Revelyst | [IT - Business Intelligence AI Process Innovation Intern](https://revelyst.wd1.myworkdayjobs.com/en-US/external_revelyst/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) | Irvine, CA | 18d |
+| State Street | [Data Engineering & Product Intern, Technology 🛂](https://go.vansh.nyc/1Lc?utm_source=github-vansh-ouckah) | Quincy, MA | 18d |
+| TransUnion | [Data Science and Analytics Intern](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450?utm_source=Simplify&ref=Simplify) | Chicago, IL | 18d |
 | Attain Partners | [Summer 2027 Data Analytics Intern](https://job-boards.greenhouse.io/attainpartners/jobs/5485427008) | McLean, VA | 19d |
-| Publicis Groupe | [PhD Data Science Intern 🎓](https://publicisgroupe.jibeapply.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA Chicago, IL Westminster, CO Irving, TX Atlanta, GA | 19d |
-| Publicis Groupe | [PhD Data Science Intern 🎓](https://careers.publicisgroupe.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA Chicago, IL Westminster, CO Irving, TX Atlanta, GA | 19d |
-| SAS | [IoT Analytics Intern 🎓](https://careers-sas.icims.com/jobs/42750/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Cary, NC | 19d |
+| Great American Insurance Company | [Data Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919?utm_source=Simplify&ref=Simplify) | Cincinnati, OH | 19d |
 | Central Insurance | [Data Engineering Intern](https://jobs.dayforcehcm.com/en-US/centralins/candidateportal/jobs/6955) | Van Wert, OH +1 | 20d |
 | Constellation Brands | [Intern - Data Science](https://cbrands.wd5.myworkdayjobs.com/en-US/cbi_external_careers/job/Rochester-New-York/Intern--Data-Science_R-41527) | Rochester, NY | 20d |
-| ICONIQ Capital | [Data Science Intern - Science](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972?utm_source=Simplify&ref=Simplify) | SF | 20d |
-| ICONIQ Capital | [Data & Analytics Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973?utm_source=Simplify&ref=Simplify) | NYC | 20d |
-| L.L.Bean | [Marketing Analytics Intern](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305?utm_source=Simplify&ref=Simplify) | Freeport, ME | 20d |
-| Octaura | [Data Engineer Intern](https://job-boards.greenhouse.io/octaura/jobs/4662934007?utm_source=Simplify&ref=Simplify) | NYC | 20d |
-| Regeneron Pharmaceuticals | [Workplace Strategy & Planning Analytics Intern](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1?utm_source=Simplify&ref=Simplify) | Tarrytown, NY | 20d |
-| Regeneron Pharmaceuticals | [Environment Intern - Health & Safety Training & Analytics](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2?utm_source=Simplify&ref=Simplify) | Tarrytown, NY | 20d |
-| TransUnion | [Data Analyst Intern](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654?utm_source=Simplify&ref=Simplify) | Chicago, IL | 20d |
-| AstraZeneca | [Network Planning & Data Analytics Intern](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-263845?s=gh-internships-2027) | – Tarzana – CA | 21d |
-| Federal Reserve System | [Summer 2027 Graduate Internship – Data Science](https://zapply.jobs/l/d/workday-rb-frs-R-0000034056?s=gh-internships-2027) | Minneapolis, MN | 21d |
-| Itron | [Intern - Data Analytics and Automation, Finance](https://zapply.jobs/l/d/workday-itron-itron-JR103020?s=gh-internships-2027) | WA | 21d |
-| Pinterest | [Sales Analytics Intern 2027 (USA)](https://zapply.jobs/l/d/greenhouse-pinterest-8214783?s=gh-internships-2027) | San Francisco, CA, US | 21d |
+| Publicis Groupe | [PhD Data Science Intern 🎓](https://publicisgroupe.jibeapply.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA Chicago, IL Westminster, CO Irving, TX Atlanta, GA | 20d |
+| Publicis Groupe | [PhD Data Science Intern 🎓](https://careers.publicisgroupe.com/jobs/182898?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | 5 locationsBoston, MA Chicago, IL Westminster, CO Irving, TX Atlanta, GA | 20d |
+| SAS | [IoT Analytics Intern 🎓](https://careers-sas.icims.com/jobs/42750/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Cary, NC | 20d |
+| ICONIQ Capital | [Data & Analytics Intern](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391973?utm_source=Simplify&ref=Simplify) | NYC | 21d |
+| ICONIQ Capital | [Data Science Intern - Science](https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972?utm_source=Simplify&ref=Simplify) | SF | 21d |
+| L.L.Bean | [Marketing Analytics Intern](https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305?utm_source=Simplify&ref=Simplify) | Freeport, ME | 21d |
+| Lumentum | [Internship - Data Science & Analytics](https://zapply.jobs/l/d/workday-lumentum-lite-20261771?s=gh-internships-2027) | USA - CA - San Jose | 21d |
+| Micron | [Intern - Segment Marketing Data Analyst](https://zapply.jobs/l/d/eightfold-micron-45530040?s=gh-internships-2027) | San Jose, California, United... | 21d |
+| Octaura | [Data Engineer Intern](https://job-boards.greenhouse.io/octaura/jobs/4662934007?utm_source=Simplify&ref=Simplify) | NYC | 21d |
+| Regeneron Pharmaceuticals | [Workplace Strategy & Planning Analytics Intern](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Workplace-Strategy---Planning-Analytics_R53154-1?utm_source=Simplify&ref=Simplify) | Tarrytown, NY | 21d |
+| Regeneron Pharmaceuticals | [Environment Intern - Health & Safety Training & Analytics](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/XMLNAME-2027-Summer-Intern-Environment--Health---Safety-Training---Analytics_R53151-2?utm_source=Simplify&ref=Simplify) | Tarrytown, NY | 21d |
 | Riot Games | [Data Engineering Intern - Summer 2027](https://zapply.jobs/l/d/greenhouse-riotgames-8356716?s=gh-new-grad-software-engineering-jobs-2027) | Los Angeles, USA | 21d |
-| SharkNinja | [Summer 2027: Data Science Intern (May to August)](https://zapply.jobs/l/d/greenhouse-sharkninjaoperatingllc-4727539006?s=gh-internships-2027) | Needham, MA, United States | 21d |
-| Zoox | [Data Scientist Intern \[Summer 2027\]](https://zapply.jobs/l/d/lever-zoox-0f42ac76-3821-4805-8b59-446477d1e1db?s=gh-internships-2027) | Foster City, CA | 21d |
-| ASML | [Data Scientist Intern](https://go.vansh.nyc/1yl?utm_source=github-vansh-ouckah) | Wilton, CT | 23d |
+| TransUnion | [Data Analyst Intern](https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Chicago-Illinois/Data-Analysis-Internship---Summer-2027_19042654?utm_source=Simplify&ref=Simplify) | Chicago, IL | 21d |
 | Camping World | [Data Engineering Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297) | Chicago, IL | 23d |
-| Envita Solutions | [Data Scientist Intern, Applied AI](https://go.vansh.nyc/1z8?utm_source=github-vansh-ouckah) | Indianapolis, IN | 23d |
-| Martin Marietta | [Data Scientist Intern](https://go.vansh.nyc/1ze?utm_source=github-vansh-ouckah) | Raleigh, NC | 23d |
 | Nexus Cognitive Technologies | [Data Engineering Intern](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5) | Atlanta, GA | 23d |
-| NexusOne | [Data Engineering Intern](https://go.vansh.nyc/1z2?utm_source=github-vansh-ouckah) | Atlanta, GA | 23d |
 | Walmart | [Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern](https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--Last-Mile-Delivery-Data-Science-Intern_R-2686435) | USA | 23d |
 | Zoox | [Data Scientist Intern - Summer 2027](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) | Foster City, CA | 23d |
-| ASML | [Data Scientist Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462?utm_source=Simplify&ref=Simplify) | Wilton, CT | 24d |
+| ASML | [Data Scientist Intern](https://go.vansh.nyc/1yl?utm_source=github-vansh-ouckah) | Wilton, CT | 24d |
 | Alexander Group | [Associate Commercial Data Science Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194) | New York City, NY | 24d |
-| Blue Cross Blue Shield of Michigan | [Data Science / Biostatistician Intern](https://go.vansh.nyc/1xL?utm_source=github-vansh-ouckah) | Detroit, MI | 24d |
-| Capital Power | [Data Analytics Intern](https://go.vansh.nyc/1y2?utm_source=github-vansh-ouckah) | Calgary, Canada | 24d |
-| Capital Power | [Data Science Intern](https://go.vansh.nyc/1y1?utm_source=github-vansh-ouckah) | Edmonton, Canada | 24d |
-| Environmental Defense Fund | [Consumer Energy Analytics Intern](https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752?utm_source=Simplify&ref=Simplify) | Remote in USA St. Petersburg, FL | 24d |
+| Envita Solutions | [Data Scientist Intern, Applied AI](https://go.vansh.nyc/1z8?utm_source=github-vansh-ouckah) | Indianapolis, IN | 24d |
 | Fresenius Medical Care North America | [Agentic AI Analytics Co-op](https://freseniusmedicalcare.wd3.myworkdayjobs.com/en-US/fme/job/Lawrence-MA-USA/Agentic-AI-Analytics-Co-op_R0277797) | Lawrence, MA | 24d |
-| Medpace | [Data Engineer Intern](https://go.vansh.nyc/1wk?utm_source=github-vansh-ouckah) | Cincinnati, OH | 24d |
-| Microsoft | [Data Scientist Intern, CoreAI](https://go.vansh.nyc/1wj?utm_source=github-vansh-ouckah) | Redmond, WA | 24d |
-| PODS | [Operations Data Science Intern](https://go.vansh.nyc/1yX?utm_source=github-vansh-ouckah) | Clearwater, FL | 24d |
-| PhysicsX | [Data Science Intern 🎓](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101?utm_source=Simplify&ref=Simplify) | NYC | 24d |
-| SharkNinja | [Data Science Intern](https://go.vansh.nyc/1wu?utm_source=github-vansh-ouckah) | Needham, MA | 24d |
+| Martin Marietta | [Data Scientist Intern](https://go.vansh.nyc/1ze?utm_source=github-vansh-ouckah) | Raleigh, NC | 24d |
+| NexusOne | [Data Engineering Intern](https://go.vansh.nyc/1z2?utm_source=github-vansh-ouckah) | Atlanta, GA | 24d |
 | SharkNinja | [Summer 2027: Data Science Intern - May to August](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) | Needham, MA | 24d |
-| Stanley Black & Decker | [Data Analyst Intern 🎓](https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Intern--Data-Analyst---BI--Summer-2027_REQ-1000052481?utm_source=Simplify&ref=Simplify) | Towson, MD | 24d |
-| Stratolaunch | [Business Intelligence & Systems Analyst Intern 🇺🇸](https://go.vansh.nyc/1xv?utm_source=github-vansh-ouckah) | Mojave, CA | 24d |
-| Stratolaunch | [Business Intelligence & Systems Analyst Intern](https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008?utm_source=Simplify&ref=Simplify) | Mojave, CA | 24d |
-| Vizient | [Contract Operations Intern - Analytics](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1?utm_source=Simplify&ref=Simplify) | Irving, TX | 24d |
-| Bloom Energy | [RMCC Data Science Intern](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362) | San Jose, CA | 25d |
+| ASML | [Data Scientist Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462?utm_source=Simplify&ref=Simplify) | Wilton, CT | 25d |
 | Bloom Energy | [Data Science Intern](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/Data-Science-Intern_JR-25360) | San Jose, CA | 25d |
-| Bloom Energy | [Data Science Intern](https://go.vansh.nyc/1vm?utm_source=github-vansh-ouckah) | San Jose, CA | 25d |
-| CarGurus | [Data Analytics Engineer Intern](https://go.vansh.nyc/1xc?utm_source=github-vansh-ouckah) | Boston, MA | 25d |
-| Mum Industries | [Business Intelligence & Data Analytics Intern](https://go.vansh.nyc/1x5?utm_source=github-vansh-ouckah) | Mentor, OH | 25d |
-| Paccar | [Data Engineering Intern](https://go.vansh.nyc/1x9?utm_source=github-vansh-ouckah) | United States | 25d |
-| PhysicsX | [Data Science Intern 🎓](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5033938101?utm_source=Simplify&ref=Simplify) | London, UK | 25d |
+| Bloom Energy | [RMCC Data Science Intern](https://bloomenergy.wd1.myworkdayjobs.com/en-US/bloomenergycareers/job/San-Jose-California/RMCC-Data-Science-Intern_JR-25362) | San Jose, CA | 25d |
+| Blue Cross Blue Shield of Michigan | [Data Science / Biostatistician Intern](https://go.vansh.nyc/1xL?utm_source=github-vansh-ouckah) | Detroit, MI | 25d |
+| Capital Power | [Data Science Intern](https://go.vansh.nyc/1y1?utm_source=github-vansh-ouckah) | Edmonton, Canada | 25d |
+| Capital Power | [Data Analytics Intern](https://go.vansh.nyc/1y2?utm_source=github-vansh-ouckah) | Calgary, Canada | 25d |
+| Encore Global | [IT Data Analyst Intern](https://go.vansh.nyc/1xN?utm_source=github-vansh-ouckah) | Schiller Park, IL | 25d |
+| Environmental Defense Fund | [Consumer Energy Analytics Intern](https://osv-edf.wd5.myworkdayjobs.com/Confidential/job/Remote---US-Home/Florida-Consumer-Energy-Analytics-Intern_REQ-002752?utm_source=Simplify&ref=Simplify) | Remote in USA St. Petersburg, FL | 25d |
+| Medpace | [Data Engineer Intern](https://go.vansh.nyc/1wk?utm_source=github-vansh-ouckah) | Cincinnati, OH | 25d |
+| Microsoft | [Data Scientist Intern, CoreAI](https://go.vansh.nyc/1wj?utm_source=github-vansh-ouckah) | Redmond, WA | 25d |
+| PODS | [Operations Data Science Intern](https://go.vansh.nyc/1yX?utm_source=github-vansh-ouckah) | Clearwater, FL | 25d |
+| PhysicsX | [Data Science Intern 🎓](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101?utm_source=Simplify&ref=Simplify) | NYC | 25d |
 | Riot Games | [Data Engineering Intern - Summer 2027](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Los Angeles, CA | 25d |
-| Riot Games | [Data Engineering Intern 🛂](https://go.vansh.nyc/1sS?utm_source=github-vansh-ouckah) | Los Angeles, CA | 25d |
-| State of Wisconsin Investment Board | [Data Analytics Engineering Intern](https://go.vansh.nyc/1uG?utm_source=github-vansh-ouckah) | Madison, WI | 25d |
+| SharkNinja | [Data Science Intern](https://go.vansh.nyc/1wu?utm_source=github-vansh-ouckah) | Needham, MA | 25d |
+| Stanley Black & Decker | [Data Analyst Intern 🎓](https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Intern--Data-Analyst---BI--Summer-2027_REQ-1000052481?utm_source=Simplify&ref=Simplify) | Towson, MD | 25d |
+| Stratolaunch | [Business Intelligence & Systems Analyst Intern 🇺🇸](https://go.vansh.nyc/1xv?utm_source=github-vansh-ouckah) | Mojave, CA | 25d |
+| Stratolaunch | [Business Intelligence & Systems Analyst Intern](https://job-boards.greenhouse.io/stratolaunch/jobs/5480612008?utm_source=Simplify&ref=Simplify) | Mojave, CA | 25d |
 | Systems Planning and Analysis | [Data Engineering Intern](https://go.vansh.nyc/1xq?utm_source=github-vansh-ouckah) | Alexandria, VA | 25d |
-| AFL | [Business Intelligence (BI) Co-op](https://go.vansh.nyc/1qw?utm_source=github-vansh-ouckah) | Duncan, SC | 26d |
+| Vizient | [Contract Operations Intern - Analytics](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Contract-Operations---Analytics_36238R-1?utm_source=Simplify&ref=Simplify) | Irving, TX | 25d |
 | Addepar | [Data Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/addepar1/jobs/8910327002) | New York City, NY | 26d |
-| Addepar | [Data Engineering Intern](https://go.vansh.nyc/1rY?utm_source=github-vansh-ouckah) | New York, NY | 26d |
 | Arista Networks | [Data Analytics Intern](https://jobs.smartrecruiters.com/AristaNetworks/744000160961018-data-analytics-intern?oga=true) | Austin, TX | 26d |
-| Bank of Montreal | [Data Analyst Co-op](https://go.vansh.nyc/1S4?utm_source=github-vansh-ouckah) | Toronto, Canada | 26d |
-| Elas | [Data Science Intern](https://go.vansh.nyc/1qK?utm_source=github-vansh-ouckah) | Pleasanton, CA | 26d |
-| General Dynamics Information Technology | [AI/ML Business Intelligence Development Intern 🇺🇸](https://go.vansh.nyc/1s6?utm_source=github-vansh-ouckah) | Bossier City, LA | 26d |
-| Grey State Apparel | [Data Analyst Intern](https://go.vansh.nyc/1qN?utm_source=github-vansh-ouckah) | New York, NY | 26d |
-| Northwaysports | [Data Science Intern](https://go.vansh.nyc/1rc?utm_source=github-vansh-ouckah) | United States | 26d |
+| Bloom Energy | [Data Science Intern](https://go.vansh.nyc/1vm?utm_source=github-vansh-ouckah) | San Jose, CA | 26d |
+| CarGurus | [Data Analytics Engineer Intern](https://go.vansh.nyc/1xc?utm_source=github-vansh-ouckah) | Boston, MA | 26d |
+| Mum Industries | [Business Intelligence & Data Analytics Intern](https://go.vansh.nyc/1x5?utm_source=github-vansh-ouckah) | Mentor, OH | 26d |
 | Orion Steel | [Inventory and Procurement Data Analytics Intern](https://orionsteel.wd5.myworkdayjobs.com/en-US/externalcareers/job/Pueblo-CO-USA/Inventory-and-Procurement-Data-Analytics-Intern_R8164) | Pueblo, CO | 26d |
-| SemiAnalysis | [Data Engineer Intern](https://go.vansh.nyc/1rv?utm_source=github-vansh-ouckah) | Chicago, IL | 26d |
-| Walmart | [Data Science & Data Analytics Intern, Last Mile Delivery](https://go.vansh.nyc/1sh?utm_source=github-vansh-ouckah) | Bentonville, AR | 26d |
-| onsemi | [AI & Data Analytics Intern 🎓](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507010?utm_source=Simplify&ref=Simplify) | Scottsdale, AZ | 26d |
-| AstraZeneca | [Network Planning & Data Analytics Intern 🎓](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Tarzana--CA/Network-Planning---Data-Analytics-Intern_R-263845?utm_source=Simplify&ref=Simplify) | Tarzana, LA | 27d |
-| Biodesix | [Data Analytics & Business Intelligence Intern](https://go.vansh.nyc/1ps?utm_source=github-vansh-ouckah) | Louisville, CO | 27d |
+| Paccar | [Data Engineering Intern](https://go.vansh.nyc/1x9?utm_source=github-vansh-ouckah) | United States | 26d |
+| PhysicsX | [Data Science Intern 🎓](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5033938101?utm_source=Simplify&ref=Simplify) | London, UK | 26d |
+| Riot Games | [Data Engineering Intern 🛂](https://go.vansh.nyc/1sS?utm_source=github-vansh-ouckah) | Los Angeles, CA | 26d |
+| State of Wisconsin Investment Board | [Data Analytics Engineering Intern](https://go.vansh.nyc/1uG?utm_source=github-vansh-ouckah) | Madison, WI | 26d |
+| AFL | [Business Intelligence (BI) Co-op](https://go.vansh.nyc/1qw?utm_source=github-vansh-ouckah) | Duncan, SC | 27d |
+| Addepar | [Data Engineering Intern](https://go.vansh.nyc/1rY?utm_source=github-vansh-ouckah) | New York, NY | 27d |
+| Bank of Montreal | [Data Analyst Co-op](https://go.vansh.nyc/1S4?utm_source=github-vansh-ouckah) | Toronto, Canada | 27d |
 | Biodesix | [Data Analytics & Business Intelligence Internship - Undergrad/Graduate](https://www.biodesix.com/careers/current-openings?gh_jid=4485182009) | Louisville, CO | 27d |
-| Enova | [Analytics Intern](https://job-boards.greenhouse.io/enova/jobs/8366036?utm_source=Simplify&ref=Simplify) | Chicago, IL | 27d |
-| National Grid | [Data, Analytics & Technology Intern](https://go.vansh.nyc/1Qu?utm_source=github-vansh-ouckah) | Waltham, MA | 27d |
-| National Interstate Insurance | [Data Scientist Intern 🛂](https://go.vansh.nyc/1ni?utm_source=github-vansh-ouckah) | Lakeland, FL | 27d |
-| Philadelphia Gas Works | [Data and Analytics Intern](https://go.vansh.nyc/1ti?utm_source=github-vansh-ouckah) | Philadelphia, PA | 27d |
-| The Federal Reserve System | [Data Science Intern 🎓](https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Minneapolis-MN/Summer-2027-Graduate-Internship---Data-Science_R-0000034056-1?utm_source=Simplify&ref=Simplify) | Minneapolis, MN | 27d |
+| Elas | [Data Science Intern](https://go.vansh.nyc/1qK?utm_source=github-vansh-ouckah) | Pleasanton, CA | 27d |
+| General Dynamics Information Technology | [AI/ML Business Intelligence Development Intern 🇺🇸](https://go.vansh.nyc/1s6?utm_source=github-vansh-ouckah) | Bossier City, LA | 27d |
+| Grey State Apparel | [Data Analyst Intern](https://go.vansh.nyc/1qN?utm_source=github-vansh-ouckah) | New York, NY | 27d |
+| Northwaysports | [Data Science Intern](https://go.vansh.nyc/1rc?utm_source=github-vansh-ouckah) | United States | 27d |
+| SemiAnalysis | [Data Engineer Intern](https://go.vansh.nyc/1rv?utm_source=github-vansh-ouckah) | Chicago, IL | 27d |
+| Walmart | [Data Science & Data Analytics Intern, Last Mile Delivery](https://go.vansh.nyc/1sh?utm_source=github-vansh-ouckah) | Bentonville, AR | 27d |
+| onsemi | [AI & Data Analytics Intern 🎓](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507010?utm_source=Simplify&ref=Simplify) | Scottsdale, AZ | 27d |
+| Biodesix | [Data Analytics & Business Intelligence Intern](https://go.vansh.nyc/1ps?utm_source=github-vansh-ouckah) | Louisville, CO | 28d |
+| Enova | [Analytics Intern](https://job-boards.greenhouse.io/enova/jobs/8366036?utm_source=Simplify&ref=Simplify) | Chicago, IL | 28d |
 | Great American Insurance Group | [Data Scientist Intern 2027](https://gaig.wd1.myworkdayjobs.com/en-US/summit_external/job/Lakeland-FL-USA/Data-Scientist-Intern-2027_R9852) | Lakeland, FL | 28d |
-| UMG Contingent Worker Company | [Data Engineer Co-op](https://go.vansh.nyc/1mF?utm_source=github-vansh-ouckah) | Remote, United States | 28d |
-| Dayton Freight | [Business Intelligence Intern](https://go.vansh.nyc/1ma?utm_source=github-vansh-ouckah) | Dayton, OH | 29d |
+| National Grid | [Data, Analytics & Technology Intern](https://go.vansh.nyc/1Qu?utm_source=github-vansh-ouckah) | Waltham, MA | 28d |
+| National Interstate Insurance | [Data Scientist Intern 🛂](https://go.vansh.nyc/1ni?utm_source=github-vansh-ouckah) | Lakeland, FL | 28d |
+| Philadelphia Gas Works | [Data and Analytics Intern](https://go.vansh.nyc/1ti?utm_source=github-vansh-ouckah) | Philadelphia, PA | 28d |
 | SharkNinja | [Spring 2027: AI/Sharks Applied AI & Analytics Co-op - January to June](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725275006) | Needham, MA | 29d |
-| Springs Window Fashions | [Textile Engineering Analytics & Software Intern](https://go.vansh.nyc/1me?utm_source=github-vansh-ouckah) | Middleton, WI | 29d |
+| UMG Contingent Worker Company | [Data Engineer Co-op](https://go.vansh.nyc/1mF?utm_source=github-vansh-ouckah) | Remote, United States | 29d |
 | Zoox | [Data Science Intern - Summer 2027](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | Foster City, CA +1 | 29d |
 | 84 Lumber | [Business Intelligence Intern](https://go.vansh.nyc/1Qm?utm_source=github-vansh-ouckah) | Eighty Four, PA | 1mo |
 | AGCO | [AI & Data Science Intern](https://go.vansh.nyc/Ct?utm_source=github-vansh-ouckah) | Champaign, IL | 1mo |
-| Amazon | [Business Intelligence Engineer Intern](https://go.vansh.nyc/PX?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| AXA | [Underwriting Data & Analytics Intern](https://careers.axa.com/jobs/25498?icims=1&utm_source=Simplify&ref=Simplify) | NYC | 1mo |
 | Analytic Partners | [Data Science Co-op](https://go.vansh.nyc/dz?utm_source=github-vansh-ouckah) | Miami, FL | 1mo |
 | Applied Materials | [Data Scientist Intern](https://go.vansh.nyc/Y3?utm_source=github-vansh-ouckah) | Austin, TX | 1mo |
 | Ardian | [Data Scientist Intern](https://go.vansh.nyc/9B?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
+| AspenTech | [Data Science Intern - Summer 2027 - Bedford, MA](https://zapply.jobs/l/d/workday-aspentech-aspentech-R9459?s=gh-new-grad-software-engineering-jobs-2027) | Bedford, Massachusetts | 1mo |
 | Assurant | [AI and Data Science Intern](https://go.vansh.nyc/WN?utm_source=github-vansh-ouckah) | Atlanta, GA | 1mo |
-| Auto-Owners Insurance | [Business Intelligence Developer Intern 🛂](https://go.vansh.nyc/h0?utm_source=github-vansh-ouckah) | Lansing, MI | 1mo |
 | Auto-Owners Insurance | [Analytics Web Systems Developer Intern 🛂](https://go.vansh.nyc/1c4?utm_source=github-vansh-ouckah) | Lansing, MI | 1mo |
+| Auto-Owners Insurance | [Business Intelligence Developer Intern 🛂](https://go.vansh.nyc/h0?utm_source=github-vansh-ouckah) | Lansing, MI | 1mo |
 | Baird | [IT Data & Analytics Intern](https://go.vansh.nyc/1lb?utm_source=github-vansh-ouckah) | Milwaukee, WI, Madison, WI | 1mo |
 | Beli | [Data Science Intern](https://go.vansh.nyc/11U?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Booz Allen | [Enterprise Cybersecurity Data and Business Intelligence Analyst Intern](https://go.vansh.nyc/fl?utm_source=github-vansh-ouckah) | McLean, VA | 1mo |
-| Booz Allen Hamilton | [Data Scientist Intern](https://go.vansh.nyc/1bW?utm_source=github-vansh-ouckah) | Colorado Springs, CO | 1mo |
 | Booz Allen Hamilton | [Data Scientist Intern](https://go.vansh.nyc/19s?utm_source=github-vansh-ouckah) | Detroit, MI | 1mo |
+| Booz Allen Hamilton | [Data Scientist Intern](https://go.vansh.nyc/1bW?utm_source=github-vansh-ouckah) | Colorado Springs, CO | 1mo |
 | Bosch | [Motorsport Software and Data Analytics Graduate Intern](https://jobs.smartrecruiters.com/BoschGroup/744000160208440-motorsport-software-and-data-analytics-graduate-intern-?oga=true) | Farmington Hills, MI | 30d |
 | Boston Scientific | [AI/Data Science Intern](https://go.vansh.nyc/b2?utm_source=github-vansh-ouckah) | Maple Grove, MN | 1mo |
 | CVS Health | [Data Science Intern, Innovation & Technology](https://go.vansh.nyc/fm?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Cambridge Investment Research | [Data Engineering Intern](https://go.vansh.nyc/1cj?utm_source=github-vansh-ouckah) | Phoenix, AZ, Fairfield, IA | 1mo |
-| Constellation Energy | [Load Forecasting & Analytics Intern](https://go.vansh.nyc/1Q9?utm_source=github-vansh-ouckah) | Baltimore, MD | 1mo |
 | Constellation Energy | [Load Forecasting & Analytics Intern](https://jobs.constellationenergy.com/jobs/139493?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Baltimore, MD | 1mo |
+| Constellation Energy | [Load Forecasting & Analytics Intern](https://go.vansh.nyc/1Q9?utm_source=github-vansh-ouckah) | Baltimore, MD | 1mo |
+| Constellation Energy | [Geothermal Production Analytics Engineer Intern](https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Middletown, CA | 1mo |
 | CrowdStrike | [Sales Data Analytics Intern](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801?utm_source=Simplify&ref=Simplify) | Arlington County, Arlington, VA Sunnyvale, CA | 1mo |
-| Cummins | [Data Analytics Placement Student Intern](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440904?utm_source=Simplify&ref=Simplify) | Darlington, UK | 30d |
+| Cummins | [Data Analytics Placement Student Intern](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440904?utm_source=Simplify&ref=Simplify) | Darlington, UK | 1mo |
+| Dayton Freight | [Business Intelligence Intern](https://go.vansh.nyc/1ma?utm_source=github-vansh-ouckah) | Dayton, OH | 1mo |
 | Divergent Technologies | [Production Business Intelligence Intern](https://go.vansh.nyc/1bi?utm_source=github-vansh-ouckah) | Torrance, CA | 1mo |
-| DriveTime | [Data Science Intern](https://go.vansh.nyc/1ct?utm_source=github-vansh-ouckah) | Tempe, AZ, Dallas, TX | 1mo |
+| Divergent Technologies | [Business Intelligence Intern](https://job-boards.greenhouse.io/divergent/jobs/5393519008?utm_source=Simplify&ref=Simplify) | Torrance, CA | 1mo |
+| Divergent Technologies | [Production Business Intelligence Intern](https://job-boards.greenhouse.io/divergent/jobs/5393537008?utm_source=Simplify&ref=Simplify) | Torrance, CA | 1mo |
 | DriveTime | [Data Analytics Intern](https://go.vansh.nyc/PR?utm_source=github-vansh-ouckah) | Dallas, TX, Tempe, AZ | 1mo |
+| DriveTime | [Data Science Intern](https://go.vansh.nyc/1ct?utm_source=github-vansh-ouckah) | Tempe, AZ, Dallas, TX | 1mo |
+| Electronic Arts | [Analytics Intern](https://go.vansh.nyc/aR?utm_source=github-vansh-ouckah) | Vancouver, BC, Canada | 1mo |
 | Firework | [Data Engineer Intern](https://go.vansh.nyc/11I?utm_source=github-vansh-ouckah) | San Mateo, CA | 1mo |
 | Fussball Club Cincinnati LLC (“FC Cincinnati”) | [Data Analyst Intern](https://go.vansh.nyc/10v?utm_source=github-vansh-ouckah) | Cincinnati, OH | 1mo |
 | GTI Energy | [Data Science Intern](https://go.vansh.nyc/12t?utm_source=github-vansh-ouckah) | Des Plaines, IL | 1mo |
@@ -306,62 +319,62 @@ Total Listings: **484**
 | Itron | [Data Analytics and Automation Intern - Finance](https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Analytics-and-Automation--Finance_JR103020-1?utm_source=Simplify&ref=Simplify) | Liberty Lake, WA | 1mo |
 | John Deere | [Process Automation Intern, Data and Analytics](https://go.vansh.nyc/1nf?utm_source=github-vansh-ouckah) | Greeneville, TN | 1mo |
 | Jomboy Media | [Business Intelligence Intern](https://job-boards.greenhouse.io/jomboymedia/jobs/4478036009?utm_source=Simplify&ref=Simplify) | NYC | 1mo |
-| KION Group | [Software Analytics Co-op](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0096723?s=gh-internships-2027) | Grand Rapids, MI, United States | 1mo |
 | KION Group | [Software Analytics Co-op](https://go.vansh.nyc/f3?utm_source=github-vansh-ouckah) | Grand Rapids, MI | 1mo |
 | Ketjen | [Data Science Intern](https://go.vansh.nyc/1fd?utm_source=github-vansh-ouckah) | Houston, TX | 1mo |
 | MITRE | [Data Science and Engineering Intern 🇺🇸](https://go.vansh.nyc/10t?utm_source=github-vansh-ouckah) | McLean, VA | 1mo |
-| Match Group | [Data Scientist Intern](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) | San Francisco, CA | 30d |
 | Match Group | [Data Scientist Intern](https://go.vansh.nyc/1kk?utm_source=github-vansh-ouckah) | San Francisco, CA | 1mo |
+| Match Group | [Data Scientist Intern](https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff) | San Francisco, CA | 30d |
 | Mativ | [Data Science and Business Analytics Intern](https://go.vansh.nyc/11Y?utm_source=github-vansh-ouckah) | Alpharetta, GA | 1mo |
 | Momentive | [Data Science Intern, Enterprise Reporting & Analytics](https://go.vansh.nyc/1cF?utm_source=github-vansh-ouckah) | Niskayuna, NY | 1mo |
 | Moody's | [Applied AI & Analytics Intern](https://go.vansh.nyc/1mn?utm_source=github-vansh-ouckah) | Newark, NJ | 1mo |
 | National Interstate Insurance | [Business Intelligence Intern, Power BI](https://go.vansh.nyc/1go?utm_source=github-vansh-ouckah) | Cincinnati, OH | 1mo |
+| National Interstate Insurance | [Data Engineering Intern – Summer 2027](https://zapply.jobs/l/d/workday-gaig-gaig-external-R9794?s=gh-new-grad-software-engineering-jobs-2027) | Cincinnati, OH | 1mo |
 | National Interstate Insurance | [Data Engineering Intern](https://go.vansh.nyc/Wd?utm_source=github-vansh-ouckah) | Cincinnati, OH | 1mo |
 | Noblis | [Data Science and Innovation Intern](https://go.vansh.nyc/1i2?utm_source=github-vansh-ouckah) | Springfield, VA, Reston, VA | 1mo |
+| Noblis | [Data Science and Innovation Intern](https://careers.noblis.org/jobs/28097?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Springfield, VA Reston, VA | 1mo |
 | Omya | [Data Scientist Co-op](https://go.vansh.nyc/1iz?utm_source=github-vansh-ouckah) | Cincinnati, OH | 1mo |
 | Paccar | [Data Engineer Intern](https://go.vansh.nyc/11R?utm_source=github-vansh-ouckah) | United States | 1mo |
-| PayPal | [Data Scientist Intern](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
-| PayPal | [Data Scientist Intern](https://paypal.eightfold.ai/careers/job/274922982821?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
 | PayPal | [Data Scientist Intern](https://go.vansh.nyc/1hy?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | Picton Mahoney Asset Management | [Data Engineer Intern](https://go.vansh.nyc/dc?utm_source=github-vansh-ouckah) | Toronto, ON, Canada | 1mo |
-| Q2 | [Data Science Intern 🛂](https://go.vansh.nyc/1dd?utm_source=github-vansh-ouckah) | Austin, TX | 1mo |
 | Q2 | [Data Science Intern 🛂](https://go.vansh.nyc/1dg?utm_source=github-vansh-ouckah) | Cary, NC | 1mo |
-| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102441?s=gh-internships-2027) | Beavercreek, OH | 1mo |
-| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102440?s=gh-internships-2027) | Beavercreek, OH | 1mo |
-| Radiance Technologies | [2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern](https://zapply.jobs/l/d/workday-radiancetech-radiance-external-HR102439?s=gh-internships-2027) | Beavercreek, OH | 1mo |
+| Q2 | [Data Science Intern 🛂](https://go.vansh.nyc/1dd?utm_source=github-vansh-ouckah) | Austin, TX | 1mo |
+| Qube Research & Technologies | [Business Data Analytics Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002?utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
 | Raft | [Data Engineering Intern - Summer 2027](https://job-boards.greenhouse.io/raft/jobs/6239800004) | McLean, VA | 30d |
 | Raft Company Website | [Data Engineering Intern 🇺🇸](https://go.vansh.nyc/1jU?utm_source=github-vansh-ouckah) | McLean, VA | 1mo |
 | Regeneron Pharmaceuticals | [Data Analytics & Digital Tools Co-op (IOPS)](https://go.vansh.nyc/1dq?utm_source=github-vansh-ouckah) | Rensselaer, NY | 1mo |
+| Revantage Corporate Services | [Insurance Technology & AI Analytics Intern](https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539?utm_source=Simplify&ref=Simplify) | Dallas, TX Chicago, IL | 1mo |
 | Revantage Corporate Services | [Insurance Technology & AI Analytics Intern](https://go.vansh.nyc/Y7?utm_source=github-vansh-ouckah) | Dallas, TX, Chicago, IL | 1mo |
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern - AI & Analytics (Summer 2027)](https://zapply.jobs/l/d/ashby-rivianvw.tech-7967cd44-5469-48b8-b69f-f036e4098464?s=gh-new-grad-software-engineering-jobs-2027) | Palo Alto, California | 1mo |
 | Rivian and Volkswagen Group Technologies | [Data Engineering Intern, AI & Analytics](https://go.vansh.nyc/fI?utm_source=github-vansh-ouckah) | Palo Alto, CA, Irvine, CA | 1mo |
 | Samsung | [Business Intelligence & Data Analytics Intern](https://go.vansh.nyc/1lG?utm_source=github-vansh-ouckah) | Plano, TX | 1mo |
 | Sephora | [AI & Distribution Analytics Intern](https://go.vansh.nyc/11Q?utm_source=github-vansh-ouckah) | United States | 1mo |
 | SharkNinja | [Applied AI & Analytics Co-op, AI](https://go.vansh.nyc/1la?utm_source=github-vansh-ouckah) | Miami, FL, Needham, MA | 1mo |
+| Signet Jewelers | [Data Analytics Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84317?utm_source=Simplify&ref=Simplify) | Akron, OH | 1mo |
+| Signet Jewelers | [Data Analytics Intern](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84318-1?utm_source=Simplify&ref=Simplify) | Akron, OH | 1mo |
 | Simbe Robotics | [Data Analytics & Data Science Intern](https://go.vansh.nyc/hK?utm_source=github-vansh-ouckah) | Burlingame, CA | 1mo |
+| Springs Window Fashions | [Textile Engineering Analytics & Software Intern](https://go.vansh.nyc/1me?utm_source=github-vansh-ouckah) | Middleton, WI | 1mo |
 | Susquehanna International Group | [Business Analytics AI Co-op](https://go.vansh.nyc/a5?utm_source=github-vansh-ouckah) | Remote (US) | 1mo |
 | Systems Planning and Analysis | [Data Engineer Intern](https://go.vansh.nyc/128?utm_source=github-vansh-ouckah) | Alexandria, VA | 1mo |
+| Systems Planning and Analysis | [Data Engineer Intern](https://spa.jibeapply.com/jobs/23698?icims=1&utm_source=Simplify&ref=Simplify) | Alexandria, VA | 1mo |
 | Tenet Healthcare | [Data Engineer Intern](https://go.vansh.nyc/1jn?utm_source=github-vansh-ouckah) | Dallas, TX | 1mo |
 | Tesla | [Data Engineer Intern, Applications Engineering](https://go.vansh.nyc/1af?utm_source=github-vansh-ouckah) | Fremont, CA | 1mo |
-| Tesla | [Data Engineer Intern, Fleet Analytics](https://go.vansh.nyc/1az?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
-| Tesla | [Data Engineer Intern, Data Engineering & Business Intelligence](https://go.vansh.nyc/1ae?utm_source=github-vansh-ouckah) | Fremont, CA | 1mo |
-| Tesla | [Data Analyst Intern, People Products](https://go.vansh.nyc/1a5?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | Tesla | [Data Engineer Intern, Energy](https://go.vansh.nyc/1a3?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
-| TikTok | [Data Engineer Intern, Data Platform TikTok BP](https://go.vansh.nyc/18a?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Data Scientist Intern, VOD Data](https://go.vansh.nyc/18w?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Data Engineer Intern, Data Platform Global Live](https://go.vansh.nyc/18d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| Tesla | [Data Analyst Intern, People Products](https://go.vansh.nyc/1a5?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
+| Tesla | [Data Engineer Intern, Data Engineering & Business Intelligence](https://go.vansh.nyc/1ae?utm_source=github-vansh-ouckah) | Fremont, CA | 1mo |
+| Tesla | [Data Engineer Intern, Fleet Analytics](https://go.vansh.nyc/1az?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
+| TikTok | [Data Science Intern, TikTok Integrity and Safety](https://go.vansh.nyc/17R?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [Data Engineering Project Intern, Ads Targeting](https://go.vansh.nyc/186?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [Data Engineer Intern, Monetization Data](https://go.vansh.nyc/18f?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [Data Science Intern, TikTok LIVE](https://go.vansh.nyc/17O?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Data Science Intern, TikTok Integrity and Safety](https://go.vansh.nyc/17R?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Data Engineer Intern, Data Platform TikTok BP](https://go.vansh.nyc/18a?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Data Scientist Intern, VOD Data](https://go.vansh.nyc/18w?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Data Engineer Intern, Data Platform Global Live](https://go.vansh.nyc/18d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TobogganLabs | [Data Science Intern](https://go.vansh.nyc/13r?utm_source=github-vansh-ouckah) | Montreal, Canada | 1mo |
 | Universal Music Group | [Data Engineer Co-Op](https://umusic.wd5.myworkdayjobs.com/en-US/umgpp/job/Remote-New-York/Data-Engineer-Co-Op_UMG-26319) | Remote - New York City, NY +1 | 30d |
 | Valmont | [AI and Data Engineering Intern](https://go.vansh.nyc/Yo?utm_source=github-vansh-ouckah) | Omaha, NE | 1mo |
-| Veeam Software | [Data & Analytics Engineering Intern 🛂](https://go.vansh.nyc/ar?utm_source=github-vansh-ouckah) | Alpharetta, GA | 1mo |
 | Vizient | [Research Analytics & Insights Intern 🎓](https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Research-Analytics---Insights_36064R-2?utm_source=Simplify&ref=Simplify) | Chicago, IL | 1mo |
 | WTW | [Risk & Analytics Enterprise Risk Consulting Intern 🛂](https://go.vansh.nyc/8U?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Walmart | [Data Science Intern, Last Mile Delivery](https://go.vansh.nyc/1jy?utm_source=github-vansh-ouckah) | Bentonville, AR | 1mo |
-| Wing | [Data Scientist Intern](https://go.vansh.nyc/1tB?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | Noblis | [Summer 2027 - Data Science and Innovation Intern](https://jobs-noblis.icims.com/jobs/28097/job) | Reston, VA | 34d |
 | Firework | [Data Engineer Intern](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, CA | 36d |
 | Systems Planning and Analysis | [Data Engineering Intern - Summer 2027](https://careers-spa.icims.com/jobs/23698/job) | Alexandria, VA | 38d |
@@ -391,13 +404,13 @@ Total Listings: **484**
 | SageSure | [Data Science Intern](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719539006) | Jersey City, NJ | 57d |
 | Roblox | [2027 Data Scientist - PhD Intern](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) | San Mateo, CA | 59d |
 | Wing | [Data Scientist Intern - Summer 2027](https://wing.com/careers/8872482002?gh_jid=8872482002) | Palo Alto, CA | 59d |
+| Amazon | [Business Intelligence Engineer Intern](https://go.vansh.nyc/PX?utm_source=github-vansh-ouckah) | Seattle, WA | 2mo |
 | Astera Labs | [Packaging Automation & Data Engineering Intern](https://go.vansh.nyc/Fo?utm_source=github-vansh-ouckah) | San Jose, CA | 2mo |
 | Coinbase | [Analytics Engineer Intern](https://go.vansh.nyc/Mt?utm_source=github-vansh-ouckah) | San Francisco, CA | 2mo |
 | DraftKings | [Data Science Intern](https://go.vansh.nyc/en?utm_source=github-vansh-ouckah) | Boston, MA | 2mo |
-| First Solar (US) | [Data Science Intern, Device Characterization](https://go.vansh.nyc/H7?utm_source=github-vansh-ouckah) | Perrysburg, OH | 2mo |
 | First Solar (US) | [Data Science Intern](https://go.vansh.nyc/K2?utm_source=github-vansh-ouckah) | Perrysburg, OH | 2mo |
+| First Solar (US) | [Data Science Intern, Device Characterization](https://go.vansh.nyc/H7?utm_source=github-vansh-ouckah) | Perrysburg, OH | 2mo |
 | Found Energy | [Data Engineer Co-op](https://go.vansh.nyc/EQ?utm_source=github-vansh-ouckah) | Cambridge, MA | 2mo |
-| Hoffman Construction | [Data Analyst Intern](https://go.vansh.nyc/1eC?utm_source=github-vansh-ouckah) | Amarillo, TX | 2mo |
 | IAT Insurance Group | [Data Engineering & Visualization Intern](https://go.vansh.nyc/JL?utm_source=github-vansh-ouckah) | Raleigh, NC | 2mo |
 | Judi Health | [Data Engineer Intern](https://go.vansh.nyc/Fw?utm_source=github-vansh-ouckah) | New York, NY, Denver, CO | 2mo |
 | Keysight Technologies | [Data Scientist Intern](https://go.vansh.nyc/Ey?utm_source=github-vansh-ouckah) | Santa Rosa, CA | 2mo |
@@ -409,6 +422,7 @@ Total Listings: **484**
 | Stand Together | [Analytics Intern](https://go.vansh.nyc/1t9?utm_source=github-vansh-ouckah) | Chicago, IL | 2mo |
 | Stripe | [Data Analyst Intern](https://go.vansh.nyc/1nJ?utm_source=github-vansh-ouckah) | Toronto, Canada | 2mo |
 | UL Solutions | [Data Science Intern](https://go.vansh.nyc/DO?utm_source=github-vansh-ouckah) | Northbrook, IL, Chicago, IL | 2mo |
+| Wing | [Data Scientist Intern](https://go.vansh.nyc/1tB?utm_source=github-vansh-ouckah) | Palo Alto, CA | 2mo |
 | ibotta | [Business Intelligence Intern](https://go.vansh.nyc/1o6?utm_source=github-vansh-ouckah) | Denver, CO | 2mo |
 | Hudson River Trading | [Data Scientist Intern - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369) | London, United Kingdom +1 | 61d |
 | The New York Mets | [Intern - Data Science](https://sterlingmets.wd5.myworkdayjobs.com/en-US/mets/job/Citi-Field--Queens-New-York/Intern--Data-Science_R1508) | Queens, NY | 65d |
@@ -439,8 +453,8 @@ Total Listings: **484**
 | Greystar Worldwide | [Data Engineering Intern](https://greystar.wd1.myworkdayjobs.com/en-US/campus/job/Remote-Michigan-Remote-Michigan-MI/Data-Engineering-Intern_R0200240) | Remote - Michigan, USA +5 | 83d |
 | NCR Atleos | [Data Science Intern](https://ncratleos.wd1.myworkdayjobs.com/en-US/ext_intern/job/ATLANTA-GA-USA/Data-Science-Intern_R1154686) | Atlanta, GA +1 | 83d |
 | Central Hudson | [Data Analytics Intern](https://cenhud.wd5.myworkdayjobs.com/en-US/cenhud/job/Poughkeepsie/Data-Analytics-Intern_R2141) | Poughkeepsie, NY | 86d |
-| Lyft | [Data Science Intern - Algorithms - Summer 2027 - SF/NYC](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | New York City, NY | 86d |
 | Lyft | [Data Science Intern - Algorithms - Summer 2027 - SF/NYC](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) | San Francisco, CA | 86d |
+| Lyft | [Data Science Intern - Algorithms - Summer 2027 - SF/NYC](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | New York City, NY | 86d |
 | Danaher | [Data Analytics Intern Summer 2027](https://danaher.wd1.myworkdayjobs.com/en-US/danaherjobs/job/Logan-Utah-United-States/Data-Analytics-Intern-Summer-2027_R1317525) | Logan, UT | 87d |
 | FocusKPI | [Remote PhD Data Science Intern - Media Mix Modeling](https://focuskpi.applytojob.com/apply/uxGrqatvGx/Remote-PhD-Data-Science-Intern-Media-Mix-Modeling) | Any, CA | 87d |
 | Judi Health | [Data Engineering Fall Intern - Part Time](https://job-boards.greenhouse.io/judihealth/jobs/5418671008) | Denver, CO +1 | 87d |
@@ -451,6 +465,7 @@ Total Listings: **484**
 | Crowe | [Data Analytics Developer Intern 🛂](https://go.vansh.nyc/7n?utm_source=github-vansh-ouckah) | Chicago, IL | 3mo |
 | Hadrian | [Data Science/Data Engineer Intern 🇺🇸](https://go.vansh.nyc/1en?utm_source=github-vansh-ouckah) | Los Angeles, CA | 3mo |
 | Hewlett Packard Enterprise | [Data Science Intern](https://go.vansh.nyc/OD?utm_source=github-vansh-ouckah) | Andover, MA, Bloomington, MN, San Jose, CA, Spring, TX, Durham, NC, Westford, MA, Chippewa Falls, WI, Fort Collins, CO, Sunnyvale, CA, Roseville, CA | 3mo |
+| Hoffman Construction | [Data Analyst Intern](https://go.vansh.nyc/1eC?utm_source=github-vansh-ouckah) | Amarillo, TX | 3mo |
 | Universal Health Services | [Software Engineer Intern, Data Analytics](https://go.vansh.nyc/M0?utm_source=github-vansh-ouckah) | King of Prussia, PA | 3mo |
 | TikTok | [Data Engineer Intern - Data Platfrom TikTok BP - 2027 Summer](https://lifeattiktok.com/search/7681783406632782085) | San Jose, CA | 92d |
 | Schonfeld | [2027 Data Science Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171692) | New York City, NY | 93d |
@@ -464,8 +479,8 @@ Total Listings: **484**
 | West Monroe | [2027 Data & Analytics Consulting Intern](https://westmonroe.com/careers/job-details-students?gh_jid=6167540004) | Chicago, IL | 100d |
 | Amazon | [Data Engineer Internship - 2027 - US](https://www.amazon.jobs/jobs/10553907/apply) | Seattle, WA | 102d |
 | WhiteWater Midstream | [Data Science Intern - Summer 2027](https://job-boards.greenhouse.io/whitewatermidstream/jobs/5217853007) | Austin, TX | 102d |
-| Honeywell | [Information Systems - IT - Cyber Engineer & Data Science - Summer 2027 Intern - US Person Required](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155554) | USA | 103d |
 | Honeywell | [Information Systems - IT - Cyber Engineer & Data Science - Summer 2027 Intern](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155555) | USA | 103d |
+| Honeywell | [Information Systems - IT - Cyber Engineer & Data Science - Summer 2027 Intern - US Person Required](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155554) | USA | 103d |
 | MORSE | [Data Scientist Graduate Co-op](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967886003) | Cambridge, MA | 103d |
 | MORSE | [Data Scientist Co-op](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967776003) | Cambridge, MA | 103d |
 | P&G - Procter & Gamble | [Data Scientist - Master's Degree Internship](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504) | Cincinnati, OH | 104d |
@@ -483,9 +498,9 @@ Total Listings: **484**
 | Delta Air Lines | [Reservations Co-op (Spring 2027, data analytics / process improvement)](https://delta.avature.net/en_US/careers/JobDetail?jobId=32928) | Atlanta, GA | 5mo |
 | Solar Turbines (Caterpillar) | [Gas Compressor Data Analyst Intern 🛂](https://cat.wd5.myworkdayjobs.com/SolarTurbines/job/San-Diego-California/XMLNAME-2027-Internship--Gas-Compressor-Data-Analyst_R0000375786) | San Diego, CA | 5mo |
 | QuantCo | [Data Science Intern](https://go.vansh.nyc/Vh?utm_source=github-vansh-ouckah) | United States | 31mo |
-| Google | [People Analytics Intern, PhD, Summer 2027](https://zapply.jobs/l/d/google-81809776362562246?s=gh-internships-2027) | United States | Date unknown |
 | Google | [Business Data Scientist Intern, PhD, Summer 2027](https://zapply.jobs/l/d/google-134577198026629830?s=gh-internships-2027) | United States | Date unknown |
 | Google | [Data Scientist, Research Intern, PhD, Summer 2027](https://zapply.jobs/l/d/google-89965613241246406?s=gh-internships-2027) | United States | Date unknown |
+| Google | [People Analytics Intern, PhD, Summer 2027](https://zapply.jobs/l/d/google-81809776362562246?s=gh-internships-2027) | United States | Date unknown |
 | Impulse Space | [Supply Chain Data Analytics Intern (Summer 2027)](https://zapply.jobs/l/d/pinpoint-impulsespace-624039?s=gh-internships-2027) | Redondo Beach, California | Date unknown |
 | Octaura | [Intern, Data Engineering](https://zapply.jobs/l/d/greenhouse-octaura-4662934007?s=gh-new-grad-software-engineering-jobs-2027) | New York | 2025-03-04 |
 | Parsons | [Data Science Intern (Summer 2027)](https://zapply.jobs/l/d/workday-parsons-search-R189304?s=gh-internships-2027) | AL, Huntsville, R189304 | Date unknown |
