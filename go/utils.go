@@ -2,7 +2,9 @@ package main
 
 import (
 	"cmp"
+	"encoding/json"
 	"fmt"
+	"os"
 	"strconv"
 	"strings"
 	"time"
@@ -23,7 +25,47 @@ func compareJobListings(a, b JobListing) int {
 		return ageComparison
 	}
 
+	if tsComparison := cmp.Compare(b.FirstSeen, a.FirstSeen); tsComparison != 0 {
+		return tsComparison
+	}
+
 	return cmp.Compare(a.Company, b.Company)
+}
+
+func loadSeen(path string) map[string]int64 {
+	seen := make(map[string]int64)
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return seen
+	}
+	json.Unmarshal(data, &seen)
+	return seen
+}
+
+func saveSeen(path string, seen map[string]int64) {
+	data, err := json.Marshal(seen)
+	if err != nil {
+		return
+	}
+	os.WriteFile(path, data, 0644)
+}
+
+func applyFirstSeen(jobs []JobListing, seen, nextSeen map[string]int64, now int64) {
+	for i := range jobs {
+		ts, ok := seen[jobs[i].Link]
+		if !ok {
+			ts = now
+		}
+		jobs[i].FirstSeen = ts
+		nextSeen[jobs[i].Link] = ts
+	}
+}
+
+func formatAge(job JobListing, loc *time.Location) string {
+	if job.Age == "0d" && job.FirstSeen > 0 {
+		return fmt.Sprintf("0d (%s)", time.Unix(job.FirstSeen, 0).In(loc).Format("3:04 PM EST"))
+	}
+	return job.Age
 }
 
 func cleanHTML(val string) string {
