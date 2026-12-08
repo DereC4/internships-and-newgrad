@@ -2,323 +2,328 @@
 
 > 🔙 [Back to All New Grad Roles](../../NEWGRAD.md)
 
-Total Listings: **838**
+Total Listings: **836**
 
 | Company | Role | Location | Age |
 | --- | --- | --- | --- |
-| Anthropic | [Platform Security Engineering — Robotics Security Researcher](https://zapply.jobs/l/d/greenhouse-anthropic-5502405008?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco, CA | 0d |
-| Apple | [Home System Software - Photos and Intelligence Experiences](https://zapply.jobs/l/d/apple-200698028?s=gh-new-grad-software-engineering-jobs-2027) | Cupertino | 0d |
-| Boeing | [Software Developer, Phantom Works (Experienced or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026517274?s=gh-new-grad-software-engineering-jobs-2027) | Saint Charles, MO | 0d |
-| Boeing | [Associate or Experienced Software Engineer–Developer](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026525205?s=gh-new-grad-software-engineering-jobs-2027) | USA - Huntsville, AL | 0d |
-| Boeing | [Systems Software Engineer, Missile Defense National Team (Associate, Experienced, Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523539?s=gh-new-grad-software-engineering-jobs-2027) | Colorado Springs, CO | 0d |
+| Amazon.com Services LLC | [Robotics Systems Engineer I, Robotics Delivery & Packaging Innovations (RDPI) - Technology...](https://zapply.jobs/l/d/amazon-0bca1bde-2b85-42cf-a45c-009c227d99a7?s=gh-new-grad-software-engineering-jobs-2027) | Austin, TX | 0d |
+| Amentum | [Cleared Security Escort](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0175418?s=gh-new-grad-software-engineering-jobs-2027) | CO-Aurora | 0d |
+| Boeing | [F-15 Mission Systems Software Engineer (Experienced or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529234?s=gh-new-grad-software-engineering-jobs-2027) | USA - Berkeley, MO | 0d |
+| Boeing | [Design-for-Test (DFT) Engineer — ASIC Backend – (Associate, Experienced, or Lead)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026522974?s=gh-new-grad-software-engineering-jobs-2027) | El Segundo, CA | 0d |
 | CACI | [Early Career NASA Spacecraft Data Services Web Software Developer](https://zapply.jobs/l/d/workday-caci-external-335816?s=gh-new-grad-software-engineering-jobs-2027) | Houston, TX, US | 0d |
-| CACI | [Early Career Spacecraft Data Services Web Software Developer](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816?utm_source=Simplify&ref=Simplify) | Houston, TX | 0d |
-| Caterpillar | [Control Systems Engineering specialist](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000403656?s=gh-new-grad-software-engineering-jobs-2027) | Clayton, North Carolina | 0d |
-| Coca-Cola | [Safety, Environmental and Security (SES) Coordinator](https://zapply.jobs/l/d/workday-coke-coca-cola-careers-R-149795?s=gh-new-grad-software-engineering-jobs-2027) | GA - Atlanta | 0d |
-| DataCamp | [Curriculum Manager - Software Engineering](https://zapply.jobs/l/d/greenhouse-datacamp-8457077?s=gh-new-grad-software-engineering-jobs-2027) | United States | 0d |
-| Everfox | [Software Engineer 1](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763?utm_source=Simplify&ref=Simplify) | Richardson, TX | 0d |
-| General Atomics | [UAV Systems Specialist](https://zapply.jobs/l/d/brassring-general-atomics-5240505?s=gh-new-grad-software-engineering-jobs-2027) | Poway, California | 0d |
-| General Motors | [Software Systems Engineer, Data Labeling Engineering - Early Career](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619939?s=gh-new-grad-software-engineering-jobs-2027) | 2 Locations | 0d |
-| General Motors | [Software Engineer, AV Data Collection - Early Career](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202618529?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 0d |
-| HPE | [Cloud Engineer Graduate](https://zapply.jobs/l/d/workday-hpe-acjobsite-1218395?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 0d |
-| HPE (University) | [Cloud Engineer Graduate](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218395?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 0d |
-| Merck & Co. | [Specialist, Software Engineering](https://zapply.jobs/l/d/workday-msd-searchjobs-R428515?s=gh-new-grad-software-engineering-jobs-2027) | Pennsylvania West Point | 0d |
-| Microsoft | [Software Engineering, CoreAI](https://zapply.jobs/l/d/microsoft-200070000?s=gh-new-grad-software-engineering-jobs-2027) | Redmond, Washington, United States | 0d |
-| RTX | [Embedded Security Software Engineer I (Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01881370?s=gh-new-grad-software-engineering-jobs-2027) | AZ-TUCSON | 0d |
-| RTX | [Software Engineer I (Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01879432?s=gh-new-grad-software-engineering-jobs-2027) | AZ-TUCSON | 0d |
-| RTX | [Software Engineer I (Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892376?s=gh-new-grad-software-engineering-jobs-2027) | VA-STERLING | 0d |
-| Salesforce | [Software Engineering PMTS](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR370329?s=gh-new-grad-software-engineering-jobs-2027) | California San Francisco | 0d |
-| Shield AI | [Engineer I, Software Integration - New Grad - 6214](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-new-grad-software-engineering-jobs-2027) | Arlington, VA, US | 0d |
+| CACI | [Junior Systems Engineer](https://zapply.jobs/l/d/workday-caci-external-335876?s=gh-new-grad-software-engineering-jobs-2027) | Sarasota, FL, US | 0d |
+| Dell Technologies | [Software Engineer 1](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772?utm_source=Simplify&ref=Simplify) | Hopkinton, MA | 0d |
+| Fidelity Investments | [Fidelity Global Security Operations Center (GSOC) - Specialist](https://zapply.jobs/l/d/workday-fmr-fidelitycareers-2138897?s=gh-new-grad-software-engineering-jobs-2027) | Merrimack, NH | 0d |
+| Grant PUD | [Software Developer Engineer 1](https://recruiting2.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/OpportunityDetail?opportunityId=862c32fa-32ef-4785-b454-0bd70a996338&utm_source=Simplify&ref=Simplify) | Ephrata, WA | 0d |
+| JPMorgan Chase | [Software Engineer I-Java/Springboot/SQL](https://zapply.jobs/l/d/oracle-jpmorgan-chase-210803021?s=gh-new-grad-software-engineering-jobs-2027) | Newark, DE, United States | 0d |
+| Leidos | [Entry Level Software Tester](https://zapply.jobs/l/d/workday-leidos-external-R-00196288?s=gh-new-grad-software-engineering-jobs-2027) | Huntsville, AL | 0d |
+| Leidos | [Junior Automation Developer (UiPath)](https://zapply.jobs/l/d/workday-leidos-external-R-00195094?s=gh-new-grad-software-engineering-jobs-2027) | Alexandria, VA | 0d |
+| Motorola Solutions | [Entry level software engineer](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70668?s=gh-new-grad-software-engineering-jobs-2027) | Schaumburg, IL, More... | 0d |
+| Nike | [Software Engineer I](https://zapply.jobs/l/d/workday-nike-nke-R-97294?s=gh-new-grad-software-engineering-jobs-2027) | Beaverton, Oregon | 0d |
+| Nike | [Software Engineer 1](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97294?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 0d |
+| Pathward | [Software Engineer I](https://go.vansh.nyc/1V6?utm_source=github-vansh-ouckah) | Remote | 0d |
+| Persona AI | [Engineer I, DevOps](https://zapply.jobs/l/d/ashby-persona.ai-ded9b440-0dbf-4cd8-948c-d85120dea6d0?s=gh-new-grad-software-engineering-jobs-2027) | Houston, TX | 0d |
+| RTX | [Software Engineer I](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01885871?s=gh-new-grad-software-engineering-jobs-2027) | MA-TEWKSBURY-TB3 | 0d |
+| RTX | [Software Engineer I, Mission Systems (Onsite)](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893685?s=gh-new-grad-software-engineering-jobs-2027) | CA-FULLERTON | 0d |
+| Rocket Lab | [Flight Software Engineer I](https://zapply.jobs/l/d/greenhouse-rocketlab-7785980003?s=gh-new-grad-software-engineering-jobs-2027) | Littleton, CO | 0d |
+| Salesforce | [Software Engineering SMTS - Data (Remote)](https://zapply.jobs/l/d/workday-salesforce-external-career-site-JR363374?s=gh-new-grad-software-engineering-jobs-2027) | California - San Francisco | 0d |
 
 <!-- DerexXD 0d divider -->
 
 | Company | Role | Location | Age |
 | --- | --- | --- | --- |
-| GlobalFoundries | [Systems Engineer (2027 New College Graduate)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604084?s=gh-new-grad-software-engineering-jobs-2027) | USA - Texas - Richardson | 1d |
-| NetApp | [Software Engineer, Cloud](https://go.vansh.nyc/1TA?utm_source=github-vansh-ouckah) | Research Triangle Park, NC | 1d |
-| 10 NetScout | [Software Development Engineer (Master's)](https://go.vansh.nyc/1Ti?utm_source=github-vansh-ouckah) | – Westford, MA | 3d |
-| Affirm | [Software Engineer 1 - Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003?utm_source=Simplify&ref=Simplify) | Remote in USA | 3d |
-| Affirm | [Software Engineer I, Backend](https://zapply.jobs/l/d/greenhouse-affirm-8222697003?s=gh-new-grad-software-engineering-jobs-2027) | Remote US | 3d |
-| Affirm | [Software Engineer 1 - Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 3d |
-| Amazon | [Software Development Engineer, AWS Neuron Graph Compiler](https://go.vansh.nyc/1SG?utm_source=github-vansh-ouckah) | Cupertino, CA | 3d |
-| Amentum | [Cleared Security Escort (Denver, CO)](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177143?s=gh-new-grad-software-engineering-jobs-2027) | WY-Cheyenne | 3d |
-| Amentum | [Cleared Security Escort (Denver, CO)](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177122?s=gh-new-grad-software-engineering-jobs-2027) | NE-Omaha | 3d |
-| Applied Materials | [Software Engineer](https://go.vansh.nyc/1Tv?utm_source=github-vansh-ouckah) | Santa Clara, CA | 3d |
-| Applied Materials | [Software Engineer New Grad - BS/MS Degree](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 3d |
-| Boeing | [Software Quality Engineer (Associate, Mid-Level or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528819?s=gh-new-grad-software-engineering-jobs-2027) | Berkeley, MO | 3d |
-| Booz Allen Hamilton | [AI DevOps Technologist](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248190?s=gh-new-grad-software-engineering-jobs-2027) | McLean, VA | 3d |
-| Booz Allen Hamilton | [Cybersecurity Test Engineer, Junior](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254443?s=gh-new-grad-software-engineering-jobs-2027) | Rome, NY | 3d |
-| Cisco | [AI Security Researcher](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030261?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco California US | 3d |
-| Dexcom | [Software Development Engineer 1](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210?utm_source=Simplify&ref=Simplify) | California | 3d |
-| GDIT | [Junior Systems Engineer (W/ 1 day telework)](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ229653?s=gh-new-grad-software-engineering-jobs-2027) | USA MD Annapolis Junction | 3d |
-| General Motors | [Software Engineer AV HIL Platform and Services – Early Career](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 3d |
-| General Motors | [Product Software Engineering Designer - NX & CAD Designer](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624033?s=gh-new-grad-software-engineering-jobs-2027) | Warren, Michigan, United States... | 3d |
-| General Motors | [Software Engineer AV HIL Platform and Services (Early Career)](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202625139?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 3d |
+| Affirm | [Software Engineer 1 - Backend - Edge Traffic](https://job-boards.greenhouse.io/affirm/jobs/8208526003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 1d |
+| Apple | [Home System Software - Photos and Intelligence Experiences](https://zapply.jobs/l/d/apple-200698028?s=gh-new-grad-software-engineering-jobs-2027) | Cupertino | 1d |
+| Boeing | [Systems Software Engineer, Missile Defense National Team (Associate, Experienced, Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026523539?s=gh-new-grad-software-engineering-jobs-2027) | Colorado Springs, CO | 1d |
+| Boeing | [Associate or Experienced Software Engineer–Developer](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026525205?s=gh-new-grad-software-engineering-jobs-2027) | USA - Huntsville, AL | 1d |
+| Booz Allen Hamilton | [Systems & Network Security Specialist](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254870?s=gh-new-grad-software-engineering-jobs-2027) | Fayetteville, NC | 1d |
+| CACI | [Early Career Spacecraft Data Services Web Software Developer](https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Data-Services-Web-Software-Developer_335816?utm_source=Simplify&ref=Simplify) | Houston, TX | 1d |
+| Caterpillar | [Control Systems Engineering specialist](https://zapply.jobs/l/d/workday-cat-caterpillarcareers-R0000403656?s=gh-new-grad-software-engineering-jobs-2027) | Clayton, North Carolina | 1d |
+| Coca-Cola | [Safety, Environmental and Security (SES) Coordinator](https://zapply.jobs/l/d/workday-coke-coca-cola-careers-R-149795?s=gh-new-grad-software-engineering-jobs-2027) | GA - Atlanta | 1d |
+| DataCamp | [Curriculum Manager - Software Engineering](https://zapply.jobs/l/d/greenhouse-datacamp-8457077?s=gh-new-grad-software-engineering-jobs-2027) | United States | 1d |
+| Everfox | [Software Engineer 1](https://evergreenix.wd1.myworkdayjobs.com/external-careers2/job/USA_TX_Richardson/Software-Engineer-I_JR500763?utm_source=Simplify&ref=Simplify) | Richardson, TX | 1d |
+| General Atomics | [UAV Systems Specialist](https://zapply.jobs/l/d/brassring-general-atomics-5240505?s=gh-new-grad-software-engineering-jobs-2027) | Poway, California | 1d |
+| General Motors | [Software Engineer, AV Data Collection - Early Career](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202618529?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 1d |
+| General Motors | [Software Systems Engineer, Data Labeling Engineering - Early Career](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202619939?s=gh-new-grad-software-engineering-jobs-2027) | 2 Locations | 1d |
+| HPE | [Cloud Engineer Graduate](https://zapply.jobs/l/d/workday-hpe-acjobsite-1218395?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 1d |
+| Leidos | [Junior Cloud/SecDevOps Engineer](https://zapply.jobs/l/d/workday-leidos-external-R-00197888?s=gh-new-grad-software-engineering-jobs-2027) | Clarksburg, WV | 1d |
+| Leidos | [Junior Software Developer](https://zapply.jobs/l/d/workday-leidos-external-R-00198349?s=gh-new-grad-software-engineering-jobs-2027) | St. Louis, MO | 1d |
+| Machina Cognita Technologies | [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/cc6c1d20-11a1-4142-b8c2-1b513b7119e6/application?embed=true&utm_source=Simplify&ref=Simplify) | Lafayette, IN | 1d |
+| Machina Cognita Technologies | [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/f34f48b7-9890-4426-878f-5ee92e8dc119/application?embed=true&utm_source=Simplify&ref=Simplify) | Carlsbad, CA | 1d |
+| Machina Cognita Technologies | [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/b4cce243-31a6-425e-9bda-abe650630e24/application?embed=true&utm_source=Simplify&ref=Simplify) | Northern Virginia, VA | 1d |
+| Merck & Co. | [Specialist, Software Engineering](https://zapply.jobs/l/d/workday-msd-searchjobs-R428515?s=gh-new-grad-software-engineering-jobs-2027) | Pennsylvania West Point | 1d |
+| Microsoft | [Software Engineering, CoreAI](https://zapply.jobs/l/d/microsoft-200070000?s=gh-new-grad-software-engineering-jobs-2027) | Redmond, Washington, United States | 1d |
+| Shield AI | [Engineer I, Software Integration - New Grad - 6214](https://zapply.jobs/l/d/ashby-shield-bffebf59-65b7-4f4f-805e-a9cdf0d2b252?s=gh-new-grad-software-engineering-jobs-2027) | Arlington, VA, US | 1d |
+| GlobalFoundries | [Systems Engineer (2027 New College Graduate)](https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604084?s=gh-new-grad-software-engineering-jobs-2027) | USA - Texas - Richardson | 2d |
+| NetApp | [Software Engineer, Cloud](https://go.vansh.nyc/1TA?utm_source=github-vansh-ouckah) | Research Triangle Park, NC | 2d |
+| Applied Materials | [Access Control & Video Systems Technical Specialist](https://zapply.jobs/l/d/workday-amat-external-R2633721?s=gh-new-grad-software-engineering-jobs-2027) | Santa Clara,CA | 3d |
 | Global Lending Services | [Data Developer](https://go.vansh.nyc/1SF?utm_source=github-vansh-ouckah) | Greenville, SC | 3d |
-| Leidos | [Junior Software Engineer](https://zapply.jobs/l/d/workday-leidos-external-R-00198467?s=gh-new-grad-software-engineering-jobs-2027) | 3325 Fort George G. Meade MD | 3d |
-| Leidos | [Entry Level Software Tester](https://zapply.jobs/l/d/workday-leidos-external-R-00196288?s=gh-new-grad-software-engineering-jobs-2027) | Huntsville, AL | 3d |
-| Mead & Hunt | [Junior Automation & AI Solutions Developer 🛂](https://go.vansh.nyc/1SS?utm_source=github-vansh-ouckah) | Milwaukee, WI | 3d |
-| NVIDIA | [New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)](https://go.vansh.nyc/1Sd?utm_source=github-vansh-ouckah) | Santa Clara, CA | 3d |
-| NVIDIA | [New Grad 2027: C++ Software Engineer, Chip Design Tools](https://go.vansh.nyc/1S7?utm_source=github-vansh-ouckah) | Santa Clara, CA | 3d |
-| Nike | [Software Engineer I](https://zapply.jobs/l/d/workday-nike-nke-R-98392?s=gh-new-grad-software-engineering-jobs-2027) | Beaverton, Oregon | 3d |
-| Nike | [Software Engineer 1 - CP&I](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 3d |
-| Trace3 | [Cloud Engineer I](https://zapply.jobs/l/d/greenhouse-trace3-8444460?s=gh-new-grad-software-engineering-jobs-2027) | Denver, CO | 3d |
-| Twitch | [Software Engineer I, Ads](https://zapply.jobs/l/d/greenhouse-twitch-8971865002?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco, CA | 3d |
-| WOOD Consulting Services | [Software Engineer 0](https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Fort Meade, MD | 3d |
-| Waste Isolation Pilot Plant | [Junior Application Developer](https://go.vansh.nyc/1Tq?utm_source=github-vansh-ouckah) | Carlsbad, NM | 3d |
-| AMD | [Fellow, Software Development Engineering](https://zapply.jobs/l/d/amd-103914?s=gh-new-grad-software-engineering-jobs-2027) | Santa Clara, CA, United States | 4d |
-| AeroVironment | [Junior Software Quality Engineer](https://zapply.jobs/l/d/workday-avav-avav-9522?s=gh-new-grad-software-engineering-jobs-2027) | San Diego, CA | 4d |
-| Amazon.com Services LLC | [Robotics Systems Engineer I, Robotics Delivery and Packaging Innovation (RDPI) - Tech Deployment](https://zapply.jobs/l/d/amazon-cb419020-1147-4c15-91a8-0d4ddc2abe55?s=gh-new-grad-software-engineering-jobs-2027) | Austin, TX | 4d |
-| Amentum | [Cleared Security Escort](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0175418?s=gh-new-grad-software-engineering-jobs-2027) | CO-Aurora | 4d |
-| Applied Intuition | [New Grad 2027: Software Integration Engineer](https://go.vansh.nyc/1PT?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 4d |
-| Boeing | [Software Quality Engineer (Associate, Experienced or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529715?s=gh-new-grad-software-engineering-jobs-2027) | USA - El Segundo, CA | 4d |
-| Deutsche Bank | [Information Security Specialist - Assistant Vice President](https://zapply.jobs/l/d/workday-db-dbwebsite-R0453085?s=gh-new-grad-software-engineering-jobs-2027) | Jacksonville, 5201 Gate Parkway | 4d |
-| Honeywell Aerospace | [New Grad 2027: Cyber Security Full Time Employee 🛂](https://go.vansh.nyc/1PW?utm_source=github-vansh-ouckah) | Remote | 4d |
-| Leidos | [TSA Security Training Instructor](https://zapply.jobs/l/d/workday-leidos-external-R-00193411?s=gh-new-grad-software-engineering-jobs-2027) | Rochester, NY | 4d |
-| Leidos | [Junior Software Developer](https://zapply.jobs/l/d/workday-leidos-external-R-00198349?s=gh-new-grad-software-engineering-jobs-2027) | St. Louis, MO | 4d |
-| NVIDIA | [C++ Software Engineer New Grad - Chip Design Tools](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661?utm_source=Simplify&ref=Simplify) | United States | 4d |
-| NVIDIA | [C++ Software Engineer, Chip Design Tools - New College Grad 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027661?s=gh-new-grad-software-engineering-jobs-2027) | US, CA, Santa Clara | 4d |
-| NVIDIA | [AI and Quant Devtech Engineer New Grad 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894?utm_source=Simplify&ref=Simplify) | California NYC | 4d |
-| NVIDIA | [Developer Technology Engineer, Compute Compression and Data Processing – New College Grad 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030999?s=gh-new-grad-software-engineering-jobs-2027) | US, CA, Santa Clara | 4d |
-| Quora | [New Grad: Full Stack Software Engineer](https://go.vansh.nyc/1PV?utm_source=github-vansh-ouckah) | Remote | 4d |
-| Red Arch Solutions | [Junior Software Engineer](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 4d |
-| Relativity Space | [Software Engineer I](https://go.vansh.nyc/1RN?utm_source=github-vansh-ouckah) | Long Beach, CA | 4d |
-| Relativity Space | [Software Engineer 1](https://boards.greenhouse.io/relativity/jobs/8969954002?utm_source=Simplify&ref=Simplify) | Long Beach, CA | 4d |
-| Relativity Space | [Software Engineer I](https://zapply.jobs/l/d/greenhouse-relativity-8969954002?s=gh-new-grad-software-engineering-jobs-2027) | Long Beach, California, United... | 4d |
-| SoFi | [Software Engineer, Data Platform (Master's)](https://go.vansh.nyc/1Sn?utm_source=github-vansh-ouckah) | Seattle, WA | 4d |
-| The Travelers Companies | [Technical Product Owner (IAM - Cybersecurity)](https://zapply.jobs/l/d/workday-travelers-external-R-52096?s=gh-new-grad-software-engineering-jobs-2027) | GA Atlanta | 4d |
-| Affirm | [Software Engineer 1 - Fullstack - Disputes Platform](https://job-boards.greenhouse.io/affirm/jobs/8221921003?utm_source=Simplify&ref=Simplify) | Remote in USA | 5d |
-| Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://zapply.jobs/l/d/greenhouse-affirm-8221921003?s=gh-new-grad-software-engineering-jobs-2027) | Remote US | 5d |
-| Boeing | [Entry-Level Software Test Engineer](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026526326?s=gh-new-grad-software-engineering-jobs-2027) | Maryland Heights, MO | 5d |
-| Eaton | [Embedded Software Specialist](https://zapply.jobs/l/d/eightfold-eaton-687240528195?s=gh-new-grad-software-engineering-jobs-2027) | Moon Township, Pennsylvania,... | 5d |
-| Esri | [C++ Software Developer I - Raster Analysis](https://zapply.jobs/l/d/greenhouse-esri-5312170007?s=gh-new-grad-software-engineering-jobs-2027) | Redlands, CA | 5d |
-| GDIT | [Application Security Engineer Junior](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232973?s=gh-new-grad-software-engineering-jobs-2027) | USA VA Ashburn | 5d |
-| GDIT | [Systems Engineer Junior to Senior LEVELS](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ224299?s=gh-new-grad-software-engineering-jobs-2027) | MD Germantown | 5d |
-| Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/23237?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Olathe, KS | 5d |
-| General Dynamics Mission Systems | [Software Engineer Entry Level](https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Huntsville, AL | 5d |
-| L3Harris Technologies | [Associate, Software Engineer](https://go.vansh.nyc/1Rf?utm_source=github-vansh-ouckah) | Troutman, FL | 5d |
-| Motorola Solutions | [Security Operations Center (SOC) Analyst I](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70834?s=gh-new-grad-software-engineering-jobs-2027) | San Antonio, TX | 5d |
-| NVIDIA | [Backend Compiler Engineer](https://go.vansh.nyc/1Ps?utm_source=github-vansh-ouckah) | Santa Clara, CA | 5d |
-| Nike | [Software Engineer 1 - CP&I](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 5d |
-| Nike | [Software Engineer I](https://zapply.jobs/l/d/workday-nike-nke-R-97300?s=gh-new-grad-software-engineering-jobs-2027) | Beaverton, Oregon | 5d |
-| Scout AI | [New Grad 2027: Software Engineer, Agent Harnessing](https://go.vansh.nyc/1Op?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 5d |
-| ASML | [Optical Fabrication Technician CWW - Backend Nights(6:00PM-6:00AM)](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00355588?s=gh-new-grad-software-engineering-jobs-2027) | Wilton, CT, USA | 6d |
-| Apple | [Database Systems SRE, ASE Coordination SRE](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-software-engineering-jobs-2027) | Seattle | 6d |
-| Boeing | [Software Systems Engineer (Experienced or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528032?s=gh-new-grad-software-engineering-jobs-2027) | Albuquerque, NM | 6d |
-| ByteDance | [New Grad 2027: Software Engineer, CIS](https://go.vansh.nyc/1Nq?utm_source=github-vansh-ouckah) | San Jose, CA | 6d |
-| ByteDance | [New Grad 2027: Software Engineer (Infrastructure Distributed Storage)](https://go.vansh.nyc/1NR?utm_source=github-vansh-ouckah) | San Jose, CA | 6d |
-| CACI | [Junior Systems Engineer](https://zapply.jobs/l/d/workday-caci-external-335587?s=gh-new-grad-software-engineering-jobs-2027) | Sarasota, FL, US | 6d |
-| CAE | [Avionics Software Engineer](https://go.vansh.nyc/1Oo?utm_source=github-vansh-ouckah) | Arlington, TX | 6d |
-| Coco Robotics | [System Software Engineer](https://go.vansh.nyc/1ND?utm_source=github-vansh-ouckah) | Palo Alto, CA, San Francisco, CA, Los Angeles, CA | 6d |
-| Curtiss-Wright | [Quality Systems Specialist](https://zapply.jobs/l/d/workday-curtisswright-cw-external-career-site-JR14113?s=gh-new-grad-software-engineering-jobs-2027) | PA-Newtown | 6d |
-| General Atomics | [UAV Systems Specialist](https://zapply.jobs/l/d/brassring-general-atomics-5240275?s=gh-new-grad-software-engineering-jobs-2027) | Poway, California | 6d |
-| Inductive Automation | [Software Support Supervisor (Hybrid - Folsom, CA)](https://zapply.jobs/l/d/ashby-inductive-automation-llc-74117d1a-6c34-42d0-a5ef-0147aa9c39fc?s=gh-new-grad-software-engineering-jobs-2027) | Folsom, CA | 6d |
+| 10 NetScout | [Software Development Engineer (Master's)](https://go.vansh.nyc/1Ti?utm_source=github-vansh-ouckah) | – Westford, MA | 4d |
+| Affirm | [Software Engineer 1 - Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003?utm_source=Simplify&ref=Simplify) | Remote in USA | 4d |
+| Affirm | [Software Engineer I, Backend](https://zapply.jobs/l/d/greenhouse-affirm-8222697003?s=gh-new-grad-software-engineering-jobs-2027) | Remote US | 4d |
+| Affirm | [Software Engineer 1 - Backend](https://job-boards.greenhouse.io/affirm/jobs/8222698003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 4d |
+| Amazon | [Software Development Engineer, AWS Neuron Graph Compiler](https://go.vansh.nyc/1SG?utm_source=github-vansh-ouckah) | Cupertino, CA | 4d |
+| Amentum | [Cleared Security Escort (Denver, CO)](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177143?s=gh-new-grad-software-engineering-jobs-2027) | WY-Cheyenne | 4d |
+| Amentum | [Cleared Security Escort (Denver, CO)](https://zapply.jobs/l/d/workday-pae-amentum-careers-R0177122?s=gh-new-grad-software-engineering-jobs-2027) | NE-Omaha | 4d |
+| Applied Materials | [Software Engineer New Grad - BS/MS Degree](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 4d |
+| Applied Materials | [Software Engineer](https://go.vansh.nyc/1Tv?utm_source=github-vansh-ouckah) | Santa Clara, CA | 4d |
+| Applied Materials | [Software Engineer New College Grad - BS/MS Degree (Santa Clara, CA)](https://zapply.jobs/l/d/workday-amat-external-R2635328?s=gh-new-grad-software-engineering-jobs-2027) | Santa Clara,CA | 4d |
+| Boeing | [Software Quality Engineer (Associate, Mid-Level or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528819?s=gh-new-grad-software-engineering-jobs-2027) | Berkeley, MO | 4d |
+| Booz Allen Hamilton | [AI DevOps Technologist](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248190?s=gh-new-grad-software-engineering-jobs-2027) | McLean, VA | 4d |
+| Booz Allen Hamilton | [Cybersecurity Test Engineer, Junior](https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254443?s=gh-new-grad-software-engineering-jobs-2027) | Rome, NY | 4d |
+| Cisco | [AI Security Researcher](https://zapply.jobs/l/d/workday-cisco-cisco-careers-2030261?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco California US | 4d |
+| Dexcom | [Software Development Engineer 1](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Remote-California/SW-Development-Engineer-1_JR122210?utm_source=Simplify&ref=Simplify) | California | 4d |
+| GDIT | [Junior Systems Engineer (W/ 1 day telework)](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ229653?s=gh-new-grad-software-engineering-jobs-2027) | USA MD Annapolis Junction | 4d |
+| General Motors | [Software Engineer AV HIL Platform and Services (Early Career)](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202625139?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, California, United... | 4d |
+| General Motors | [Product Software Engineering Designer - NX & CAD Designer](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624033?s=gh-new-grad-software-engineering-jobs-2027) | Warren, Michigan, United States... | 4d |
+| General Motors | [Software Engineer AV HIL Platform and Services – Early Career](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 4d |
+| Mead & Hunt | [Junior Automation & AI Solutions Developer 🛂](https://go.vansh.nyc/1SS?utm_source=github-vansh-ouckah) | Milwaukee, WI | 4d |
+| NVIDIA | [New Grad 2027: Developer Technology Engineer, Compute Compression and Data Processing (Master's)](https://go.vansh.nyc/1Sd?utm_source=github-vansh-ouckah) | Santa Clara, CA | 4d |
+| NVIDIA | [New Grad 2027: C++ Software Engineer, Chip Design Tools](https://go.vansh.nyc/1S7?utm_source=github-vansh-ouckah) | Santa Clara, CA | 4d |
+| Nike | [Software Engineer 1 - CP&I](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 4d |
+| Nike | [Software Engineer I](https://zapply.jobs/l/d/workday-nike-nke-R-98392?s=gh-new-grad-software-engineering-jobs-2027) | Beaverton, Oregon | 4d |
+| Trace3 | [Cloud Engineer I](https://zapply.jobs/l/d/greenhouse-trace3-8444460?s=gh-new-grad-software-engineering-jobs-2027) | Denver, CO | 4d |
+| Twitch | [Software Engineer I, Ads](https://zapply.jobs/l/d/greenhouse-twitch-8971865002?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco, CA | 4d |
+| WOOD Consulting Services | [Software Engineer 0](https://jobs-woodcons.icims.com/jobs/15092/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Fort Meade, MD | 4d |
+| Waste Isolation Pilot Plant | [Junior Application Developer](https://go.vansh.nyc/1Tq?utm_source=github-vansh-ouckah) | Carlsbad, NM | 4d |
+| AMD | [Fellow, Software Development Engineering](https://zapply.jobs/l/d/amd-103914?s=gh-new-grad-software-engineering-jobs-2027) | Santa Clara, CA, United States | 5d |
+| AeroVironment | [Junior Software Quality Engineer](https://zapply.jobs/l/d/workday-avav-avav-9522?s=gh-new-grad-software-engineering-jobs-2027) | San Diego, CA | 5d |
+| Amazon.com Services LLC | [Robotics Systems Engineer I, Robotics Delivery and Packaging Innovation (RDPI) - Tech Deployment](https://zapply.jobs/l/d/amazon-cb419020-1147-4c15-91a8-0d4ddc2abe55?s=gh-new-grad-software-engineering-jobs-2027) | Austin, TX | 5d |
+| Applied Intuition | [New Grad 2027: Software Integration Engineer](https://go.vansh.nyc/1PT?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 5d |
+| Boeing | [Software Quality Engineer (Associate, Experienced or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026529715?s=gh-new-grad-software-engineering-jobs-2027) | USA - El Segundo, CA | 5d |
+| Deutsche Bank | [Information Security Specialist - Assistant Vice President](https://zapply.jobs/l/d/workday-db-dbwebsite-R0453085?s=gh-new-grad-software-engineering-jobs-2027) | Jacksonville, 5201 Gate Parkway | 5d |
+| Honeywell Aerospace | [New Grad 2027: Cyber Security Full Time Employee 🛂](https://go.vansh.nyc/1PW?utm_source=github-vansh-ouckah) | Remote | 5d |
+| NVIDIA | [Developer Technology Engineer, Compute Compression and Data Processing – New College Grad 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030999?s=gh-new-grad-software-engineering-jobs-2027) | US, CA, Santa Clara | 5d |
+| NVIDIA | [C++ Software Engineer, Chip Design Tools - New College Grad 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2027661?s=gh-new-grad-software-engineering-jobs-2027) | US, CA, Santa Clara | 5d |
+| NVIDIA | [C++ Software Engineer New Grad - Chip Design Tools](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661?utm_source=Simplify&ref=Simplify) | United States | 5d |
+| NVIDIA | [AI and Quant Devtech Engineer New Grad 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894?utm_source=Simplify&ref=Simplify) | California NYC | 5d |
+| Quora | [New Grad: Full Stack Software Engineer](https://go.vansh.nyc/1PV?utm_source=github-vansh-ouckah) | Remote | 5d |
+| Red Arch Solutions | [Junior Software Engineer](https://redarchsolutions.applytojob.com/apply/KZg5LYn5Os/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 5d |
+| Relativity Space | [Software Engineer I](https://zapply.jobs/l/d/greenhouse-relativity-8969954002?s=gh-new-grad-software-engineering-jobs-2027) | Long Beach, California, United... | 5d |
+| Relativity Space | [Software Engineer I](https://go.vansh.nyc/1RN?utm_source=github-vansh-ouckah) | Long Beach, CA | 5d |
+| Relativity Space | [Software Engineer 1](https://boards.greenhouse.io/relativity/jobs/8969954002?utm_source=Simplify&ref=Simplify) | Long Beach, CA | 5d |
+| SoFi | [Software Engineer, Data Platform (Master's)](https://go.vansh.nyc/1Sn?utm_source=github-vansh-ouckah) | Seattle, WA | 5d |
+| The Travelers Companies | [Technical Product Owner (IAM - Cybersecurity)](https://zapply.jobs/l/d/workday-travelers-external-R-52096?s=gh-new-grad-software-engineering-jobs-2027) | GA Atlanta | 5d |
+| Affirm | [Software Engineer 1 - Fullstack - Disputes Platform](https://job-boards.greenhouse.io/affirm/jobs/8221921003?utm_source=Simplify&ref=Simplify) | Remote in USA | 6d |
+| Affirm | [Software Engineer I, Fullstack (Disputes Platform)](https://zapply.jobs/l/d/greenhouse-affirm-8221921003?s=gh-new-grad-software-engineering-jobs-2027) | Remote US | 6d |
+| Boeing | [Entry-Level Software Test Engineer](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026526326?s=gh-new-grad-software-engineering-jobs-2027) | Maryland Heights, MO | 6d |
+| Eaton | [Embedded Software Specialist](https://zapply.jobs/l/d/eightfold-eaton-687240528195?s=gh-new-grad-software-engineering-jobs-2027) | Moon Township, Pennsylvania,... | 6d |
+| Esri | [C++ Software Developer I - Raster Analysis](https://zapply.jobs/l/d/greenhouse-esri-5312170007?s=gh-new-grad-software-engineering-jobs-2027) | Redlands, CA | 6d |
+| GDIT | [Systems Engineer Junior to Senior LEVELS](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ224299?s=gh-new-grad-software-engineering-jobs-2027) | MD Germantown | 6d |
+| GDIT | [Application Security Engineer Junior](https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232973?s=gh-new-grad-software-engineering-jobs-2027) | USA VA Ashburn | 6d |
+| Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/23237?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Olathe, KS | 6d |
+| General Dynamics Mission Systems | [Software Engineer Entry Level](https://careers-gdms.icims.com/jobs/84313/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Huntsville, AL | 6d |
 | Intuit | [Software Engineer 1 Mobile Developer - Native iOS](https://jobs.intuit.com/job/toronto/swe-1-mobile-developer-native-ios/27595/104048618704?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 6d |
-| Intuitive Research and Technology Corporation | [Entry Level Software Engineer](https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168?utm_source=Simplify&ref=Simplify) | Huntsville, AL | 6d |
-| Meyer Distributing | [Junior Full Stack Developer](https://go.vansh.nyc/1Nk?utm_source=github-vansh-ouckah) | Indianapolis, IN | 6d |
-| Meyer Distributing | [Junior Full Stack Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129?utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 6d |
-| Motorola Solutions | [Security Operations Center (SOC) Analyst I (Night Shift)](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R69918?s=gh-new-grad-software-engineering-jobs-2027) | Schaumburg, IL | 6d |
-| Northrop Grumman | [Security Coordinator 2/3](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262477?s=gh-new-grad-software-engineering-jobs-2027) | United States-Alabama-Huntsville | 6d |
-| Northrop Grumman | [Missile Tracking Systems Specialist - Level 3 or 4 (AHT)](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10246162?s=gh-new-grad-software-engineering-jobs-2027) | United States-Colorado-Boulder | 6d |
-| PowerSchool Group | [Associate Software Engineer](https://go.vansh.nyc/1Ov?utm_source=github-vansh-ouckah) | Plano, TX | 6d |
-| Scout AI | [Software Engineer New Grad - Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 6d |
-| Sparksoft | [Junior Software Engineer](https://go.vansh.nyc/1Nz?utm_source=github-vansh-ouckah) | Columbia, MD | 6d |
-| Sparksoft | [Junior Software Engineer](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007?utm_source=Simplify&ref=Simplify) | Columbia, MD | 6d |
-| Verkada | [Embedded Software Engineer - University Graduate 2027](https://zapply.jobs/l/d/greenhouse-verkada-5298961007?s=gh-new-grad-software-engineering-jobs-2027) | San Mateo, CA United States | 6d |
-| Verkada | [New Grad 2027: Embedded Software Engineer](https://go.vansh.nyc/1NL?utm_source=github-vansh-ouckah) | San Mateo, CA | 6d |
-| Booz Allen | [New Grad 2027: Software Engineer 🇺🇸](https://go.vansh.nyc/1MP?utm_source=github-vansh-ouckah) | Rome, NY | 7d |
-| Fiserv | [Software Development Engineering - Advisor I](https://zapply.jobs/l/d/workday-fiserv-ext-R-10382096?s=gh-new-grad-software-engineering-jobs-2027) | Alpharetta Georgia | 7d |
-| Leidos | [Junior Cloud/SecDevOps Engineer](https://zapply.jobs/l/d/workday-leidos-external-R-00197888?s=gh-new-grad-software-engineering-jobs-2027) | Clarksburg, WV | 7d |
+| L3Harris Technologies | [Associate, Software Engineer](https://go.vansh.nyc/1Rf?utm_source=github-vansh-ouckah) | Troutman, FL | 6d |
+| Motorola Solutions | [Security Operations Center (SOC) Analyst I](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70834?s=gh-new-grad-software-engineering-jobs-2027) | San Antonio, TX | 6d |
+| NVIDIA | [Backend Compiler Engineer](https://go.vansh.nyc/1Ps?utm_source=github-vansh-ouckah) | Santa Clara, CA | 6d |
+| Nike | [Software Engineer I](https://zapply.jobs/l/d/workday-nike-nke-R-97300?s=gh-new-grad-software-engineering-jobs-2027) | Beaverton, Oregon | 6d |
+| Nike | [Software Engineer 1 - CP&I](https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-97300?utm_source=Simplify&ref=Simplify) | Beaverton, OR | 6d |
+| RTX | [Software Engineer 1](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineer-I--Onsite-_01892376?utm_source=Simplify&ref=Simplify) | Sterling, VA | 6d |
+| Scout AI | [New Grad 2027: Software Engineer, Agent Harnessing](https://go.vansh.nyc/1Op?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 6d |
+| ASML | [Optical Fabrication Technician CWW - Backend Nights(6:00PM-6:00AM)](https://zapply.jobs/l/d/workday-asml-asmlext1-J-00355588?s=gh-new-grad-software-engineering-jobs-2027) | Wilton, CT, USA | 7d |
+| Apple | [Database Systems SRE, ASE Coordination SRE](https://zapply.jobs/l/d/apple-200697078?s=gh-new-grad-software-engineering-jobs-2027) | Seattle | 7d |
+| BAE Systems | [2027 Entry Level Software Engineer](https://zapply.jobs/l/d/phenom-bae-systems-128864BR?s=gh-new-grad-software-engineering-jobs-2027) | San Diego, California | 7d |
+| Boeing | [Software Systems Engineer (Experienced or Senior)](https://zapply.jobs/l/d/workday-boeing-external-careers-JR2026528032?s=gh-new-grad-software-engineering-jobs-2027) | Albuquerque, NM | 7d |
+| ByteDance | [New Grad 2027: Software Engineer, CIS](https://go.vansh.nyc/1Nq?utm_source=github-vansh-ouckah) | San Jose, CA | 7d |
+| ByteDance | [New Grad 2027: Software Engineer (Infrastructure Distributed Storage)](https://go.vansh.nyc/1NR?utm_source=github-vansh-ouckah) | San Jose, CA | 7d |
+| CAE | [Avionics Software Engineer](https://go.vansh.nyc/1Oo?utm_source=github-vansh-ouckah) | Arlington, TX | 7d |
+| Coco Robotics | [System Software Engineer](https://go.vansh.nyc/1ND?utm_source=github-vansh-ouckah) | Palo Alto, CA, San Francisco, CA, Los Angeles, CA | 7d |
+| General Atomics | [Supervisor Software Engineering](https://zapply.jobs/l/d/brassring-general-atomics-5233307?s=gh-new-grad-software-engineering-jobs-2027) | Poway, California | 7d |
+| Intuitive Research and Technology Corporation | [Entry Level Software Engineer](https://intuitive.wd1.myworkdayjobs.com/irtc_careers/job/Huntsville-AL/Entry-Level-Software-Engineer_2627-168?utm_source=Simplify&ref=Simplify) | Huntsville, AL | 7d |
+| Marvell | [Software/Firmware Engineer - Early Career (Dec 2026/Jan 2027 Start)](https://zapply.jobs/l/d/workday-marvell-marvellcareers-2604933?s=gh-new-grad-software-engineering-jobs-2027) | Santa Clara, CA | 7d |
+| Meyer Distributing | [Junior Full Stack Developer](https://go.vansh.nyc/1Nk?utm_source=github-vansh-ouckah) | Indianapolis, IN | 7d |
+| Meyer Distributing | [Junior Full Stack Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699129?utm_source=Simplify&ref=Simplify) | Indianapolis, IN | 7d |
 | NVIDIA | [Applied Systems Engineering Rotation Engineer - New College Graduate 2026](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2024713?s=gh-new-grad-software-engineering-jobs-2027) | US, CA, Santa Clara | 7d |
-| Northrop Grumman | [Associate Embedded Software Engineer 🇺🇸](https://go.vansh.nyc/1MN?utm_source=github-vansh-ouckah) | Roy, UT | 7d |
-| Northrop Grumman | [New Grad 2027: Software Engineer 🇺🇸](https://go.vansh.nyc/1Ng?utm_source=github-vansh-ouckah) | Dulles, VA | 7d |
-| Perplexity AI | [Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives](https://go.vansh.nyc/1Md?utm_source=github-vansh-ouckah) | Washington, DC, San Francisco, CA | 7d |
-| Rocket Companies | [Software Engineer I](https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-083895?s=gh-new-grad-software-engineering-jobs-2027) | Detroit, MI | 7d |
+| PowerSchool Group | [Associate Software Engineer](https://go.vansh.nyc/1Ov?utm_source=github-vansh-ouckah) | Plano, TX | 7d |
+| Scout AI | [Software Engineer New Grad - Agent Harnessing](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 7d |
 | Sonos | [Junior Software Development Engineer, Web](https://zapply.jobs/l/d/workday-sonos-sonos-R2912?s=gh-new-grad-software-engineering-jobs-2027) | Boston, MA | 7d |
-| Swarm Aero | [Software Engineer, Real-Time Systems (Early Career)](https://zapply.jobs/l/d/ashby-swarmaero-7d3783c5-f98c-4def-8c33-6de907aab30e?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco | 7d |
-| XPENG Motors | [Software Engineer - Computing Platform (New Graduate)](https://zapply.jobs/l/d/greenhouse-xpengmotors-8962912002?s=gh-new-grad-software-engineering-jobs-2027) | Santa Clara, CA | 7d |
-| Rivet Industries | [Software Engineer New Grad - XR Team](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true&utm_source=Simplify&ref=Simplify) | Bellevue, WA | 8d |
-| Orion Digital | [Junior Full Stack AI Engineer](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer?utm_source=Simplify&ref=Simplify) | Remote in Canada | 10d |
-| Synectic Solutions | [Software Engineer 1](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I?utm_source=Simplify&ref=Simplify) | Norco, CA | 10d |
-| Tesco | [Software Development Engineer 1](https://tesco.avature.net/en_GB/careers/JobDetail/218753?utm_source=Simplify&ref=Simplify) | United Kingdom | 10d |
-| M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (AI & Engineering Platforms)](https://go.vansh.nyc/1Ln?utm_source=github-vansh-ouckah) | Buffalo, NY | 11d |
-| M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (Commercial Application Development)](https://go.vansh.nyc/1Lm?utm_source=github-vansh-ouckah) | Buffalo, NY | 11d |
-| Scout AI | [Software Engineer New Grad - Core Systems](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 11d |
-| Scout AI | [New Grad 2027: Software Engineer, Core Systems](https://go.vansh.nyc/1K4?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 11d |
-| WELLSTAR Technologies | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer?utm_source=Simplify&ref=Simplify) | Remote in Canada | 11d |
-| WELLSTAR Technologies | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer?utm_source=Simplify&ref=Simplify) | Remote in Canada | 11d |
-| Cisco | [Software Developer I](https://go.vansh.nyc/1KK?utm_source=github-vansh-ouckah) | Ottawa, Canada | 12d |
-| Deloitte | [Software Engineer](https://go.vansh.nyc/1IT?utm_source=github-vansh-ouckah) | Nashville, TN | 12d |
-| Hitachi | [Software Analyst](https://go.vansh.nyc/1KL?utm_source=github-vansh-ouckah) | Toronto, Canada | 12d |
-| Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Reverse Engineer - Systems Exploitation](https://go.vansh.nyc/1IZ?utm_source=github-vansh-ouckah) | Laurel, MD | 12d |
-| Manufacturers and Traders Trust | [New Grad 2027: Technology Development Program - Software Engineering, Identity & Risk Technology](https://go.vansh.nyc/1Ks?utm_source=github-vansh-ouckah) | Buffalo, NY | 12d |
-| Parallel Web Systems | [Software Engineer - Developer Experience](https://go.vansh.nyc/1JH?utm_source=github-vansh-ouckah) | Palo Alto, CA, San Francisco, CA, New York, NY | 12d |
-| Parallel Web Systems | [Early Career Software Engineer - Developer Experience](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true&utm_source=Simplify&ref=Simplify) | Palo Alto, CA SF NYC | 12d |
-| Sonos | [Junior Software Development Engineer - Web](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912?utm_source=Simplify&ref=Simplify) | Boston, MA Seattle, WA | 12d |
-| Veeva Systems | [New Grad 2027: Associate Software Engineer 🛂](https://go.vansh.nyc/1IJ?utm_source=github-vansh-ouckah) | Raleigh, NC | 12d |
-| Veeva Systems | [Associate Software Engineer New Grad](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 12d |
+| Sparksoft | [Junior Software Engineer](https://go.vansh.nyc/1Nz?utm_source=github-vansh-ouckah) | Columbia, MD | 7d |
+| Sparksoft | [Junior Software Engineer](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007?utm_source=Simplify&ref=Simplify) | Columbia, MD | 7d |
+| Verkada | [New Grad 2027: Embedded Software Engineer](https://go.vansh.nyc/1NL?utm_source=github-vansh-ouckah) | San Mateo, CA | 7d |
+| Verkada | [Embedded Software Engineer - University Graduate 2027](https://zapply.jobs/l/d/greenhouse-verkada-5298961007?s=gh-new-grad-software-engineering-jobs-2027) | San Mateo, CA United States | 7d |
+| Booz Allen | [New Grad 2027: Software Engineer 🇺🇸](https://go.vansh.nyc/1MP?utm_source=github-vansh-ouckah) | Rome, NY | 8d |
+| Northrop Grumman | [New Grad 2027: Software Engineer 🇺🇸](https://go.vansh.nyc/1Ng?utm_source=github-vansh-ouckah) | Dulles, VA | 8d |
+| Northrop Grumman | [Associate Embedded Software Engineer 🇺🇸](https://go.vansh.nyc/1MN?utm_source=github-vansh-ouckah) | Roy, UT | 8d |
+| Perplexity AI | [Member of Technical Staff - Software Engineer, AI Policy and Strategic Initiatives](https://go.vansh.nyc/1Md?utm_source=github-vansh-ouckah) | Washington, DC, San Francisco, CA | 8d |
+| Rivet Industries | [Software Engineer New Grad - XR Team](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df/application?embed=true&utm_source=Simplify&ref=Simplify) | Bellevue, WA | 9d |
+| Orion Digital | [Junior Full Stack AI Engineer](https://mogo.applytojob.com/apply/yLhCvCiypq/Junior-Full-Stack-AI-Engineer?utm_source=Simplify&ref=Simplify) | Remote in Canada | 11d |
+| Synectic Solutions | [Software Engineer 1](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I?utm_source=Simplify&ref=Simplify) | Norco, CA | 11d |
+| Tesco | [Software Development Engineer 1](https://tesco.avature.net/en_GB/careers/JobDetail/218753?utm_source=Simplify&ref=Simplify) | United Kingdom | 11d |
+| M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (Commercial Application Development)](https://go.vansh.nyc/1Lm?utm_source=github-vansh-ouckah) | Buffalo, NY | 12d |
+| M&T Bank | [New Grad 2027: Technology Development Program - Software Engineering (AI & Engineering Platforms)](https://go.vansh.nyc/1Ln?utm_source=github-vansh-ouckah) | Buffalo, NY | 12d |
+| Scout AI | [New Grad 2027: Software Engineer, Core Systems](https://go.vansh.nyc/1K4?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 12d |
+| Scout AI | [Software Engineer New Grad - Core Systems](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 12d |
+| WELLSTAR Technologies | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/URnVV0S4yQ/Junior-Software-Developer?utm_source=Simplify&ref=Simplify) | Remote in Canada | 12d |
+| WELLSTAR Technologies | [Junior Software Developer](https://wellhealthtechnologiescorp.applytojob.com/apply/5kq5CE1n76/Junior-Software-Developer?utm_source=Simplify&ref=Simplify) | Remote in Canada | 12d |
 | WELLSTAR Technologies | [Junior Software Developer](https://go.vansh.nyc/1JU?utm_source=github-vansh-ouckah) | Remote, Canada | 12d |
-| XPENG Motors | [Software Engineer New Grad - Computing Platform](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 12d |
-| XPENG Motors | [New Grad: Software Engineer - Computing Platform](https://go.vansh.nyc/1Jt?utm_source=github-vansh-ouckah) | Santa Clara, CA | 12d |
-| Amentum | [Software Engineer 1](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222?utm_source=Simplify&ref=Simplify) | Hanover, MD | 13d |
-| Datalab USA | [Production Programmer – Entry Level SQL Developer](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply?utm_source=Simplify&ref=Simplify) | Germantown, MD | 13d |
-| GHD | [Developer](https://go.vansh.nyc/1HF?utm_source=github-vansh-ouckah) | Farmington Hills, MI, King of Prussia, PA, Houston, TX, Dallas, TX, Philadelphia, PA, Rosemont, IL, Chicago, IL, Golden, CO | 13d |
-| Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/19953?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chandler, AZ | 13d |
-| Iridium Communications | [Software Test Engineer I](https://go.vansh.nyc/1HZ?utm_source=github-vansh-ouckah) | Chandler, AZ | 13d |
-| PayPal | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Io?utm_source=github-vansh-ouckah) | San Jose, CA, Chicago, IL, Austin, TX | 13d |
-| Peraton | [New Grad 2027: Software Engineering, Ignite Innovator Pgm](https://go.vansh.nyc/1I8?utm_source=github-vansh-ouckah) | Blacksburg, VA | 13d |
-| Serko | [Software Engineer 1](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply?utm_source=Simplify&ref=Simplify) | Seattle, WA | 13d |
+| Cisco | [Software Developer I](https://go.vansh.nyc/1KK?utm_source=github-vansh-ouckah) | Ottawa, Canada | 13d |
+| Deloitte | [Software Engineer](https://go.vansh.nyc/1IT?utm_source=github-vansh-ouckah) | Nashville, TN | 13d |
+| Hitachi | [Software Analyst](https://go.vansh.nyc/1KL?utm_source=github-vansh-ouckah) | Toronto, Canada | 13d |
+| Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Reverse Engineer - Systems Exploitation](https://go.vansh.nyc/1IZ?utm_source=github-vansh-ouckah) | Laurel, MD | 13d |
+| Manufacturers and Traders Trust | [New Grad 2027: Technology Development Program - Software Engineering, Identity & Risk Technology](https://go.vansh.nyc/1Ks?utm_source=github-vansh-ouckah) | Buffalo, NY | 13d |
+| Parallel Web Systems | [Early Career Software Engineer - Developer Experience](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application?embed=true&utm_source=Simplify&ref=Simplify) | Palo Alto, CA SF NYC | 13d |
+| Parallel Web Systems | [Software Engineer - Developer Experience](https://go.vansh.nyc/1JH?utm_source=github-vansh-ouckah) | Palo Alto, CA, San Francisco, CA, New York, NY | 13d |
+| Sonos | [Junior Software Development Engineer - Web](https://sonos.wd1.myworkdayjobs.com/Sonos/job/Boston-MA/Junior-Software-Development-Engineer--Web_R2912?utm_source=Simplify&ref=Simplify) | Boston, MA Seattle, WA | 13d |
+| Veeva Systems | [New Grad 2027: Associate Software Engineer 🛂](https://go.vansh.nyc/1IJ?utm_source=github-vansh-ouckah) | Raleigh, NC | 13d |
+| Veeva Systems | [Associate Software Engineer New Grad](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f/apply?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 13d |
+| XPENG Motors | [Software Engineer New Grad - Computing Platform](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 13d |
+| XPENG Motors | [New Grad: Software Engineer - Computing Platform](https://go.vansh.nyc/1Jt?utm_source=github-vansh-ouckah) | Santa Clara, CA | 13d |
+| Amentum | [Software Engineer 1](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0176222?utm_source=Simplify&ref=Simplify) | Hanover, MD | 14d |
+| Datalab USA | [Production Programmer – Entry Level SQL Developer](https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply?utm_source=Simplify&ref=Simplify) | Germantown, MD | 14d |
+| GHD | [Developer](https://go.vansh.nyc/1HF?utm_source=github-vansh-ouckah) | Farmington Hills, MI, King of Prussia, PA, Houston, TX, Dallas, TX, Philadelphia, PA, Rosemont, IL, Chicago, IL, Golden, CO | 14d |
+| Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/19953?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Chandler, AZ | 14d |
 | Inductive Automation | [Software Solutions Engineer I (Hybrid - Folsom, CA)](https://zapply.jobs/l/d/ashby-inductive-automation-llc-1942308d-84ac-4feb-83f0-5d16a1f2c0bf?s=gh-new-grad-software-engineering-jobs-2027) | Folsom, CA | 14d |
-| MITRE | [Associate Wireless Security Engineer](https://go.vansh.nyc/1Kb?utm_source=github-vansh-ouckah) | Bedford, MA | 14d |
-| Sorenson | [Software Engineer](https://go.vansh.nyc/1Hx?utm_source=github-vansh-ouckah) | Salt Lake City, UT | 14d |
-| Thorlabs | [Photonics Systems Engineer I](https://zapply.jobs/l/d/workable-thorlabs-94444F7056?s=gh-new-grad-software-engineering-jobs-2027) | Newton, New Jersey | 14d |
+| Iridium Communications | [Software Test Engineer I](https://go.vansh.nyc/1HZ?utm_source=github-vansh-ouckah) | Chandler, AZ | 14d |
+| PayPal | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Io?utm_source=github-vansh-ouckah) | San Jose, CA, Chicago, IL, Austin, TX | 14d |
+| Peraton | [New Grad 2027: Software Engineering, Ignite Innovator Pgm](https://go.vansh.nyc/1I8?utm_source=github-vansh-ouckah) | Blacksburg, VA | 14d |
+| Serko | [Software Engineer 1](https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply?utm_source=Simplify&ref=Simplify) | Seattle, WA | 14d |
 | UPS | [Buildings and Systems Engineering Supervisor](https://zapply.jobs/l/d/phenom-ups-R26040543?s=gh-new-grad-software-engineering-jobs-2027) | PLAINFIELD, Indiana | 14d |
-| WebAI | [Junior Software Developer](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true&utm_source=Simplify&ref=Simplify) | Austin, TX | 14d |
 | Calyx Containers | [Junior Software Developer - Print & Packaging](https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging?utm_source=Simplify&ref=Simplify) | West Valley City, UT | 15d |
-| Sierra | [New Grad 2027: Software Engineer, Agent](https://go.vansh.nyc/1Gs?utm_source=github-vansh-ouckah) | San Francisco, CA | 15d |
-| Acuity Insurance | [Software Engineer 1](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=2621ceb4-172b-4f80-b042-b76aab90a2df&utm_source=Simplify&ref=Simplify) | Wisconsin | 16d |
-| Affirm | [Software Engineer 1 - Backend - Streaming Infra](https://job-boards.greenhouse.io/affirm/jobs/8201469003?utm_source=Simplify&ref=Simplify) | Remote in USA | 16d |
-| Affirm | [Software Engineer 1 - Backend - Streaming Infra](https://job-boards.greenhouse.io/affirm/jobs/8201471003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 16d |
-| Affirm | [Software Engineer 1 - Fullstack - Disputes Platform](https://job-boards.greenhouse.io/affirm/jobs/8196691003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 16d |
-| Gradient MSP | [Junior Full Stack Developer](https://gradientmsp.bamboohr.com/careers/72/?utm_source=Simplify&ref=Simplify) | Remote in Canada | 16d |
-| Phoenix Defense | [Software Engineer 1](https://recruiting2.ultipro.com/pho1004phox/JobBoard/acd90700-5979-43ba-b9f1-2d34847188e0/OpportunityDetail?opportunityId=887af972-6506-40d8-a121-db264168ce36&utm_source=Simplify&ref=Simplify) | United States | 16d |
-| Secureframe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Gh?utm_source=github-vansh-ouckah) | New York, NY | 16d |
-| Secureframe | [Software Engineer New Grad](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 16d |
-| CPI Card Group | [DevOps Engineer I 🛂](https://go.vansh.nyc/1EV?utm_source=github-vansh-ouckah) | Nashville, TN | 17d |
-| Cadence Design Systems | [Software Engineering, Verification IP Team](https://go.vansh.nyc/1Eq?utm_source=github-vansh-ouckah) | San Jose, CA | 17d |
-| Ciena | [New Grad: Embedded Software Developer](https://go.vansh.nyc/1Gr?utm_source=github-vansh-ouckah) | Ottawa, Canada | 17d |
-| Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/21486?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Salem, OR | 17d |
-| HPE | [Systems / Software Engineer I](https://go.vansh.nyc/1E0?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 17d |
-| Honeywell Aerospace | [New Grad 2027: Software Engineer 🇺🇸](https://go.vansh.nyc/1Ef?utm_source=github-vansh-ouckah) | Remote | 17d |
-| Honeywell Aerospace | [New Grad 2027: Software Engineering 🛂](https://go.vansh.nyc/1Ee?utm_source=github-vansh-ouckah) | Remote | 17d |
-| Honeywell Aerospace | [Software Engineering New Grad](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524?utm_source=Simplify&ref=Simplify) | United States | 17d |
-| Honeywell Aerospace | [Software Engineer 1](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431?utm_source=Simplify&ref=Simplify) | Clearwater, FL | 17d |
-| Lattice Semiconductor | [Junior BMC Firmware Engineer](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309?utm_source=Simplify&ref=Simplify) | Duluth, GA | 17d |
-| Logan A/C & Heat Services | [Junior Business Systems & Automation Developer](https://go.vansh.nyc/1EW?utm_source=github-vansh-ouckah) | Vandalia, OH | 17d |
-| NVIDIA | [New Grad 2027: Software Engineer, DL Kernel Libraries](https://go.vansh.nyc/1F0?utm_source=github-vansh-ouckah) | Santa Clara, CA | 17d |
-| Omnimed | [ML Developer - Junior or Intermediate](https://omnimed.bamboohr.com/careers/73/?utm_source=Simplify&ref=Simplify) | Cookshire-Eaton, QC, Canada | 17d |
+| MITRE | [Associate Wireless Security Engineer](https://go.vansh.nyc/1Kb?utm_source=github-vansh-ouckah) | Bedford, MA | 15d |
+| Sorenson | [Software Engineer](https://go.vansh.nyc/1Hx?utm_source=github-vansh-ouckah) | Salt Lake City, UT | 15d |
+| WebAI | [Junior Software Developer](https://jobs.ashbyhq.com/webai/571ff25a-c3ad-44f5-8f35-f4a7944899df/application?embed=true&utm_source=Simplify&ref=Simplify) | Austin, TX | 15d |
+| Sierra | [New Grad 2027: Software Engineer, Agent](https://go.vansh.nyc/1Gs?utm_source=github-vansh-ouckah) | San Francisco, CA | 16d |
+| Acuity Insurance | [Software Engineer 1](https://recruiting2.ultipro.com/her1001acfin/JobBoard/ab33798a-3521-417b-8db8-a8e435c475fa/OpportunityDetail?opportunityId=2621ceb4-172b-4f80-b042-b76aab90a2df&utm_source=Simplify&ref=Simplify) | Wisconsin | 17d |
+| Affirm | [Software Engineer 1 - Backend - Streaming Infra](https://job-boards.greenhouse.io/affirm/jobs/8201471003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 17d |
+| Affirm | [Software Engineer 1 - Backend - Streaming Infra](https://job-boards.greenhouse.io/affirm/jobs/8201469003?utm_source=Simplify&ref=Simplify) | Remote in USA | 17d |
+| Affirm | [Software Engineer 1 - Fullstack - Disputes Platform](https://job-boards.greenhouse.io/affirm/jobs/8196691003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 17d |
+| Gradient MSP | [Junior Full Stack Developer](https://gradientmsp.bamboohr.com/careers/72/?utm_source=Simplify&ref=Simplify) | Remote in Canada | 17d |
 | Oracle | [Software Engineer New Grad - Oracle Cloud Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350824?utm_source=Simplify&ref=Simplify) | Nashville, TN | 17d |
-| Red Arch Solutions | [Junior Software Engineer](https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 17d |
-| Williams International | [Engineer Software/Controls - Rotation](https://go.vansh.nyc/1Fl?utm_source=github-vansh-ouckah) | Pontiac, MI | 17d |
-| Amazon | [Post-Silicon Systems Validation Engineer I, Annapurna Labs](https://go.vansh.nyc/1D3?utm_source=github-vansh-ouckah) | Austin, TX | 18d |
-| GlobalFoundries | [New Grad 2027: Analyst, Data Systems and Automation](https://go.vansh.nyc/1CZ?utm_source=github-vansh-ouckah) | Austin, TX | 18d |
-| Hpe Simplivity | [Linux Software Engineer](https://go.vansh.nyc/1CL?utm_source=github-vansh-ouckah) | Roseville, CA | 18d |
-| Intelliforce-IT Solutions Group | [Junior Software Engineer - Prime](https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 18d |
+| Phoenix Defense | [Software Engineer 1](https://recruiting2.ultipro.com/pho1004phox/JobBoard/acd90700-5979-43ba-b9f1-2d34847188e0/OpportunityDetail?opportunityId=887af972-6506-40d8-a121-db264168ce36&utm_source=Simplify&ref=Simplify) | United States | 17d |
+| Secureframe | [Software Engineer New Grad](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 17d |
+| Secureframe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1Gh?utm_source=github-vansh-ouckah) | New York, NY | 17d |
+| CPI Card Group | [DevOps Engineer I 🛂](https://go.vansh.nyc/1EV?utm_source=github-vansh-ouckah) | Nashville, TN | 18d |
+| Cadence Design Systems | [Software Engineering, Verification IP Team](https://go.vansh.nyc/1Eq?utm_source=github-vansh-ouckah) | San Jose, CA | 18d |
+| Ciena | [New Grad: Embedded Software Developer](https://go.vansh.nyc/1Gr?utm_source=github-vansh-ouckah) | Ottawa, Canada | 18d |
+| Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/21486?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Salem, OR | 18d |
+| HPE | [Systems / Software Engineer I](https://go.vansh.nyc/1E0?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 18d |
+| Honeywell Aerospace | [Software Engineering New Grad](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524?utm_source=Simplify&ref=Simplify) | United States | 18d |
+| Honeywell Aerospace | [Software Engineer 1](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431?utm_source=Simplify&ref=Simplify) | Clearwater, FL | 18d |
+| Honeywell Aerospace | [New Grad 2027: Software Engineering 🛂](https://go.vansh.nyc/1Ee?utm_source=github-vansh-ouckah) | Remote | 18d |
+| Honeywell Aerospace | [New Grad 2027: Software Engineer 🇺🇸](https://go.vansh.nyc/1Ef?utm_source=github-vansh-ouckah) | Remote | 18d |
 | Koch Industries | [Software Engineer - AI Agents](https://go.vansh.nyc/1DC?utm_source=github-vansh-ouckah) | Fremont, CA | 18d |
-| Lockheed Martin | [Embedded Software Engineer 🇺🇸](https://go.vansh.nyc/1CI?utm_source=github-vansh-ouckah) | Littleton, CO | 18d |
-| Lockheed Martin | [Embedded Software Engineer 🇺🇸](https://go.vansh.nyc/1CH?utm_source=github-vansh-ouckah) | Littleton, CO | 18d |
-| SpaceX | [Software Engineer, Alerts](https://go.vansh.nyc/1D5?utm_source=github-vansh-ouckah) | Redmond, WA | 18d |
-| SpaceX | [Backend Software Engineer, GNC](https://go.vansh.nyc/1D4?utm_source=github-vansh-ouckah) | Redmond, WA | 18d |
-| Trinzic | [Junior Software Engineer](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689?utm_source=Simplify&ref=Simplify) | Beavercreek, OH | 18d |
-| Wyetech | [Software Engineer 0 – Full Stack Development](https://wyetech.applytojob.com/apply/orUQyoZnAb/SWE0Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 18d |
-| Amazon | [New Grad 2027: Software Development Engineer, Robotics](https://go.vansh.nyc/1C2?utm_source=github-vansh-ouckah) | Austin, TX | 19d |
-| Cummins | [New Grad 2027: Electronic Systems Engineer - Software](https://go.vansh.nyc/1Ce?utm_source=github-vansh-ouckah) | Galesburg, MI | 19d |
-| Fortinet | [Early Careers Software Developer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 19d |
-| Kira Learning | [Software Engineer Entry Level](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7/application?embed=true&utm_source=Simplify&ref=Simplify) | SF NYC | 19d |
-| Utilidata | [Embedded Firmware Engineer](https://go.vansh.nyc/1BT?utm_source=github-vansh-ouckah) | Remote | 19d |
-| CrossCountry Consulting | [Junior Forward Deployed Software Engineer](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply?utm_source=Simplify&ref=Simplify) | McLean, VA | 20d |
-| Flexspring | [New Grad: AI Model Training and Deployment Developer](https://go.vansh.nyc/1B5?utm_source=github-vansh-ouckah) | Montreal, Canada | 20d |
-| Fortinet | [Embedded Software Engineer - Early Careers](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 20d |
-| Fortinet | [Early Careers: Software Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 20d |
-| Kraun Electric | [Junior Software Developer](https://go.vansh.nyc/1B4?utm_source=github-vansh-ouckah) | St. Catharines, Canada | 20d |
-| Laborie Medical Technologies | [Software Engineer 1](https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Portsmouth, NH | 20d |
-| Micron Technology | [Software Engineer](https://go.vansh.nyc/1C3?utm_source=github-vansh-ouckah) | Boise, ID | 20d |
-| Mirantis | [New Grad: Software Engineer - Backend - Go](https://go.vansh.nyc/1BV?utm_source=github-vansh-ouckah) | Raleigh, NC | 20d |
+| Lattice Semiconductor | [Junior BMC Firmware Engineer](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Duluth-Georgia/Junior-BMC-Firmware-Engineer_R-103309?utm_source=Simplify&ref=Simplify) | Duluth, GA | 18d |
+| Logan A/C & Heat Services | [Junior Business Systems & Automation Developer](https://go.vansh.nyc/1EW?utm_source=github-vansh-ouckah) | Vandalia, OH | 18d |
+| NVIDIA | [New Grad 2027: Software Engineer, DL Kernel Libraries](https://go.vansh.nyc/1F0?utm_source=github-vansh-ouckah) | Santa Clara, CA | 18d |
+| Omnimed | [ML Developer - Junior or Intermediate](https://omnimed.bamboohr.com/careers/73/?utm_source=Simplify&ref=Simplify) | Cookshire-Eaton, QC, Canada | 18d |
+| Red Arch Solutions | [Junior Software Engineer](https://redarchsolutions.applytojob.com/apply/SjXMZVX4He/Jr-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 18d |
+| Williams International | [Engineer Software/Controls - Rotation](https://go.vansh.nyc/1Fl?utm_source=github-vansh-ouckah) | Pontiac, MI | 18d |
+| Amazon | [Post-Silicon Systems Validation Engineer I, Annapurna Labs](https://go.vansh.nyc/1D3?utm_source=github-vansh-ouckah) | Austin, TX | 19d |
+| GlobalFoundries | [New Grad 2027: Analyst, Data Systems and Automation](https://go.vansh.nyc/1CZ?utm_source=github-vansh-ouckah) | Austin, TX | 19d |
+| Hpe Simplivity | [Linux Software Engineer](https://go.vansh.nyc/1CL?utm_source=github-vansh-ouckah) | Roseville, CA | 19d |
+| Intelliforce-IT Solutions Group | [Junior Software Engineer - Prime](https://intelliforceitsolutionsgroup.applytojob.com/apply/kocWKm5EhT/Junior-Software-Engineer-Prime?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 19d |
+| Lockheed Martin | [Embedded Software Engineer 🇺🇸](https://go.vansh.nyc/1CI?utm_source=github-vansh-ouckah) | Littleton, CO | 19d |
+| Lockheed Martin | [Embedded Software Engineer 🇺🇸](https://go.vansh.nyc/1CH?utm_source=github-vansh-ouckah) | Littleton, CO | 19d |
+| SpaceX | [Software Engineer, Alerts](https://go.vansh.nyc/1D5?utm_source=github-vansh-ouckah) | Redmond, WA | 19d |
+| SpaceX | [Backend Software Engineer, GNC](https://go.vansh.nyc/1D4?utm_source=github-vansh-ouckah) | Redmond, WA | 19d |
+| Trinzic | [Junior Software Engineer](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689?utm_source=Simplify&ref=Simplify) | Beavercreek, OH | 19d |
+| Wyetech | [Software Engineer 0 – Full Stack Development](https://wyetech.applytojob.com/apply/orUQyoZnAb/SWE0Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 19d |
+| Amazon | [New Grad 2027: Software Development Engineer, Robotics](https://go.vansh.nyc/1C2?utm_source=github-vansh-ouckah) | Austin, TX | 20d |
+| Cummins | [New Grad 2027: Electronic Systems Engineer - Software](https://go.vansh.nyc/1Ce?utm_source=github-vansh-ouckah) | Galesburg, MI | 20d |
+| Fortinet | [Early Careers Software Developer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 20d |
+| Kira Learning | [Software Engineer Entry Level](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7/application?embed=true&utm_source=Simplify&ref=Simplify) | SF NYC | 20d |
 | Mirantis | [Software Engineer New Grad - Backend - Go](https://jobs.smartrecruiters.com/Mirantis/744000162186029?utm_source=Simplify&ref=Simplify) | Raleigh, NC | 20d |
+| Mirantis | [New Grad: Software Engineer - Backend - Go](https://go.vansh.nyc/1BV?utm_source=github-vansh-ouckah) | Raleigh, NC | 20d |
+| Relativity Space | [Software Engineer 1 - Factory Platform](https://boards.greenhouse.io/relativity/jobs/8949325002?utm_source=Simplify&ref=Simplify) | Long Beach, CA | 20d |
 | Relativity Space | [Software Engineer I, Factory Platform](https://go.vansh.nyc/1BH?utm_source=github-vansh-ouckah) | Long Beach, CA | 20d |
+| Utilidata | [Embedded Firmware Engineer](https://go.vansh.nyc/1BT?utm_source=github-vansh-ouckah) | Remote | 20d |
 | Wyetech | [Cloud Software Engineer 1](https://wyetech.applytojob.com/apply/vH1nr4O9nO/Cloud-Software-Engineer-1?utm_source=Simplify&ref=Simplify) | Laurel, MD | 20d |
-| Wyetech | [Software Engineer 0 or 1](https://wyetech.applytojob.com/apply/7d200RlbqP/Software-Engineer-Skill-Level-0-Or-1?utm_source=Simplify&ref=Simplify) | United States | 20d |
 | Wyetech | [Software Engineer 0](https://wyetech.applytojob.com/apply/9N1fCIgQkv/SWE-0-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 20d |
-| Anduril | [2027 New Grad Information Security Engineer](https://zapply.jobs/l/d/greenhouse-andurilindustries-5270839007?s=gh-new-grad-software-engineering-jobs-2027) | Costa Mesa, California, United... | 21d |
-| Canonical | [New Grad 2027: Graduate Software Engineer - Open Source and Linux](https://go.vansh.nyc/1Bw?utm_source=github-vansh-ouckah) | Remote | 21d |
-| Velocity Explorations | [Software Engineer](https://go.vansh.nyc/1As?utm_source=github-vansh-ouckah) | Patrick AFB, FL | 21d |
+| CrossCountry Consulting | [Junior Forward Deployed Software Engineer](https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe/apply?utm_source=Simplify&ref=Simplify) | McLean, VA | 21d |
+| Flexspring | [New Grad: AI Model Training and Deployment Developer](https://go.vansh.nyc/1B5?utm_source=github-vansh-ouckah) | Montreal, Canada | 21d |
+| Fortinet | [Embedded Software Engineer - Early Careers](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 21d |
+| Fortinet | [Early Careers: Software Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 21d |
+| Kraun Electric | [Junior Software Developer](https://go.vansh.nyc/1B4?utm_source=github-vansh-ouckah) | St. Catharines, Canada | 21d |
+| Laborie Medical Technologies | [Software Engineer 1](https://jobs.jobvite.com/laborie/job/oQOXAfwV?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Portsmouth, NH | 21d |
+| Micron Technology | [Software Engineer](https://go.vansh.nyc/1C3?utm_source=github-vansh-ouckah) | Boise, ID | 21d |
+| Thorlabs | [Photonics Systems Engineer I](https://zapply.jobs/l/d/workable-thorlabs-94444F7056?s=gh-new-grad-software-engineering-jobs-2027) | Newton, New Jersey | 21d |
+| Wyetech | [Software Engineer 0 or 1](https://wyetech.applytojob.com/apply/7d200RlbqP/Software-Engineer-Skill-Level-0-Or-1?utm_source=Simplify&ref=Simplify) | United States | 21d |
 | AlphaOne Robotics | [Junior Robotics Software Engineer](https://go.vansh.nyc/1Ar?utm_source=github-vansh-ouckah) | Dallas, TX | 22d |
-| Miraterra | [Associate Software Developer](https://go.vansh.nyc/1At?utm_source=github-vansh-ouckah) | Toronto, Canada | 22d |
-| SpaceX | [Full Stack Software Engineer (Starlink)](https://go.vansh.nyc/1zZ?utm_source=github-vansh-ouckah) | Palo Alto, CA | 22d |
+| Canonical | [New Grad 2027: Graduate Software Engineer - Open Source and Linux](https://go.vansh.nyc/1Bw?utm_source=github-vansh-ouckah) | Remote | 22d |
+| Velocity Explorations | [Software Engineer](https://go.vansh.nyc/1As?utm_source=github-vansh-ouckah) | Patrick AFB, FL | 22d |
 | Ingalls Shipbuilding | [Software Development Engineer 1 🇺🇸](https://go.vansh.nyc/1A0?utm_source=github-vansh-ouckah) | Newport News, VA | 23d |
-| Integrated Biosciences | [Software Engineer - Robotics (Master's)](https://go.vansh.nyc/1zA?utm_source=github-vansh-ouckah) | Redwood City, CA | 23d |
+| Miraterra | [Associate Software Developer](https://go.vansh.nyc/1At?utm_source=github-vansh-ouckah) | Toronto, Canada | 23d |
+| SpaceX | [Full Stack Software Engineer (Starlink)](https://go.vansh.nyc/1zZ?utm_source=github-vansh-ouckah) | Palo Alto, CA | 23d |
 | Cummins | [New Grad 2027: Systems Engineer](https://go.vansh.nyc/1zp?utm_source=github-vansh-ouckah) | Seymour, IN | 24d |
+| Integrated Biosciences | [Software Engineer - Robotics (Master's)](https://go.vansh.nyc/1zA?utm_source=github-vansh-ouckah) | Redwood City, CA | 24d |
 | Intuit | [Graduate Software Engineer 1](https://jobs.intuit.com/job/london/graduate-software-engineer-1/27595/103261389616?utm_source=Simplify&ref=Simplify) | London, UK | 24d |
-| Sierra Nevada Corporation | [Software Engineer 1](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292?utm_source=Simplify&ref=Simplify) | Lone Tree, CO | 24d |
 | Affirm | [Software Engineer 1, Backend, Continuous Delivery](https://go.vansh.nyc/1yc?utm_source=github-vansh-ouckah) | Remote, Canada | 25d |
-| Affirm | [Software Engineer 1 - Backend - Continuous Delivery](https://job-boards.greenhouse.io/affirm/jobs/8181185003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 25d |
-| Affirm | [Software Engineer 1 - Backend - Continuous Delivery](https://job-boards.greenhouse.io/affirm/jobs/8181183003?utm_source=Simplify&ref=Simplify) | Remote in USA | 25d |
-| Bask | [New Grad: Frontend Engineer](https://go.vansh.nyc/1wf?utm_source=github-vansh-ouckah) | Remote | 25d |
-| Bask Health | [Frontend Engineer New Grad](https://apply.workable.com/bask-health-1/j/95FB1074E4/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 25d |
-| Bask Health | [New Grad: Frontend Engineer](https://go.vansh.nyc/1wd?utm_source=github-vansh-ouckah) | Remote | 25d |
-| General Dynamics Mission Systems | [Platform Services Software Engineer Entry Level](https://careers-gdms.icims.com/jobs/80580/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Scottsdale, AZ | 25d |
-| Johns Hopkins Applied Physics Laboratory | [New Grad: Mission Modeling, Simulation & Software Engineer](https://go.vansh.nyc/1wC?utm_source=github-vansh-ouckah) | Laurel, MD | 25d |
-| Johns Hopkins Applied Physics Laboratory | [Mission Modeling, Simulation & Software Engineer New Grad](https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 25d |
-| RLI | [Associate Software Engineer](https://go.vansh.nyc/1yn?utm_source=github-vansh-ouckah) | Peoria, IL, Tempe, AZ | 25d |
-| ZettaSquared | [New Grad 2027: Forward Engineer / AI Developer 🛂](https://go.vansh.nyc/1ya?utm_source=github-vansh-ouckah) | Houston, TX | 25d |
-| Amazon | [New Grad 2027: Software Development Engineer, Amazon Dedicated Cloud 🇺🇸](https://go.vansh.nyc/1sv?utm_source=github-vansh-ouckah) | Seattle, WA | 26d |
-| Amazon | [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc?utm_source=Simplify&ref=Simplify) | 5 locationsSeattle, WA Jessup, MD Arlington County, Arlington, VA Denver, CO Herndon, VA | 26d |
-| Bask | [New Grad: Backend Engineer](https://go.vansh.nyc/1vk?utm_source=github-vansh-ouckah) | Remote | 26d |
-| Bask Health | [Junior Product Engineer - Interactive Experiences](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
-| Bask Health | [New Grad: Backend Engineer](https://go.vansh.nyc/1vF?utm_source=github-vansh-ouckah) | Remote | 26d |
-| Bask Health | [Junior Full Stack Engineer](https://apply.workable.com/bask-health-1/j/DFC51193B4/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
-| Bask Health | [Product Engineer New Grad](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
+| Sierra Nevada Corporation | [Software Engineer 1](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/Software-Engineer-I_R0031292?utm_source=Simplify&ref=Simplify) | Lone Tree, CO | 25d |
+| Bask | [New Grad: Frontend Engineer](https://go.vansh.nyc/1wf?utm_source=github-vansh-ouckah) | Remote | 26d |
 | Bask Health | [Backend Engineer New Grad](https://apply.workable.com/bask-health-1/j/472CF47F60/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
-| Bask Health | [Product Builder, Early Career](https://apply.workable.com/bask-health-1/j/854A2D27D1/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
-| Lanteris Space | [Simulation Software Engineer 🇺🇸](https://go.vansh.nyc/1wV?utm_source=github-vansh-ouckah) | Remote | 26d |
-| Rubrik | [Software Engineer - Virtual Platform](https://go.vansh.nyc/1vE?utm_source=github-vansh-ouckah) | Palo Alto, CA | 26d |
-| Salesforce | [New Grad: Software Engineering AMTS](https://go.vansh.nyc/1uI?utm_source=github-vansh-ouckah) | Palo Alto, CA, Seattle, WA, Indianapolis, IN, San Francisco, CA, Dallas, TX, New York, NY, Bellevue, WA | 26d |
-| Salesforce | [Software Engineering AMTS New Grad](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1?utm_source=Simplify&ref=Simplify) | 7 locationsPalo Alto, CA Seattle, WA Indianapolis, IN SF Dallas, TX NYC Bellevue, WA | 26d |
-| Salesforce | [Software Engineer New Grad](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047?utm_source=Simplify&ref=Simplify) | 7 locationsPalo Alto, CA Seattle, WA Indianapolis, IN SF Dallas, TX NYC Bellevue, WA | 26d |
-| SpaceX | [Software Engineer (Starship)](https://go.vansh.nyc/1wQ?utm_source=github-vansh-ouckah) | Starbase, TX | 26d |
-| SpaceX | [Software Engineer, Starship](https://go.vansh.nyc/1wP?utm_source=github-vansh-ouckah) | Hawthorne, CA | 26d |
-| Spring Venture Group | [DevOps Engineer I 🇺🇸](https://go.vansh.nyc/1v7?utm_source=github-vansh-ouckah) | Kansas City, MO | 26d |
-| Western Digital | [Software Engineer](https://go.vansh.nyc/1v8?utm_source=github-vansh-ouckah) | San Jose, CA | 26d |
-| edmentum | [Software Engineer 1](https://job-boards.greenhouse.io/edmentum/jobs/6255572004?utm_source=Simplify&ref=Simplify) | Bloomington, MN | 26d |
-| Anduril | [New Grad 2027: Information Security Engineer](https://go.vansh.nyc/1s4?utm_source=github-vansh-ouckah) | Costa Mesa, CA | 27d |
-| Cummins | [Electronic Systems Engineer - Software](https://go.vansh.nyc/1rL?utm_source=github-vansh-ouckah) | Columbus, IN | 27d |
-| Domino | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1q7?utm_source=github-vansh-ouckah) | New York, NY | 27d |
-| MITRE | [Associate Software Engineer 🇺🇸](https://go.vansh.nyc/1w5?utm_source=github-vansh-ouckah) | Clarksburg, WV | 27d |
-| Multi Media | [Software Engineer 1/2](https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs?utm_source=Simplify&ref=Simplify) | Remote in USA | 27d |
-| Natoma | [New Grad: Software Engineer](https://go.vansh.nyc/1rp?utm_source=github-vansh-ouckah) | Boston, MA | 27d |
-| Natoma | [New Grad: Software Engineer](https://go.vansh.nyc/1rq?utm_source=github-vansh-ouckah) | Boston, MA | 27d |
-| SambaNova | [New Grad: Cloud Platform Engineer](https://go.vansh.nyc/1qj?utm_source=github-vansh-ouckah) | Austin, TX, San Jose, CA | 27d |
-| Xperteez Technology | [New Grad: Software Engineer](https://go.vansh.nyc/1rD?utm_source=github-vansh-ouckah) | Remote | 27d |
-| Zingage | [New Grad: Software Engineer](https://go.vansh.nyc/1rE?utm_source=github-vansh-ouckah) | New York, NY | 27d |
-| CSI | [Software Engineer I, C#/.NET 🛂](https://go.vansh.nyc/1oL?utm_source=github-vansh-ouckah) | Paducah, KY, Valparaiso, IN | 28d |
-| CSI | [Software Engineer 1 - C#/.NET](https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739?utm_source=Simplify&ref=Simplify) | Paducah, KY Valparaiso, IN | 28d |
-| F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Perception 🇺🇸](https://go.vansh.nyc/1p5?utm_source=github-vansh-ouckah) | Washington, DC | 28d |
-| F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Autonomous Pilot Integration 🇺🇸](https://go.vansh.nyc/1p6?utm_source=github-vansh-ouckah) | Washington, DC | 28d |
-| F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Autonomy Capabilities 🇺🇸](https://go.vansh.nyc/1p7?utm_source=github-vansh-ouckah) | Remote | 28d |
-| Planview | [Software Engineer 1](https://careers.planview.com/jobs/5149?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Austin, TX | 28d |
-| SeatGeek | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1p1?utm_source=github-vansh-ouckah) | New York, NY | 28d |
-| Wolverine Trading | [New Grad: C++ Software Engineer](https://go.vansh.nyc/1oT?utm_source=github-vansh-ouckah) | Chicago, IL | 28d |
-| Wolverine Trading | [C++ Software Engineer New Grad](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Chicago, IL | 28d |
-| D3 | [New Grad: Backend Engineer](https://go.vansh.nyc/1mR?utm_source=github-vansh-ouckah) | Los Angeles, CA | 29d |
-| D3 | [New Grad: Frontend Engineer](https://go.vansh.nyc/1mS?utm_source=github-vansh-ouckah) | Los Angeles, CA | 29d |
-| Shield AI | [Software Engineer 1 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true&utm_source=Simplify&ref=Simplify) | United States | 29d |
+| Bask Health | [Product Engineer New Grad](https://apply.workable.com/bask-health-1/j/E7E44CA0FC/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
+| Bask Health | [Junior Full Stack Engineer](https://apply.workable.com/bask-health-1/j/DFC51193B4/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
+| Bask Health | [Junior Product Engineer - Interactive Experiences](https://apply.workable.com/bask-health-1/j/7B69E15EFA/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
+| Bask Health | [Frontend Engineer New Grad](https://apply.workable.com/bask-health-1/j/95FB1074E4/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 26d |
+| Bask Health | [New Grad: Frontend Engineer](https://go.vansh.nyc/1wd?utm_source=github-vansh-ouckah) | Remote | 26d |
+| General Dynamics Mission Systems | [Platform Services Software Engineer Entry Level](https://careers-gdms.icims.com/jobs/80580/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Scottsdale, AZ | 26d |
+| Johns Hopkins Applied Physics Laboratory | [Mission Modeling, Simulation & Software Engineer New Grad](https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 26d |
+| Johns Hopkins Applied Physics Laboratory | [New Grad: Mission Modeling, Simulation & Software Engineer](https://go.vansh.nyc/1wC?utm_source=github-vansh-ouckah) | Laurel, MD | 26d |
+| RLI | [Associate Software Engineer](https://go.vansh.nyc/1yn?utm_source=github-vansh-ouckah) | Peoria, IL, Tempe, AZ | 26d |
+| ZettaSquared | [New Grad 2027: Forward Engineer / AI Developer 🛂](https://go.vansh.nyc/1ya?utm_source=github-vansh-ouckah) | Houston, TX | 26d |
+| Amazon | [Software Development Engineer Early Career - Amazon Dedicated Cloud](https://amazon.jobs/en/jobs/10601956/software-development-engineer-amazon-dedicated-cloud-early-career-2027-amazon-dedicated-cloud-adc?utm_source=Simplify&ref=Simplify) | 5 locationsSeattle, WA Jessup, MD Arlington County, Arlington, VA Denver, CO Herndon, VA | 27d |
+| Amazon | [New Grad 2027: Software Development Engineer, Amazon Dedicated Cloud 🇺🇸](https://go.vansh.nyc/1sv?utm_source=github-vansh-ouckah) | Seattle, WA | 27d |
+| Bask | [New Grad: Backend Engineer](https://go.vansh.nyc/1vk?utm_source=github-vansh-ouckah) | Remote | 27d |
+| Bask Health | [New Grad: Backend Engineer](https://go.vansh.nyc/1vF?utm_source=github-vansh-ouckah) | Remote | 27d |
+| Bask Health | [Product Builder, Early Career](https://apply.workable.com/bask-health-1/j/854A2D27D1/apply?utm_source=Simplify&ref=Simplify) | Remote in USA | 27d |
+| Lanteris Space | [Simulation Software Engineer 🇺🇸](https://go.vansh.nyc/1wV?utm_source=github-vansh-ouckah) | Remote | 27d |
+| Rubrik | [Software Engineer - Virtual Platform](https://go.vansh.nyc/1vE?utm_source=github-vansh-ouckah) | Palo Alto, CA | 27d |
+| Salesforce | [Software Engineering AMTS New Grad](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1?utm_source=Simplify&ref=Simplify) | 7 locationsPalo Alto, CA Seattle, WA Indianapolis, IN SF Dallas, TX NYC Bellevue, WA | 27d |
+| Salesforce | [New Grad: Software Engineering AMTS](https://go.vansh.nyc/1uI?utm_source=github-vansh-ouckah) | Palo Alto, CA, Seattle, WA, Indianapolis, IN, San Francisco, CA, Dallas, TX, New York, NY, Bellevue, WA | 27d |
+| Salesforce | [Software Engineer New Grad](https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047?utm_source=Simplify&ref=Simplify) | 7 locationsPalo Alto, CA Seattle, WA Indianapolis, IN SF Dallas, TX NYC Bellevue, WA | 27d |
+| SpaceX | [Software Engineer (Starship)](https://go.vansh.nyc/1wQ?utm_source=github-vansh-ouckah) | Starbase, TX | 27d |
+| SpaceX | [Software Engineer, Starship](https://go.vansh.nyc/1wP?utm_source=github-vansh-ouckah) | Hawthorne, CA | 27d |
+| Spring Venture Group | [DevOps Engineer I 🇺🇸](https://go.vansh.nyc/1v7?utm_source=github-vansh-ouckah) | Kansas City, MO | 27d |
+| Western Digital | [Software Engineer](https://go.vansh.nyc/1v8?utm_source=github-vansh-ouckah) | San Jose, CA | 27d |
+| edmentum | [Software Engineer 1](https://job-boards.greenhouse.io/edmentum/jobs/6255572004?utm_source=Simplify&ref=Simplify) | Bloomington, MN | 27d |
+| Anduril | [2027 New Grad Information Security Engineer](https://zapply.jobs/l/d/greenhouse-andurilindustries-5270839007?s=gh-new-grad-software-engineering-jobs-2027) | Costa Mesa, California, United... | 28d |
+| Anduril | [New Grad 2027: Information Security Engineer](https://go.vansh.nyc/1s4?utm_source=github-vansh-ouckah) | Costa Mesa, CA | 28d |
+| Cummins | [Electronic Systems Engineer - Software](https://go.vansh.nyc/1rL?utm_source=github-vansh-ouckah) | Columbus, IN | 28d |
+| Domino | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1q7?utm_source=github-vansh-ouckah) | New York, NY | 28d |
+| MITRE | [Associate Software Engineer 🇺🇸](https://go.vansh.nyc/1w5?utm_source=github-vansh-ouckah) | Clarksburg, WV | 28d |
+| Multi Media | [Software Engineer 1/2](https://apply.workable.com/multimediallc/j/24DBCDDF27/apply#jobs?utm_source=Simplify&ref=Simplify) | Remote in USA | 28d |
+| Natoma | [New Grad: Software Engineer](https://go.vansh.nyc/1rq?utm_source=github-vansh-ouckah) | Boston, MA | 28d |
+| Natoma | [New Grad: Software Engineer](https://go.vansh.nyc/1rp?utm_source=github-vansh-ouckah) | Boston, MA | 28d |
+| SambaNova | [New Grad: Cloud Platform Engineer](https://go.vansh.nyc/1qj?utm_source=github-vansh-ouckah) | Austin, TX, San Jose, CA | 28d |
+| Xperteez Technology | [New Grad: Software Engineer](https://go.vansh.nyc/1rD?utm_source=github-vansh-ouckah) | Remote | 28d |
+| Zingage | [New Grad: Software Engineer](https://go.vansh.nyc/1rE?utm_source=github-vansh-ouckah) | New York, NY | 28d |
+| CSI | [Software Engineer 1 - C#/.NET](https://csiweb.wd1.myworkdayjobs.com/CSI_Careers/job/Paducah-KY-Corporate/Software-Engineer-I---C--NET---Hybrid---Paducah--KY_R-100739?utm_source=Simplify&ref=Simplify) | Paducah, KY Valparaiso, IN | 29d |
+| CSI | [Software Engineer I, C#/.NET 🛂](https://go.vansh.nyc/1oL?utm_source=github-vansh-ouckah) | Paducah, KY, Valparaiso, IN | 29d |
+| F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Perception 🇺🇸](https://go.vansh.nyc/1p5?utm_source=github-vansh-ouckah) | Washington, DC | 29d |
+| F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Autonomous Pilot Integration 🇺🇸](https://go.vansh.nyc/1p6?utm_source=github-vansh-ouckah) | Washington, DC | 29d |
+| F7d8749a 72d6 407c Bf98 292ea630c73a | [New Grad 2027: Engineer I, Software - Autonomy Capabilities 🇺🇸](https://go.vansh.nyc/1p7?utm_source=github-vansh-ouckah) | Remote | 29d |
+| Planview | [Software Engineer 1](https://careers.planview.com/jobs/5149?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Austin, TX | 29d |
+| SeatGeek | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1p1?utm_source=github-vansh-ouckah) | New York, NY | 29d |
+| Wolverine Trading | [C++ Software Engineer New Grad](https://wolve.pinpointhq.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Chicago, IL | 29d |
+| Wolverine Trading | [New Grad: C++ Software Engineer](https://go.vansh.nyc/1oT?utm_source=github-vansh-ouckah) | Chicago, IL | 29d |
 | ASM | [Software Engineer](https://go.vansh.nyc/1na?utm_source=github-vansh-ouckah) | Phoenix, AZ | 1mo |
 | ASM International | [Software Engineer – Early Career](https://www.asm.com/open-vacancies/?gh_jid=5019821101&utm_source=Simplify&ref=Simplify) | Phoenix, AZ | 1mo |
 | AVEVA | [New Grad 2027: Cloud Operations & Infrastructure Graduate](https://go.vansh.nyc/1um?utm_source=github-vansh-ouckah) | Lake Forest, CA, Scottsdale, AZ | 1mo |
 | Acxiom | [Associate Solution Developer](https://go.vansh.nyc/AG?utm_source=github-vansh-ouckah) | Conway, AR | 1mo |
 | AeroVironment | [Junior Software Engineer](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Jessup-MD/Jr-Software-Engineer_9123-1?utm_source=Simplify&ref=Simplify) | Jessup, MD | 1mo |
+| Affirm | [Software Engineer New Grad - Instruments team](https://job-boards.greenhouse.io/affirm/jobs/8011718003?utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
 | Affirm | [Software Engineer 1 - Fullstack - Search](https://job-boards.greenhouse.io/affirm/jobs/8017342003?utm_source=Simplify&ref=Simplify) | Remote in Canada | 1mo |
+| Affirm | [Analyst – Early Career - Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039471003?utm_source=Simplify&ref=Simplify) | SF Remote in USA NYC | 1mo |
 | Affirm | [New Grad 2027: Software Engineer I, Instruments](https://go.vansh.nyc/BX?utm_source=github-vansh-ouckah) | Remote | 1mo |
 | Affirm | [Software Engineer 1 - Fullstack - Search](https://job-boards.greenhouse.io/affirm/jobs/8017340003?utm_source=Simplify&ref=Simplify) | Remote in USA | 1mo |
-| Affirm | [Software Engineer New Grad - Instruments team](https://job-boards.greenhouse.io/affirm/jobs/8011718003?utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
-| Affirm | [Analyst – Early Career - Full Stack](https://job-boards.greenhouse.io/affirm/jobs/8039471003?utm_source=Simplify&ref=Simplify) | SF Remote in USA NYC | 1mo |
-| Amazon | [Software Developer Engineer 1 - Security Platform](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform?utm_source=Simplify&ref=Simplify) | Seattle, WA SF Irvine, CA | 1mo |
-| Amazon | [Software Development Engineer, AWS Data Services](https://go.vansh.nyc/19E?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| Amazon | [Software Development Engineer, Robotics](https://go.vansh.nyc/19D?utm_source=github-vansh-ouckah) | Austin, TX, Bellevue, WA, North Reading, MA, Westborough, MA | 1mo |
-| Amazon | [New Grad 2027: Software Development Engineer](https://go.vansh.nyc/B2?utm_source=github-vansh-ouckah) | Vancouver, Canada | 1mo |
-| Amazon | [New Grad 2027: Software Development Engineer, Amazon Leo 🇺🇸](https://go.vansh.nyc/1iP?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
-| Amazon | [New Grad 2027: Software Development Engineer 1, Annapurna Labs](https://go.vansh.nyc/Bg?utm_source=github-vansh-ouckah) | Seattle, WA, Austin, TX, Cupertino, CA | 1mo |
-| Amazon | [New Grad 2027: Software Development Engineer, Embedded Systems 🇺🇸](https://go.vansh.nyc/1jB?utm_source=github-vansh-ouckah) | Redmond, WA, Northridge, LA | 1mo |
 | Amazon | [Software Development Engineer, Amazon Leo 🇺🇸](https://go.vansh.nyc/17q?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
-| Amazon | [Software Development Engineer, Amazon Dedicated Cloud 🇺🇸](https://go.vansh.nyc/17p?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| Amazon | [Software Engineer – Early Career](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us?utm_source=Simplify&ref=Simplify) | 9 locationsMadison, WI Boston, MA Seattle, WA Austin, TX Detroit, MI Santa Clara, CA Arlington County, Arlington, VA Minneapolis, MN Denver, CO | 1mo |
-| Amazon | [New Grad 2027: Software Development Engineer, Database](https://go.vansh.nyc/11i?utm_source=github-vansh-ouckah) | Boston, MA, Seattle, WA, Austin, TX, Redmond, WA, East Palo Alto, CA | 1mo |
-| Amazon | [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 1mo |
-| Amazon | [Software Development Engineer 1 Early Career - Annapurna Labs](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027?utm_source=Simplify&ref=Simplify) | 4 locationsSeattle, WA Austin, TX NYC Cupertino, CA | 1mo |
-| Amazon | [New Grad 2027: Software Engineer](https://go.vansh.nyc/AD?utm_source=github-vansh-ouckah) | Madison, WI, Boston, MA, Seattle, WA, Austin, TX, Detroit, MI, Santa Clara, CA, Arlington, VA, Minneapolis, MN, Denver, CO | 1mo |
-| Amazon | [Software Developer Engineer 1 - Graviton Software - Annapurna Labs](https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs?utm_source=Simplify&ref=Simplify) | Austin, TX | 1mo |
+| Amazon | [New Grad 2027: Software Development Engineer, Amazon Leo 🇺🇸](https://go.vansh.nyc/1iP?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
 | Amazon | [New Grad 2027: Software Development Engineer (Embedded Systems)](https://go.vansh.nyc/1ec?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| Amazon | [Software Development Engineer, AWS Data Services](https://go.vansh.nyc/19E?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| Amazon | [Software Development Engineer 1 Early Career - Annapurna Labs](https://amazon.jobs/en/jobs/10558915/software-development-engineer-i-annapurna-labs-early-career-2027?utm_source=Simplify&ref=Simplify) | 4 locationsSeattle, WA Austin, TX NYC Cupertino, CA | 1mo |
+| Amazon | [Software Developer Engineer 1 - Graviton Software - Annapurna Labs](https://amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs?utm_source=Simplify&ref=Simplify) | Austin, TX | 1mo |
+| Amazon | [Software Development Engineer, Robotics](https://go.vansh.nyc/19D?utm_source=github-vansh-ouckah) | Austin, TX, Bellevue, WA, North Reading, MA, Westborough, MA | 1mo |
+| Amazon | [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10583004/software-development-engineer-early-career-2027-can?utm_source=Simplify&ref=Simplify) | Vancouver, BC, Canada | 1mo |
+| Amazon | [Software Development Engineer, Amazon Dedicated Cloud 🇺🇸](https://go.vansh.nyc/17p?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| Amazon | [New Grad 2027: Software Development Engineer, Database](https://go.vansh.nyc/11i?utm_source=github-vansh-ouckah) | Boston, MA, Seattle, WA, Austin, TX, Redmond, WA, East Palo Alto, CA | 1mo |
+| Amazon | [New Grad 2027: Software Engineer](https://go.vansh.nyc/AD?utm_source=github-vansh-ouckah) | Madison, WI, Boston, MA, Seattle, WA, Austin, TX, Detroit, MI, Santa Clara, CA, Arlington, VA, Minneapolis, MN, Denver, CO | 1mo |
+| Amazon | [New Grad 2027: Software Development Engineer, Embedded Systems 🇺🇸](https://go.vansh.nyc/1jB?utm_source=github-vansh-ouckah) | Redmond, WA, Northridge, LA | 1mo |
 | Amazon | [Software Development Engineer – Early Career](https://amazon.jobs/en/jobs/10597803/software-development-engineer-amazon-leo-early-career-2027-us?utm_source=Simplify&ref=Simplify) | Redmond, WA | 1mo |
+| Amazon | [Software Developer Engineer 1 - Security Platform](https://amazon.jobs/en/jobs/10597112/software-dev-engineer-i-security-platform?utm_source=Simplify&ref=Simplify) | Seattle, WA SF Irvine, CA | 1mo |
+| Amazon | [New Grad 2027: Software Development Engineer 1, Annapurna Labs](https://go.vansh.nyc/Bg?utm_source=github-vansh-ouckah) | Seattle, WA, Austin, TX, Cupertino, CA | 1mo |
+| Amazon | [New Grad 2027: Software Development Engineer](https://go.vansh.nyc/B2?utm_source=github-vansh-ouckah) | Vancouver, Canada | 1mo |
+| Amazon | [Software Engineer – Early Career](https://amazon.jobs/en/jobs/10583340/software-development-engineer-early-career-2027-us?utm_source=Simplify&ref=Simplify) | 9 locationsMadison, WI Boston, MA Seattle, WA Austin, TX Detroit, MI Santa Clara, CA Arlington County, Arlington, VA Minneapolis, MN Denver, CO | 1mo |
 | Amentum | [Software Engineer 1](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0173916?utm_source=Simplify&ref=Simplify) | Hanover, MD | 1mo |
 | Ande | [Software Engineer – Early Career - AI](https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 1mo |
 | Anduril | [New Grad 2027: Software Engineer](https://go.vansh.nyc/Us?utm_source=github-vansh-ouckah) | Atlanta, GA, Boston, MA, Broomfield, CO, Colorado Springs, CO, Costa Mesa, CA, Fort Collins, CO, Irvine, CA, Reston, VA, Seattle, WA | 1mo |
@@ -326,34 +331,32 @@ Total Listings: **838**
 | Applied Intuition | [New Grad 2027: Embedded Software Engineer](https://go.vansh.nyc/Tq?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 1mo |
 | Applied Materials | [New Grad 2027: Software Engineer](https://go.vansh.nyc/Bj?utm_source=github-vansh-ouckah) | Gloucester, MA | 1mo |
 | Arcfield | [Software Engineer 1](https://careers.arcfield.com/jobs/8780?icims=1&utm_source=Simplify&ref=Simplify) | Rome, NY | 1mo |
-| Aurelian | [Software Engineer New Grad](https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application?embed=true&utm_source=Simplify&ref=Simplify) | Seattle, WA | 1mo |
-| Aurelian | [Software Engineer](https://go.vansh.nyc/HX?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | BodySpec | [Junior Software Engineer](https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer?utm_source=Simplify&ref=Simplify) | Austin, TX | 1mo |
 | Built Technologies | [Innovation Software Engineer 1 - Marketplace](https://job-boards.greenhouse.io/getbuilt/jobs/4749545005?utm_source=Simplify&ref=Simplify) | Nashville, TN | 1mo |
+| ByteDance | [New Grad 2027: AI Agent Security Software Engineer (Security Engineering)](https://go.vansh.nyc/15j?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer, AML-Engine-Orchestration](https://go.vansh.nyc/14W?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| ByteDance | [New Grad 2027: Backend Development Engineer (Infrastructure Platform Delivery)](https://go.vansh.nyc/15z?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer (Data-Speech-Product RD-Engineering-US) 🛂](https://go.vansh.nyc/159?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Dev AI Software Engineer (Dev Infra US)](https://go.vansh.nyc/15b?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer, AI Infra Compute (Master's)](https://go.vansh.nyc/15p?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| ByteDance | [New Grad 2027: Backend and Infra Software Engineer (Dev Infra US)](https://go.vansh.nyc/15w?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer (AML-Engine-Orchestration)](https://go.vansh.nyc/14Y?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Backend Inference Runtime Engineer (AML Inference)](https://go.vansh.nyc/14U?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform](https://go.vansh.nyc/15d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform](https://go.vansh.nyc/15e?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| ByteDance | [New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform (Master's)](https://go.vansh.nyc/150?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer (AML-Engine-Forge Platform)](https://go.vansh.nyc/15f?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | ByteDance | [New Grad 2027: Software Engineer (AI Infrastructure — Compute Efficiency & Scheduling)](https://go.vansh.nyc/15g?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer - AI Agent Infra (Security Engineering)](https://go.vansh.nyc/151?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Backend Inference Framework Engineer (AML Inference)](https://go.vansh.nyc/152?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Product Security Engineer (Security BP)](https://go.vansh.nyc/15n?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform (Master's)](https://go.vansh.nyc/153?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | ByteDance | [New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform (Master's)](https://go.vansh.nyc/14K?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | ByteDance | [New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform (Master's)](https://go.vansh.nyc/14L?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | ByteDance | [New Grad 2027: Software Engineer (Data-Infrastructure-Network-Application Network-Global Traffic Architecture)](https://go.vansh.nyc/14O?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Backend Development Engineer (Infrastructure Platform Delivery)](https://go.vansh.nyc/15z?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Backend and Infra Software Engineer (Dev Infra US)](https://go.vansh.nyc/15w?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer, AI Infra Compute (Master's)](https://go.vansh.nyc/15p?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [New Grad 2027: Product Security Engineer (Security BP)](https://go.vansh.nyc/15n?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer (AI Infrastructure-Compute Efficiency & Scheduling)](https://go.vansh.nyc/15l?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [New Grad 2027: AI Agent Security Software Engineer (Security Engineering)](https://go.vansh.nyc/15j?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | ByteDance | [New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform](https://go.vansh.nyc/14P?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer (AML-Engine-Forge Platform)](https://go.vansh.nyc/15f?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform](https://go.vansh.nyc/15e?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [New Grad 2027: Multi-Cloud CDN Scheduling Platform Engineer, CDN Platform](https://go.vansh.nyc/15d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Dev AI Software Engineer (Dev Infra US)](https://go.vansh.nyc/15b?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer (Data-Speech-Product RD-Engineering-US) 🛂](https://go.vansh.nyc/159?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | ByteDance | [New Grad 2027: 3D Graphics Innovation Engineer (PICO Foundation-Developer Technology)](https://go.vansh.nyc/158?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform (Master's)](https://go.vansh.nyc/153?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [New Grad 2027: Backend Inference Framework Engineer (AML Inference)](https://go.vansh.nyc/152?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer - AI Agent Infra (Security Engineering)](https://go.vansh.nyc/151?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Multi-Cloud CDN Data Platform Engineer, CDN Platform (Master's)](https://go.vansh.nyc/150?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer (AML-Engine-Orchestration)](https://go.vansh.nyc/14Y?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| ByteDance | [New Grad 2027: Software Engineer, AML-Engine-Orchestration](https://go.vansh.nyc/14W?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [New Grad 2027: Backend Inference Runtime Engineer (AML Inference)](https://go.vansh.nyc/14U?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [New Grad 2027: Software Engineer (AI Infrastructure-Compute Efficiency & Scheduling)](https://go.vansh.nyc/15l?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | CLEAR | [Software Development Engineer 1](https://job-boards.greenhouse.io/clear/jobs/8241829?utm_source=Simplify&ref=Simplify) | Austin, TX | 1mo |
 | Capgemini | [Software Engineer New Grad](https://careers.capgemini.com/job/Telford-Graduate-Software-Engineering-Programme-2027-1/1443172033/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Telford, UK Hove, Brighton and Hove, UK | 1mo |
 | Chewy | [Software Engineer 1 - Full Stack - Promotions](https://wd5.myworkdaysite.com/recruiting/chewy/External/job/Boston-MA/Software-Engineer-I--Full-Stack--Promotions_R31442?utm_source=Simplify&ref=Simplify) | Boston, MA | 1mo |
@@ -364,6 +367,8 @@ Total Listings: **838**
 | Corgi | [Full Stack Engineer, New Product Line](https://go.vansh.nyc/19o?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Cricut | [Firmware Engineer](https://go.vansh.nyc/Dn?utm_source=github-vansh-ouckah) | South Jordan, UT | 1mo |
 | Cylake | [New Grad 2027: Software Engineer 🛂](https://go.vansh.nyc/1fu?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 1mo |
+| D3 | [New Grad: Frontend Engineer](https://go.vansh.nyc/1mS?utm_source=github-vansh-ouckah) | Los Angeles, CA | 1mo |
+| D3 | [New Grad: Backend Engineer](https://go.vansh.nyc/1mR?utm_source=github-vansh-ouckah) | Los Angeles, CA | 1mo |
 | DV Trading | [New Grad 2027: Software Engineer, DV Commodities](https://go.vansh.nyc/Ud?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Databricks | [Software Engineer New Grad](https://boards.greenhouse.io/embed/job_app?token=8847747002&utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
 | EBSCO | [Software Developer Engineer 1](https://careers-ebscoind.icims.com/jobs/2112/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Birmingham, AL | 1mo |
@@ -374,9 +379,8 @@ Total Listings: **838**
 | Emerson Electric | [Software Engineer](https://go.vansh.nyc/WK?utm_source=github-vansh-ouckah) | Austin, TX | 1mo |
 | Everwatch | [Junior Software Engineer](https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 1mo |
 | Faros AI | [New Grad: Software Engineer](https://go.vansh.nyc/1fH?utm_source=github-vansh-ouckah) | San Mateo, CA | 1mo |
-| Forge Nano | [Software Engineer 1](https://forge-nano.breezy.hr/p/66630c61f7e4/apply?utm_source=Simplify&ref=Simplify) | Thornton, CO | 1mo |
-| Fortinet | [Software Engineer – Cloud Platform (FortiSIEM) 🛂](https://go.vansh.nyc/1l1?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | Fortinet | [Technical Content DevOps Developer](https://go.vansh.nyc/1lB?utm_source=github-vansh-ouckah) | Burnaby, Canada | 1mo |
+| Fortinet | [Software Engineer – Cloud Platform (FortiSIEM) 🛂](https://go.vansh.nyc/1l1?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | Freeform | [New Grad: Software Engineer](https://go.vansh.nyc/Uh?utm_source=github-vansh-ouckah) | Los Angeles, CA | 1mo |
 | Fuku | [Software Engineer / Member of Technical Staff](https://go.vansh.nyc/1ub?utm_source=github-vansh-ouckah) | Austin, TX | 1mo |
 | Garmin | [Software Engineer 1 - C++ MEC Maptech](https://careers.garmin.com/jobs/20439?icims=1&utm_source=Simplify&ref=Simplify) | Olathe, KS | 1mo |
@@ -386,53 +390,52 @@ Total Listings: **838**
 | Hyphenate | [New Grad: Software Engineer](https://go.vansh.nyc/13Q?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Inductive Automation | [Software Solutions Engineer I (Onsite - Columbia, MD)](https://zapply.jobs/l/d/ashby-inductive-automation-llc-30720689-1747-4983-a482-7e19a5d4d151?s=gh-new-grad-software-engineering-jobs-2027) | On-Site: Columbia, MD | 1mo |
 | Infoblox | [Associate Software Engineer](https://go.vansh.nyc/1gv?utm_source=github-vansh-ouckah) | Burnaby, Canada | 1mo |
-| Intel | [EDA Tools Software Engineer](https://go.vansh.nyc/Zb?utm_source=github-vansh-ouckah) | Hillsboro, OR | 1mo |
 | Intel | [New Grad: Software Application Development Engineer](https://go.vansh.nyc/11c?utm_source=github-vansh-ouckah) | Hillsboro, OR, Phoenix, AZ | 1mo |
 | Intel | [New Grad 2027: Software Performance Engineer (Master's)](https://go.vansh.nyc/1lS?utm_source=github-vansh-ouckah) | Hillsboro, OR | 1mo |
+| Intel | [EDA Tools Software Engineer](https://go.vansh.nyc/Zb?utm_source=github-vansh-ouckah) | Hillsboro, OR | 1mo |
 | Intuit | [Software Engineer 1](https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536?utm_source=Simplify&ref=Simplify) | 5 locationsCharlotte, NC NYC Mountain View, CA Atlanta, GA San Diego, CA | 1mo |
 | Johns Hopkins APL | [New Grad 2027: Cybersecurity Engineer, Critical Infrastructure Protection](https://go.vansh.nyc/Wt?utm_source=github-vansh-ouckah) | Laurel, MD | 1mo |
-| Johns Hopkins APL | [New Grad 2027: Software Systems Engineer](https://go.vansh.nyc/10j?utm_source=github-vansh-ouckah) | Laurel, MD | 1mo |
 | Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Engineer/Scientist, Resilient Military Systems](https://go.vansh.nyc/TP?utm_source=github-vansh-ouckah) | Laurel, MD | 1mo |
 | Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Developer, Cyber-Physical Systems](https://go.vansh.nyc/TK?utm_source=github-vansh-ouckah) | Laurel, MD | 1mo |
 | Julius AI | [New Grad: Software Engineer - Product](https://go.vansh.nyc/1fn?utm_source=github-vansh-ouckah) | San Francisco, CA | 1mo |
 | KLA | [Software Engineer - Embedded Software/Firmware Development - Embedded Image Processing (Master's)](https://go.vansh.nyc/DG?utm_source=github-vansh-ouckah) | Ann Arbor, MI | 1mo |
-| KLA | [System Software Engineer - Distributed Computing (Master's)](https://go.vansh.nyc/YT?utm_source=github-vansh-ouckah) | Milpitas, CA | 1mo |
 | KLA | [Software Engineer 1](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Engr--Software-1_2642057?utm_source=Simplify&ref=Simplify) | Ann Arbor, MI | 1mo |
+| KLA | [System Software Engineer - Distributed Computing (Master's)](https://go.vansh.nyc/YT?utm_source=github-vansh-ouckah) | Milpitas, CA | 1mo |
 | KLA | [Software Engineer 1](https://go.vansh.nyc/Dj?utm_source=github-vansh-ouckah) | Ann Arbor, MI | 1mo |
 | Keysight Technologies | [R&D Software Engineer, Electronic Measurement Systems (Master's)](https://go.vansh.nyc/Du?utm_source=github-vansh-ouckah) | Colorado Springs, CO | 1mo |
 | L3Harris Technologies | [Associate, Software Engineer](https://go.vansh.nyc/1kJ?utm_source=github-vansh-ouckah) | Troutman, FL | 1mo |
 | LexisNexis Risk Solutions | [Software Engineer 1 New Grad - Software Engineer I](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program_R120836?utm_source=Simplify&ref=Simplify) | Alpharetta, GA | 1mo |
 | Lyft | [Software Engineer, Backend](https://go.vansh.nyc/1h1?utm_source=github-vansh-ouckah) | Toronto, Canada | 1mo |
+| M&T Bank | [New Grad 2027: Technology Development Program - Cloud Storage & Data Protection Engineer](https://go.vansh.nyc/1he?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
+| M&T Bank | [New Grad 2027: Technology Development Program, Cybersecurity (Insider Threat)](https://go.vansh.nyc/1j6?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
+| M&T Bank | [New Grad 2027: Technology Development Program - Cybersecurity (Encryption Services)](https://go.vansh.nyc/1j5?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
 | M&T Bank | [New Grad 2027: Technology Development Program, Cybersecurity (Vulnerability Risk Management)](https://go.vansh.nyc/1j8?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
 | M&T Bank | [New Grad 2027: Technology Development Program - Cybersecurity (Workforce Identity & Access Management)](https://go.vansh.nyc/1j9?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
-| M&T Bank | [New Grad 2027: Technology Development Program - Cloud Storage & Data Protection Engineer](https://go.vansh.nyc/1he?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
 | M&T Bank | [New Grad 2027: Technology Development Program - Operating Systems Engineer](https://go.vansh.nyc/1hd?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
-| M&T Bank | [New Grad 2027: Technology Development Program - Cybersecurity (Encryption Services)](https://go.vansh.nyc/1j5?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
-| M&T Bank | [New Grad 2027: Technology Development Program, Cybersecurity (Insider Threat)](https://go.vansh.nyc/1j6?utm_source=github-vansh-ouckah) | Buffalo, NY | 1mo |
 | Micron Technology | [Engineer, Edge Systems Architecture](https://go.vansh.nyc/1dv?utm_source=github-vansh-ouckah) | Boise, ID | 1mo |
 | Micron Technology | [New Grad: Engineer, Edge Systems Architecture](https://go.vansh.nyc/1ds?utm_source=github-vansh-ouckah) | Boise, ID | 1mo |
 | Microsoft | [Software Engineering IC2](https://go.vansh.nyc/19Q?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
 | Mitel Networks | [Junior Full Stack Web Developer](https://mitel.wd3.myworkdayjobs.com/mitelcareers/job/Ottawa/Junior-Full-Stack-Web-Developer_R013211?utm_source=Simplify&ref=Simplify) | Ottawa, ON, Canada | 1mo |
+| NVIDIA | [Applied Systems Engineering Rotation Engineer](https://go.vansh.nyc/11r?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | NVIDIA | [Software Engineer, Hardware Tools and Methodology (Master's)](https://go.vansh.nyc/11G?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | NVIDIA | [Software Engineer New Grad - DL Kernel Libraries](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 1mo |
-| NVIDIA | [Applied Systems Engineering Rotation Engineer](https://go.vansh.nyc/11r?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | Nexthop.ai | [New Grad 2027: Software Engineer](https://go.vansh.nyc/1f6?utm_source=github-vansh-ouckah) | Burnaby, Canada | 1mo |
 | Nightwing | [Software Developer I, System Security 🇺🇸](https://go.vansh.nyc/1kI?utm_source=github-vansh-ouckah) | Huntsville, AL | 1mo |
 | Nooks | [Software Engineer](https://go.vansh.nyc/1g9?utm_source=github-vansh-ouckah) | Seattle, WA, San Francisco, CA | 1mo |
 | Nooks | [New Grad: Software Engineer](https://go.vansh.nyc/1fJ?utm_source=github-vansh-ouckah) | San Francisco, CA | 1mo |
 | Northwood Space | [New Grad: Software Engineer – General 🇺🇸](https://go.vansh.nyc/Vq?utm_source=github-vansh-ouckah) | Torrance, CA | 1mo |
 | Oceaneering | [Robotics Software Engineer](https://go.vansh.nyc/195?utm_source=github-vansh-ouckah) | Houston, TX | 1mo |
-| Oshkosh | [Software Engineer](https://go.vansh.nyc/Dy?utm_source=github-vansh-ouckah) | Oshkosh, WI | 1mo |
 | Oshkosh | [Software Engineer](https://go.vansh.nyc/AJ?utm_source=github-vansh-ouckah) | Oshkosh, WI | 1mo |
+| Oshkosh | [Software Engineer](https://go.vansh.nyc/Dy?utm_source=github-vansh-ouckah) | Oshkosh, WI | 1mo |
+| Palantir | [New Grad: Software Engineer, Infrastructure](https://go.vansh.nyc/U7?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | Palantir | [Software Engineer New Grad - Query Engines](https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa/apply?utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
 | Palantir | [New Grad: Software Engineer, Production Infrastructure](https://go.vansh.nyc/U8?utm_source=github-vansh-ouckah) | Washington, DC | 1mo |
 | Palantir | [New Grad: Forward Deployed Software Engineer, Intel, US Government](https://go.vansh.nyc/U5?utm_source=github-vansh-ouckah) | Washington, DC | 1mo |
-| Palantir | [Software Engineer New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply?utm_source=Simplify&ref=Simplify) | NYC | 1mo |
-| Palantir | [New Grad: Software Engineer, Infrastructure](https://go.vansh.nyc/U7?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | Palantir | [New Grad: Forward Deployed Software Engineer, Commercial](https://go.vansh.nyc/U4?utm_source=github-vansh-ouckah) | Chicago, IL | 1mo |
 | Palantir | [New Grad 2027: Forward Deployed Software Engineer, Warp Speed](https://go.vansh.nyc/Bb?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
-| Palantir | [Software Engineer, Query Engines](https://go.vansh.nyc/Az?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Palantir | [Forward Deployed Software Engineer New Grad](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply?utm_source=Simplify&ref=Simplify) | NYC | 1mo |
+| Palantir | [Software Engineer, Query Engines](https://go.vansh.nyc/Az?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
+| Palantir | [Software Engineer New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac/apply?utm_source=Simplify&ref=Simplify) | NYC | 1mo |
 | Peraton | [Cloud Software Engineer 1](https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Fort Meade, MD | 1mo |
 | Performance Software | [Software Engineer](https://go.vansh.nyc/UK?utm_source=github-vansh-ouckah) | Cedar Rapids, IA | 1mo |
 | Prosync | [Software Engineer 0/1](https://apply.workable.com/prosync/j/6ECFBED6E7/apply?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 1mo |
@@ -446,59 +449,56 @@ Total Listings: **838**
 | Rhoda AI | [Software Engineer - Rhoda Platform](https://go.vansh.nyc/AN?utm_source=github-vansh-ouckah) | Mountain View, CA | 1mo |
 | Roblox | [New Grad 2027: Software Engineer](https://go.vansh.nyc/Uu?utm_source=github-vansh-ouckah) | San Mateo, CA | 1mo |
 | Rocket Lab | [Systems Engineer I](https://zapply.jobs/l/d/greenhouse-rocketlab-8054797003?s=gh-new-grad-software-engineering-jobs-2027) | Long Beach, CA | 1mo |
+| Rovisys | [New Grad 2027: Entry Level Engineer/Developer](https://go.vansh.nyc/1mH?utm_source=github-vansh-ouckah) | Remote | 1mo |
 | Rovisys | [New Grad 2027: Entry Level Engineer/Developer](https://go.vansh.nyc/1mG?utm_source=github-vansh-ouckah) | Houston, TX | 1mo |
 | Rovisys | [New Grad 2027: Entry Level Engineer/Developer](https://go.vansh.nyc/1mI?utm_source=github-vansh-ouckah) | Holly Springs, NC | 1mo |
-| Rovisys | [New Grad 2027: Entry Level Engineer/Developer](https://go.vansh.nyc/1mH?utm_source=github-vansh-ouckah) | Remote | 1mo |
-| SambaNova Systems | [Compiler Engineer New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004&utm_source=Simplify&ref=Simplify) | Austin, TX San Jose, CA | 1mo |
 | SambaNova Systems | [ML Infrastructure Engineer New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224938004&utm_source=Simplify&ref=Simplify) | Austin, TX San Jose, CA | 1mo |
+| SambaNova Systems | [Compiler Engineer New Grad](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224835004&utm_source=Simplify&ref=Simplify) | Austin, TX San Jose, CA | 1mo |
 | Secfix | [Backend Engineer, GTM Engineering](https://go.vansh.nyc/1mk?utm_source=github-vansh-ouckah) | Remote | 1mo |
 | Shield | [New Grad 2027: Software Development Engineer](https://go.vansh.nyc/1bQ?utm_source=github-vansh-ouckah) | San Diego, CA | 1mo |
 | Shield | [New Grad: Engineer I, Software, Factory Team 🇺🇸](https://go.vansh.nyc/1ge?utm_source=github-vansh-ouckah) | Washington, DC | 1mo |
+| Shield AI | [Software Engineer 1 New Grad - Software - Autonomy Capabilities](https://jobs.ashbyhq.com/shield/955d48ad-9380-4621-91f4-51f3f093ac10/application?embed=true&utm_source=Simplify&ref=Simplify) | United States | 1mo |
 | Shield AI | [Technician 3, Quality Systems Engineering (R4956)](https://zapply.jobs/l/d/ashby-shield-0c88e765-7a76-4b1d-8306-df10ff5f6740?s=gh-new-grad-software-engineering-jobs-2027) | Dallas, TX, US | 1mo |
 | Sierra | [Software Engineer New Grad - Agent](https://jobs.ashbyhq.com/sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db/application?embed=true&utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
 | SirenOpt | [Software Engineer - Early Career - C++ & Systems](https://job-boards.greenhouse.io/sirenopt/jobs/4452002009?utm_source=Simplify&ref=Simplify) | San Leandro, CA | 1mo |
-| SpaceX | [Propulsion Software Engineer, Falcon Engineering](https://go.vansh.nyc/1gU?utm_source=github-vansh-ouckah) | Hawthorne, CA | 1mo |
-| SpaceX | [New Grad 2027: Engineer, Software Security, Starlink](https://go.vansh.nyc/Ur?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | SpaceX | [New Grad 2027: Engineer, Software, Starlink](https://go.vansh.nyc/Um?utm_source=github-vansh-ouckah) | Bastrop, TX | 1mo |
-| SpaceX | [New Grad 2027: Engineer, Software, Starlink](https://go.vansh.nyc/Un?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
-| SpaceX | [Software Engineer, Starlink Enterprise](https://go.vansh.nyc/1dT?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
-| SpaceX | [New Grad 2027: Engineer, Software, Starlink](https://go.vansh.nyc/Uo?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
 | SpaceX | [New Grad 2027: Engineer, Software Security, Starlink](https://go.vansh.nyc/Up?utm_source=github-vansh-ouckah) | Bastrop, TX | 1mo |
+| SpaceX | [Propulsion Software Engineer, Falcon Engineering](https://go.vansh.nyc/1gU?utm_source=github-vansh-ouckah) | Hawthorne, CA | 1mo |
 | SpaceX | [New Grad 2027: Engineer, Software Security, Starlink](https://go.vansh.nyc/Uq?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
+| SpaceX | [New Grad 2027: Engineer, Software, Starlink](https://go.vansh.nyc/Uo?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
+| SpaceX | [New Grad 2027: Engineer, Software, Starlink](https://go.vansh.nyc/Un?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
+| SpaceX | [New Grad 2027: Engineer, Software Security, Starlink](https://go.vansh.nyc/Ur?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
+| SpaceX | [Software Engineer, Starlink Enterprise](https://go.vansh.nyc/1dT?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | Strada | [New Grad: Software Engineer](https://go.vansh.nyc/1f7?utm_source=github-vansh-ouckah) | San Francisco, CA | 1mo |
-| Stryker | [Software Engineering, R&D Engineering Development Program](https://go.vansh.nyc/I0?utm_source=github-vansh-ouckah) | Fort Lauderdale, FL | 1mo |
 | StubHub | [New Grad: Software Engineer I, Consumer Experience](https://go.vansh.nyc/1iQ?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | StubHub | [Software Engineer New Grad - Consumer Experience](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101?utm_source=Simplify&ref=Simplify) | NYC | 1mo |
 | SuperApp | [New Grad 2027: Software Engineer](https://go.vansh.nyc/13T?utm_source=github-vansh-ouckah) | San Francisco, CA | 1mo |
 | TSC | [Software Engineer 1](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Silver-Spring-MD/Software-Engineer-I_JR2898?utm_source=Simplify&ref=Simplify) | Silver Spring, MD | 1mo |
-| TikTok | [New Grad 2027: Backend Software Engineer (Trust & Safety)](https://go.vansh.nyc/16d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer, Ads Interface](https://go.vansh.nyc/16g?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer, Ads Infra](https://go.vansh.nyc/16q?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer (Global E-commerce-Search)](https://go.vansh.nyc/16s?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer (Media Engine)](https://go.vansh.nyc/16w?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Backend Software Engineer, Global E-commerce](https://go.vansh.nyc/16y?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Fullstack Software Engineer, Global E-commerce](https://go.vansh.nyc/16z?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer (TikTok AI Search & Visual Search Infra Team)](https://go.vansh.nyc/16A?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Backend Software Engineer, Creation Platform](https://go.vansh.nyc/16T?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer (Recommendation Architecture, Feeds Infrastructure)](https://go.vansh.nyc/170?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [New Grad 2027: Frontend Software Engineer (Ads Interface)](https://go.vansh.nyc/16n?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [New Grad 2027: Software Engineer, Recommendation Infrastructure](https://go.vansh.nyc/17l?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Backend Software Engineer, Creation Platform (Master's)](https://go.vansh.nyc/17k?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Backend Software Engineer, Data Lifecycle Management](https://go.vansh.nyc/17i?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer, Business Integrity](https://go.vansh.nyc/17g?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Backend Engineer, TikTok Vertical Recommendation Architecture](https://go.vansh.nyc/17d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer, Media Engine (Master's)](https://go.vansh.nyc/17c?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer, Foundation Platform (Master's)](https://go.vansh.nyc/175?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer (Video-on-Demand Algorithm)](https://go.vansh.nyc/176?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer, Foundation Platform](https://go.vansh.nyc/177?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [New Grad 2027: Backend Software Engineer (Global E-commerce)](https://go.vansh.nyc/17b?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer, Media Engine (Master's)](https://go.vansh.nyc/17c?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Backend Engineer, TikTok Vertical Recommendation Architecture](https://go.vansh.nyc/17d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Software Engineer, Business Integrity](https://go.vansh.nyc/17g?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [New Grad 2027: Software Engineer, Ads Infrastructure](https://go.vansh.nyc/15S?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Backend Software Engineer, Privacy and Security - Product](https://go.vansh.nyc/17a?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Backend Software Engineer, Data Lifecycle Management](https://go.vansh.nyc/17i?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [New Grad 2027: Backend Software Engineer (Trust & Safety)](https://go.vansh.nyc/167?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | TikTok | [New Grad 2027: Software Engineer (AI Agent & Global Revenue Platform)](https://go.vansh.nyc/169?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Development Engineer (TikTok - Testing - Growth)](https://go.vansh.nyc/178?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Backend Software Engineer, Creation Platform (Master's)](https://go.vansh.nyc/17k?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [New Grad 2027: Backend Software Engineer (Trust & Safety)](https://go.vansh.nyc/16d?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [New Grad 2027: Backend Software Engineer (Machine Moderation Platform)](https://go.vansh.nyc/16c?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer, Foundation Platform](https://go.vansh.nyc/177?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer (Video-on-Demand Algorithm)](https://go.vansh.nyc/176?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer, Foundation Platform (Master's)](https://go.vansh.nyc/175?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer, Ads Interface](https://go.vansh.nyc/16g?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer (Recommendation Architecture, Feeds Infrastructure)](https://go.vansh.nyc/170?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer (TikTok AI Search & Visual Search Infra Team)](https://go.vansh.nyc/16A?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Fullstack Software Engineer, Global E-commerce](https://go.vansh.nyc/16z?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [New Grad 2027: Frontend Software Engineer (Ads Interface)](https://go.vansh.nyc/16n?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Backend Software Engineer, Global E-commerce](https://go.vansh.nyc/16y?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer (Media Engine)](https://go.vansh.nyc/16w?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: AI Systems Engineer (AI Code Infrastructure-Agentic Ops US)](https://go.vansh.nyc/16t?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer (Global E-commerce-Search)](https://go.vansh.nyc/16s?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [New Grad 2027: Software Engineer, Ads Infra](https://go.vansh.nyc/16q?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| Trinzic | [Junior Software Engineer](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3000437?utm_source=Simplify&ref=Simplify) | Beavercreek, OH | 1mo |
 | Twitch | [Software Development Engineer 1 - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8931345002?utm_source=Simplify&ref=Simplify) | Seattle, WA SF Irvine, CA | 1mo |
 | Twitch | [Software Development Engineer 1 - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8931343002?utm_source=Simplify&ref=Simplify) | Seattle, WA | 1mo |
 | Twitch | [Software Development Engineer 1 - Security Platform](https://job-boards.greenhouse.io/twitch/jobs/8929545002?utm_source=Simplify&ref=Simplify) | SF | 1mo |
@@ -514,41 +514,41 @@ Total Listings: **838**
 | WTW | [Software Developer New Grad](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606689?utm_source=Simplify&ref=Simplify) | Reigate, UK | 1mo |
 | Wonderbrands | [Fullstack Software Developer New Grad](https://careersen-wonderbrands.icims.com/jobs/27702/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Etobicoke, ON, Canada | 1mo |
 | Wonderbrands | [New Grad: Fullstack Software Developer](https://go.vansh.nyc/1ue?utm_source=github-vansh-ouckah) | Etobicoke, Canada | 1mo |
-| Xaira Therapeutics | [Robotics Systems & Simulation Engineer](https://go.vansh.nyc/AR?utm_source=github-vansh-ouckah) | South San Francisco, CA | 1mo |
-| Accenture | [Software Engineering New Grad](https://accenture.pinpointhq.com/en/postings/fff24465-85e4-4642-a888-8df902586f39?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Newcastle upon Tyne, UK | 2mo |
-| Accenture | [Software Engineering New Grad](https://accenture.pinpointhq.com/en/postings/c2cbc079-dce6-4033-88a2-79b1246cdf21?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Manchester, UK | 2mo |
 | Accenture | [Software Engineering New Grad](https://accenture.pinpointhq.com/en/postings/78aa2ac9-c644-40be-87d3-f2c3a9e06e64?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Edinburgh, UK | 2mo |
+| Accenture | [Software Engineering New Grad](https://accenture.pinpointhq.com/en/postings/c2cbc079-dce6-4033-88a2-79b1246cdf21?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Manchester, UK | 2mo |
 | Accenture | [Software Engineering New Grad](https://accenture.pinpointhq.com/en/postings/ace42afc-8144-49f7-84df-c9dbb66e352f?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Glasgow, UK | 2mo |
 | Accenture | [Software Engineer New Grad](https://accenture.pinpointhq.com/en/postings/106b5cb5-20ea-4d22-8f92-c29c599f0dc6?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Bristol, UK | 2mo |
-| Adobe | [Software Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083?utm_source=Simplify&ref=Simplify) | 6 locationsSeattle, WA SF Austin, TX San Jose, CA NYC Lehi, UT | 2mo |
+| Accenture | [Software Engineering New Grad](https://accenture.pinpointhq.com/en/postings/fff24465-85e4-4642-a888-8df902586f39?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Newcastle upon Tyne, UK | 2mo |
 | Adobe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/L7?utm_source=github-vansh-ouckah) | Seattle, WA, San Francisco, CA, Austin, TX, San Jose, CA, New York, NY, Lehi, UT | 2mo |
-| Amazon | [Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc?utm_source=Simplify&ref=Simplify) | 5 locationsSeattle, WA Jessup, MD Arlington County, Arlington, VA Denver, CO Herndon, VA | 2mo |
+| Adobe | [Software Engineer New Grad](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Software-Engineer_R172083?utm_source=Simplify&ref=Simplify) | 6 locationsSeattle, WA SF Austin, TX San Jose, CA NYC Lehi, UT | 2mo |
 | Amazon | [New Grad 2027: Cloud Hardware Development Engineer 1 – Early Career](https://go.vansh.nyc/HA?utm_source=github-vansh-ouckah) | Austin, TX, Cupertino, CA | 2mo |
+| Amazon | [Software Development Engineer – Early Career - Amazon Dedicated Cloud - ADC](https://amazon.jobs/en/jobs/10529546/software-development-engineer-amazon-dedicated-cloud-early-career-2026-amazon-dedicated-cloud-adc?utm_source=Simplify&ref=Simplify) | 5 locationsSeattle, WA Jessup, MD Arlington County, Arlington, VA Denver, CO Herndon, VA | 2mo |
 | Amazon | [New Grad 2027: Software Development Engineer, Robotics](https://go.vansh.nyc/HB?utm_source=github-vansh-ouckah) | Seattle, WA, Nashville, TN, Austin, TX, North Reading, MA, Arlington, VA, Bellevue, WA, Westborough, MA | 2mo |
 | Amentum | [Software Engineer 1](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-MD-Hanover/Software-Engineer-1_R0171606?utm_source=Simplify&ref=Simplify) | Hanover, MD | 2mo |
 | Anduril | [Flight Software Engineer](https://go.vansh.nyc/Ks?utm_source=github-vansh-ouckah) | Costa Mesa, CA | 2mo |
 | Anduril | [Firmware Engineer](https://go.vansh.nyc/L0?utm_source=github-vansh-ouckah) | Costa Mesa, CA | 2mo |
 | Applied Materials | [Software Engineer New Grad](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914?utm_source=Simplify&ref=Simplify) | Gloucester, MA | 2mo |
 | Astera Labs | [Applied AI New Grad - Non Silicon](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731594005?utm_source=Simplify&ref=Simplify) | San Jose, CA | 2mo |
-| Atlassian | [Software Engineer New Grad - 2027 Graduate](https://campus-globalcareers-atlassian.icims.com/jobs/26070/software-engineer%2c-2027-graduate-canada/job?utm_source=Simplify&ref=Simplify) | Burnaby, BC, Canada Vancouver, BC, Canada Richmond, BC, Canada | 2mo |
+| Aurelian | [Software Engineer](https://go.vansh.nyc/HX?utm_source=github-vansh-ouckah) | Seattle, WA | 2mo |
+| Aurelian | [Software Engineer New Grad](https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application?embed=true&utm_source=Simplify&ref=Simplify) | Seattle, WA | 2mo |
 | Authentic | [Software Engineer New Grad](https://job-boards.greenhouse.io/authenticinsurance/jobs/4114318009?utm_source=Simplify&ref=Simplify) | NYC | 2mo |
 | Auto-Owners Insurance | [COBOL Software Developer 🛂](https://go.vansh.nyc/HE?utm_source=github-vansh-ouckah) | Lansing, MI | 2mo |
 | Blenheim Chalcot | [Junior Software Engineer](https://job-boards.greenhouse.io/blenheimchalcot/jobs/8207847?utm_source=Simplify&ref=Simplify) | London, UK | 2mo |
 | Bruno Independent Living Aids | [Junior Software Developer - AI Focus](https://careers-bruno.icims.com/jobs/3336/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Oconomowoc, WI | 2mo |
 | C3.ai | [Platform Full-Stack Engineer New Grad](https://c3.ai/job-description/8801434002?gh_jid=8801434002&utm_source=Simplify&ref=Simplify) | Redwood City, CA | 2mo |
 | CACI | [Entry Level C# Software Engineer](https://caci.wd1.myworkdayjobs.com/external/job/Virginia-Beach-VA-US/Entry-Level-C--Software-Engineer_333249?utm_source=Simplify&ref=Simplify) | Virginia Beach, VA | 2mo |
-| Capital de Recherche Tower | [C++ Software Developer New Grad](https://www.tower-research.ca/postes-vacants/?gh_jid=8126668&utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2mo |
 | Capital de Recherche Tower | [New Grad: C++ Software Developer](https://go.vansh.nyc/1ua?utm_source=github-vansh-ouckah) | Montreal, Canada | 2mo |
-| Chalk | [Software Engineer New Grad](https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f/application?embed=true&utm_source=Simplify&ref=Simplify) | SF NYC | 2mo |
+| Capital de Recherche Tower | [C++ Software Developer New Grad](https://www.tower-research.ca/postes-vacants/?gh_jid=8126668&utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2mo |
 | Chalk | [New Grad 2027: Software Engineer](https://go.vansh.nyc/HQ?utm_source=github-vansh-ouckah) | San Francisco, CA, New York, NY | 2mo |
+| Chalk | [Software Engineer New Grad](https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f/application?embed=true&utm_source=Simplify&ref=Simplify) | SF NYC | 2mo |
 | Cincinnati Children’s | [Developer I, Psychiatry](https://go.vansh.nyc/Ic?utm_source=github-vansh-ouckah) | Cincinnati, OH | 2mo |
 | Citi | [Junior Software Engineer - Generative AI Platforms](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233?utm_source=Simplify&ref=Simplify) | London, UK | 2mo |
-| Clearwater Analytics | [Associate Software Development Engineer 1](https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---London/Associate-Software-Development-Engineer-1_R12354?utm_source=Simplify&ref=Simplify) | London, UK | 2mo |
 | Commure | [Software Engineer](https://go.vansh.nyc/Kw?utm_source=github-vansh-ouckah) | Los Angeles, CA, Mountain View, CA | 2mo |
 | Deliveroo | [Software Engineer New Grad](https://job-boards.greenhouse.io/deliveroo/jobs/8202627?utm_source=Simplify&ref=Simplify) | London, UK | 2mo |
 | DoorDash | [New Grad 2027: Software Engineer](https://go.vansh.nyc/Kd?utm_source=github-vansh-ouckah) | Toronto, Canada | 2mo |
 | Fellow | [Software Engineer New Grad](https://jobs.ashbyhq.com/fellowai/f932dda0-8ad0-45d6-a327-d2143b7d82aa/application?embed=true&utm_source=Simplify&ref=Simplify) | Ottawa, ON, Canada | 2mo |
 | Fellow Insights | [New Grad 2027: Software Engineer](https://go.vansh.nyc/If?utm_source=github-vansh-ouckah) | Ottawa, Canada | 2mo |
+| Forge Nano | [Software Engineer 1](https://forge-nano.breezy.hr/p/66630c61f7e4/apply?utm_source=Simplify&ref=Simplify) | Thornton, CO | 2mo |
 | Garmin | [Software Engineer 1 - Web Applications](https://careers.garmin.com/jobs/20219?icims=1&utm_source=Simplify&ref=Simplify) | Olathe, KS | 2mo |
 | Garner Health | [New Grad 2027: Associate Software Engineer 🛂](https://go.vansh.nyc/Ke?utm_source=github-vansh-ouckah) | New York, NY | 2mo |
 | HPE | [Embedded Software Test Engineer](https://go.vansh.nyc/Oc?utm_source=github-vansh-ouckah) | Spring, TX | 2mo |
@@ -557,9 +557,9 @@ Total Listings: **838**
 | Headlands Tech Holdings | [C++ Software Developer New Grad](https://job-boards.greenhouse.io/headlandstechnologiesllc/jobs/4336806009?utm_source=Simplify&ref=Simplify) | Chicago, IL | 2mo |
 | Hewlett Packard Enterprise | [Graduate Systems/Software Engineer 1](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Graduate-Systems-Software-Engineer-I_1213439?utm_source=Simplify&ref=Simplify) | Bloomington, MN | 2mo |
 | ID.me | [Software Development Engineer 2 New Grad - Life Hub - Super App](https://job-boards.greenhouse.io/idme/jobs/8011095003?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2mo |
-| IXL Learning | [Software Engineer New Grad](https://www.ixl.com/company/jobs?gh_jid=8862043002&utm_source=Simplify&ref=Simplify) | San Mateo, CA | 2mo |
 | IXL Learning | [Software Engineer](https://go.vansh.nyc/Hp?utm_source=github-vansh-ouckah) | Raleigh, NC | 2mo |
 | IXL Learning | [Software Engineer](https://go.vansh.nyc/Ho?utm_source=github-vansh-ouckah) | San Mateo, CA | 2mo |
+| IXL Learning | [Software Engineer New Grad](https://www.ixl.com/company/jobs?gh_jid=8862043002&utm_source=Simplify&ref=Simplify) | San Mateo, CA | 2mo |
 | Imbue | [Software Engineer New Grad](https://job-boards.greenhouse.io/imbueunlisted/jobs/4404628009?utm_source=Simplify&ref=Simplify) | SF | 2mo |
 | InterSystems | [New Grad 2027: Software Engineer Rotational Program](https://go.vansh.nyc/Kz?utm_source=github-vansh-ouckah) | Boston, MA | 2mo |
 | Jampack AI | [Founding Product Engineer](https://jobs.ashbyhq.com/jampack-ai/8668f920-0640-42b9-8bb4-d322c14e97a9/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2mo |
@@ -569,15 +569,14 @@ Total Listings: **838**
 | Leidos | [Systems Integration and Test Engineer](https://go.vansh.nyc/Ih?utm_source=github-vansh-ouckah) | Atlantic City, NJ | 2mo |
 | LexisNexis Risk Solutions | [Software Engineer New Grad](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelarate-Graduate-Program_R118810?utm_source=Simplify&ref=Simplify) | Alpharetta, GA | 2mo |
 | Mach Industries | [New Grad 2027: Software Engineer - Software 🛂](https://go.vansh.nyc/HH?utm_source=github-vansh-ouckah) | Huntington Beach, CA | 2mo |
-| Mach Industries | [Software Engineer 🛂](https://go.vansh.nyc/HI?utm_source=github-vansh-ouckah) | Huntington Beach, CA | 2mo |
 | Mach Industries | [Software Engineer New Grad - Software](https://job-boards.greenhouse.io/machindustries/jobs/4401995009?utm_source=Simplify&ref=Simplify) | Huntington Beach, CA | 2mo |
+| Mach Industries | [Software Engineer 🛂](https://go.vansh.nyc/HI?utm_source=github-vansh-ouckah) | Huntington Beach, CA | 2mo |
 | Mechanize | [Junior Software Engineer](https://go.vansh.nyc/Kg?utm_source=github-vansh-ouckah) | San Francisco, CA | 2mo |
 | Meow | [Software Engineer 🛂](https://go.vansh.nyc/Kh?utm_source=github-vansh-ouckah) | New York, NY | 2mo |
 | Meow | [Software Engineer New Grad](https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 2mo |
 | Motorola | [Junior Software Engineer - AI Agent Platform](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300?utm_source=Simplify&ref=Simplify) | Remote in Canada | 2mo |
 | NOV | [New Grad 2027: Associate Software Engineer, Pathway](https://go.vansh.nyc/Ki?utm_source=github-vansh-ouckah) | Houston, TX | 2mo |
 | OpenAI | [New Grad 2027: Software Engineer, Applied Emerging Talent](https://go.vansh.nyc/KF?utm_source=github-vansh-ouckah) | San Francisco, CA | 2mo |
-| PMG | [AI & Software Engineering 🛂](https://go.vansh.nyc/Kj?utm_source=github-vansh-ouckah) | Dallas, TX | 2mo |
 | Perpay | [New Grad 2027: Software Engineer](https://go.vansh.nyc/KB?utm_source=github-vansh-ouckah) | Philadelphia, PA | 2mo |
 | Perpay | [Software Engineer New Grad](https://job-boards.greenhouse.io/perpay/jobs/4034578007?utm_source=Simplify&ref=Simplify) | Philadelphia, PA | 2mo |
 | Pinterest | [University Grad Software Engineer](https://go.vansh.nyc/1u0?utm_source=github-vansh-ouckah) | San Francisco, CA, Remote | 2mo |
@@ -600,60 +599,61 @@ Total Listings: **838**
 | SpaceX | [New Grad 2027: Engineer, Security Software](https://go.vansh.nyc/Ng?utm_source=github-vansh-ouckah) | Hawthorne, CA | 2mo |
 | SpruceID | [Full-Stack Software Engineer New Grad](https://jobs.ashbyhq.com/spruceid/3d182b7f-482e-45b2-8668-f04f0b5fda8e/application?embed=true&utm_source=Simplify&ref=Simplify) | Remote in USA | 2mo |
 | Stripe | [Product Manager New Grad](https://stripe.com/jobs/search?gh_jid=7737124&utm_source=Simplify&ref=Simplify) | Seattle, WA SF NYC | 2mo |
+| Stryker | [Software Engineering, R&D Engineering Development Program](https://go.vansh.nyc/I0?utm_source=github-vansh-ouckah) | Fort Lauderdale, FL | 2mo |
 | Study.com | [Software Engineer New Grad - AI-Native](https://study.com/pages/jobApplication.html/?gh_jid=5429313008&utm_source=Simplify&ref=Simplify) | Mountain View, CA | 2mo |
 | SuperApp | [Software Engineer - Early Careers](https://job-boards.greenhouse.io/superapp/jobs/8813982002?utm_source=Simplify&ref=Simplify) | SF | 2mo |
 | Swarm Aero | [Software Engineer Early Career - Real-Time Systems](https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 2mo |
-| Thales | [Software Engineer New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Glasgow/XMLNAME-2027-Software-Engineering-Graduate_R0337840?utm_source=Simplify&ref=Simplify) | Glasgow, UK | 2mo |
-| Thales | [Software Engineer New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Belfast/XMLNAME-2027-Software-Engineering-Graduate_R0337788?utm_source=Simplify&ref=Simplify) | Belfast, UK | 2mo |
-| Thales | [Software Engineering New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Templecombe/XMLNAME-2027-Software-Engineering-Graduate_R0337787?utm_source=Simplify&ref=Simplify) | Templecombe, UK | 2mo |
-| Thales | [Software Engineering New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cheadle/XMLNAME-2027-Software-Engineering-Graduate_R0337871?utm_source=Simplify&ref=Simplify) | Cheadle, UK | 2mo |
 | Thales | [Software Engineering New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Crawley/XMLNAME-2027-Software-Engineering-Graduate_R0337725?utm_source=Simplify&ref=Simplify) | Crawley, UK | 2mo |
+| Thales | [Software Engineering New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Templecombe/XMLNAME-2027-Software-Engineering-Graduate_R0337787?utm_source=Simplify&ref=Simplify) | Templecombe, UK | 2mo |
+| Thales | [Software Engineer New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Belfast/XMLNAME-2027-Software-Engineering-Graduate_R0337788?utm_source=Simplify&ref=Simplify) | Belfast, UK | 2mo |
+| Thales | [Software Engineer New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Glasgow/XMLNAME-2027-Software-Engineering-Graduate_R0337840?utm_source=Simplify&ref=Simplify) | Glasgow, UK | 2mo |
+| Thales | [Software Engineering New Grad](https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Cheadle/XMLNAME-2027-Software-Engineering-Graduate_R0337871?utm_source=Simplify&ref=Simplify) | Cheadle, UK | 2mo |
 | Tower Research Capital | [C++ Software Developer New Grad - Rotational Program](https://www.tower-research.com/open-positions/?gh_jid=8126667&utm_source=Simplify&ref=Simplify) | Montreal, QC, Canada | 2mo |
+| Trinzic | [Junior Software Engineer](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3000437?utm_source=Simplify&ref=Simplify) | Beavercreek, OH | 2mo |
 | Two Sigma | [Software Engineer New Grad](https://twosigma.avature.net/careers/JobDetail/14020?utm_source=Simplify&ref=Simplify) | London, UK | 2mo |
-| Viggle AI | [Full-Stack Software Engineer New Grad - AI & 3D Creator Tools](https://jobs.ashbyhq.com/viggle/98352e43-0f84-4df8-9f17-88520fe8314a/application?embed=true&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2mo |
 | Viggle AI | [New Grad: Full-Stack Software Engineer - AI & 3D Creator Tools](https://go.vansh.nyc/1u7?utm_source=github-vansh-ouckah) | Toronto, Canada | 2mo |
+| Viggle AI | [Full-Stack Software Engineer New Grad - AI & 3D Creator Tools](https://jobs.ashbyhq.com/viggle/98352e43-0f84-4df8-9f17-88520fe8314a/application?embed=true&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 2mo |
 | Wolverine Trading | [Entry Level C++ Software Engineer](https://wolve.pinpointhq.com/en/postings/2b2e514b-4709-4897-960d-77909fe33ab8?ats=pinpointhq&utm_source=Simplify&ref=Simplify) | Chicago, IL | 2mo |
 | ZipRecruiter | [Software Engineer New Grad - Multiple Teams](https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108?utm_source=Simplify&ref=Simplify) | Santa Monica, CA | 2mo |
 | iSoftStone | [Junior Full Stack Software Engineer](https://jobs.jobvite.com/isoftstone/job/oB4MAfwL?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 2mo |
 | 9to9 Software Solutions | [Entry Level Software Developer](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473?utm_source=Simplify&ref=Simplify) | Copperhill, TN | 3mo |
 | 9to9 Software Solutions | [Entry Level Software Developer](https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999674053935?utm_source=Simplify&ref=Simplify) | Randolph AFB, TX | 3mo |
-| Applied Intuition | [New Grad 2027: Software Engineer](https://go.vansh.nyc/P3?utm_source=github-vansh-ouckah) | Ann Arbor, MI, Sunnyvale, CA | 3mo |
 | Applied Intuition | [Software Engineer New Grad - December 2026](https://jobs.ashbyhq.com/applied/a837cbd6-9fe4-4d74-a2dc-84f602c40694/application?embed=true&utm_source=Simplify&ref=Simplify) | Ann Arbor, MI Sunnyvale, CA | 3mo |
+| Applied Intuition | [New Grad 2027: Software Engineer](https://go.vansh.nyc/P3?utm_source=github-vansh-ouckah) | Ann Arbor, MI, Sunnyvale, CA | 3mo |
+| Atlassian | [Software Engineer New Grad - 2027 Graduate](https://campus-globalcareers-atlassian.icims.com/jobs/26070/software-engineer%2c-2027-graduate-canada/job?utm_source=Simplify&ref=Simplify) | Burnaby, BC, Canada Vancouver, BC, Canada Richmond, BC, Canada | 3mo |
 | Bags | [Junior Full Stack Engineer](https://jobs.ashbyhq.com/bagsfm/012239d1-0c6c-4e87-9cfa-22d8ba4e5cb4/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 3mo |
 | Blue Origin | [Software Development Engineer I 🛂](https://go.vansh.nyc/Nj?utm_source=github-vansh-ouckah) | Kent, WA | 3mo |
-| Blue Origin | [Software Development Engineer 1 - Early Career - 2027 Starts](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326?utm_source=Simplify&ref=Simplify) | 6 locationsSeattle, WA LA Cape Canaveral, FL Kent, WA Denver, CO Huntsville, AL | 3mo |
 | Blue Origin | [New Grad 2027: Avionics / Embedded Software Engineer I 🇺🇸](https://go.vansh.nyc/O9?utm_source=github-vansh-ouckah) | Van Horn, TX, Space Coast, FL, Huntsville, AL, Denver, CO | 3mo |
+| Blue Origin | [Software Development Engineer 1 - Early Career - 2027 Starts](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/Greater-Seattle-Area/Software-Development-Engineer-I---Early-Career--2027-Starts-_R71326?utm_source=Simplify&ref=Simplify) | 6 locationsSeattle, WA LA Cape Canaveral, FL Kent, WA Denver, CO Huntsville, AL | 3mo |
 | CACI | [Software Engineer](https://go.vansh.nyc/P4?utm_source=github-vansh-ouckah) | Annapolis Junction, MD | 3mo |
 | CACI | [Entry Level Software Engineer](https://jobs.smartrecruiters.com/NextCenturyCorporation/106031601?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 3mo |
 | Cerebras | [DevOps Engineer](https://go.vansh.nyc/OU?utm_source=github-vansh-ouckah) | Toronto, Canada | 3mo |
 | Ciena | [WaveLogic Software Developer](https://go.vansh.nyc/Nk?utm_source=github-vansh-ouckah) | Atlanta, GA | 3mo |
 | Composio | [Fullstack Engineer New Grad - Product Team](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 3mo |
-| Crowe | [Machine Learning Software Engineer 1](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Software-Engineer-1_R-71006?utm_source=Simplify&ref=Simplify) | 36 locationsLexington, KY Boston, MA Indianapolis, IN Houston, TX Louisville, KY Knoxville, TN Nashville, TN Washington, DC SF Austin, TX Cleveland, OH LA Tampa, FL San Jose, CA Livingston, NJ Grand Rapids, MI Miami, FL Dallas, TX The Woodlands, TX Plano, TX Boca Raton, FL Chicago, IL Tallahassee, FL Charlotte, NC Oakbrook Terrace, IL Burlington, VT Sacramento, CA Columbus, OH Hartford, CT Springfield, IL NYC Denver, CO Fort Wayne, IN South Bend, IN Sarasota, FL Costa Mesa, CA | 3mo |
 | DTCC | [New Grad 2027: Application Developer Analyst 🛂](https://go.vansh.nyc/Pn?utm_source=github-vansh-ouckah) | Tampa, FL, Dallas, TX, Jersey City, NJ | 3mo |
 | Datalab USA | [Production Programmer – Entry Level SQL Developer](https://jobs.lever.co/datalabusa/dd9a80d9-a296-4ea9-a231-b68bf268e8ea/apply?utm_source=Simplify&ref=Simplify) | Germantown, MD | 3mo |
-| DoorDash | [Software Engineer 1 - Entry-Level](https://job-boards.greenhouse.io/doordashusa/jobs/8163709?utm_source=Simplify&ref=Simplify) | 5 locationsSeattle, WA SF LA NYC Sunnyvale, CA | 3mo |
 | DoorDash | [New Grad 2027: Software Engineer I](https://go.vansh.nyc/Nh?utm_source=github-vansh-ouckah) | Los Angeles, CA, New York, NY, San Francisco, CA, Sunnyvale, CA, Seattle, WA | 3mo |
+| DoorDash | [Software Engineer 1 - Entry-Level](https://job-boards.greenhouse.io/doordashusa/jobs/8163709?utm_source=Simplify&ref=Simplify) | 5 locationsSeattle, WA SF LA NYC Sunnyvale, CA | 3mo |
 | Freeform | [New Grad 2027: Software Engineer](https://go.vansh.nyc/P6?utm_source=github-vansh-ouckah) | Los Angeles, CA | 3mo |
-| Garmin | [Software Engineer 1 - Android](https://careers.garmin.com/jobs/16587?icims=1&utm_source=Simplify&ref=Simplify) | Yarmouth, ME | 3mo |
-| Garmin | [Software Engineer 1 - Aviation Backend Web](https://careers.garmin.com/jobs/19142?icims=1&utm_source=Simplify&ref=Simplify) | Olathe, KS | 3mo |
 | Garmin | [Software Engineer 1](https://careers.garmin.com/jobs/19680?icims=1&utm_source=Simplify&ref=Simplify) | Yarmouth, ME | 3mo |
+| Garmin | [Software Engineer 1 - Aviation Backend Web](https://careers.garmin.com/jobs/19142?icims=1&utm_source=Simplify&ref=Simplify) | Olathe, KS | 3mo |
+| Garmin | [Software Engineer 1 - Android](https://careers.garmin.com/jobs/16587?icims=1&utm_source=Simplify&ref=Simplify) | Yarmouth, ME | 3mo |
 | General Dynamics Mission Systems | [Software Engineer - Entry Level](https://careers-gdms.icims.com/jobs/74471/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Manassas, VA | 3mo |
 | Google | [Software Engineer Early Career - Multiple Teams 🎓](https://www.google.com/about/careers/applications/jobs/results/84680705375642310?utm_source=Simplify&ref=Simplify) | 12 locationsMadison, WI Seattle, WA Austin, TX LA Raleigh, NC San Bruno, CA Durham, NC Kirkland, WA NYC Sunnyvale, CA Mountain View, CA Atlanta, GA | 3mo |
 | Hewlett Packard Enterprise | [Software Engineer New Grad](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Graduate_1213624-1?utm_source=Simplify&ref=Simplify) | 10 locationsAndover, MA Bloomington, MN San Jose, CA Spring, TX Durham, NC Westford, MA Chippewa Falls, WI Fort Collins, CO Sunnyvale, CA Roseville, CA | 3mo |
 | Human Interest | [Software Engineer 1](https://job-boards.greenhouse.io/humaninterestswe1/jobs/8083833?utm_source=Simplify&ref=Simplify) | SF | 3mo |
 | Hyphenate | [Software Engineer New Grad](https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 3mo |
 | InterSystems | [Software Engineer Rotational Program - Early Career](https://job-boards.greenhouse.io/intersystems/jobs/7827894003?utm_source=Simplify&ref=Simplify) | Boston, MA | 3mo |
+| Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Software Developer, Tactical System Prototyping and Deployment](https://go.vansh.nyc/Nw?utm_source=github-vansh-ouckah) | Laurel, MD | 3mo |
 | Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Software Developer, Engagement Optimization](https://go.vansh.nyc/Nv?utm_source=github-vansh-ouckah) | Laurel, MD | 3mo |
 | Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Software Developer, Modeling, Simulation and Analysis Tool](https://go.vansh.nyc/Nt?utm_source=github-vansh-ouckah) | Laurel, MD | 3mo |
-| Johns Hopkins Applied Physics Laboratory | [New Grad 2027: Software Developer, Tactical System Prototyping and Deployment](https://go.vansh.nyc/Nw?utm_source=github-vansh-ouckah) | Laurel, MD | 3mo |
 | Johns Hopkins Applied Physics Laboratory | [Systems & Software Engineer New Grad - Multi-Domain Mission Planning Development](https://careers.jhuapl.edu/jobs/59974?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
 | Johns Hopkins Applied Physics Laboratory | [Software Developer New Grad - Engagement Optimization](https://careers.jhuapl.edu/jobs/59510?icims=1&utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
 | Koah | [Software Engineer - Early Career](https://jobs.ashbyhq.com/koahlabs/197c931d-3cda-44b3-b26b-470976730808/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 3mo |
-| LPL Financial Holdings | [Software Engineering New Grad](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475?utm_source=Simplify&ref=Simplify) | Austin, TX Fort Mill, SC Charlotte, NC | 3mo |
 | Leidos | [Junior Software Engineer - Intel Sector](https://leidos.wd5.myworkdayjobs.com/External/job/Laurel-MD/Junior-Software-Engineer_R-00190592?utm_source=Simplify&ref=Simplify) | Laurel, MD | 3mo |
-| LexisNexis Risk Solutions | [Software Engineer New Grad - Risk Solutions Technology Graduate Program](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Boca-Raton-FL/Tech-Accelerate-Graduate-Program---Software-Engineer--Boca-Raton---June-_R116023-2?utm_source=Simplify&ref=Simplify) | Boca Raton, FL | 3mo |
-| LexisNexis Risk Solutions | [New Grad 2027: Software Engineer](https://go.vansh.nyc/Nm?utm_source=github-vansh-ouckah) | Alpharetta, GA | 3mo |
 | LexisNexis Risk Solutions | [Software Engineer New Grad](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA/Tech-Accelerate-Graduate-Program---Software-Engineer--Alpharetta---June-_R117626-1?utm_source=Simplify&ref=Simplify) | Alpharetta, GA | 3mo |
+| LexisNexis Risk Solutions | [New Grad 2027: Software Engineer](https://go.vansh.nyc/Nm?utm_source=github-vansh-ouckah) | Alpharetta, GA | 3mo |
+| LexisNexis Risk Solutions | [Software Engineer New Grad - Risk Solutions Technology Graduate Program](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Boca-Raton-FL/Tech-Accelerate-Graduate-Program---Software-Engineer--Boca-Raton---June-_R116023-2?utm_source=Simplify&ref=Simplify) | Boca Raton, FL | 3mo |
 | Marlabs | [Entry Level Programmer Analyst 🎓](https://jobs.smartrecruiters.com/MarlabsInc1/83216249?utm_source=Simplify&ref=Simplify) | Piscataway, NJ | 3mo |
 | N1 | [Software Engineer (Full Stack)](https://go.vansh.nyc/OV?utm_source=github-vansh-ouckah) | New York, NY | 3mo |
 | Notion | [Software Engineer](https://go.vansh.nyc/P8?utm_source=github-vansh-ouckah) | San Francisco, CA | 3mo |
@@ -667,20 +667,19 @@ Total Listings: **838**
 | Scale AI | [Software Engineer New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4730836005?utm_source=Simplify&ref=Simplify) | SF | 3mo |
 | Shield AI | [Software Engineer 1 - Hardware Test](https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc/application?embed=true&utm_source=Simplify&ref=Simplify) | Seattle, WA | 3mo |
 | Sierra | [Software Engineer New Grad - Agent](https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00/application?embed=true&utm_source=Simplify&ref=Simplify) | SF NYC | 3mo |
-| SpaceX | [Software Engineer New Grad - Software - Starship](https://boards.greenhouse.io/spacex/jobs/8743362002?utm_source=Simplify&ref=Simplify) | Hawthorne, CA | 3mo |
-| SpaceX | [Software Engineer New Grad - Software - Starlink](https://boards.greenhouse.io/spacex/jobs/8696097002?utm_source=Simplify&ref=Simplify) | Bastrop, TX | 3mo |
 | SpaceX | [New Grad 2027: Engineer, Software (Application Software)](https://go.vansh.nyc/Pd?utm_source=github-vansh-ouckah) | Hawthorne, CA | 3mo |
-| SpaceX | [Software Engineer New Grad - Software](https://boards.greenhouse.io/spacex/jobs/8729121002?utm_source=Simplify&ref=Simplify) | Brownsville, TX | 3mo |
+| SpaceX | [Software Engineer New Grad - Software - Starlink](https://boards.greenhouse.io/spacex/jobs/8696097002?utm_source=Simplify&ref=Simplify) | Bastrop, TX | 3mo |
+| SpaceX | [Software Engineer New Grad - Software - Starship](https://boards.greenhouse.io/spacex/jobs/8743362002?utm_source=Simplify&ref=Simplify) | Hawthorne, CA | 3mo |
 | SpaceX | [Software Engineer New Grad - Software - Application Software](https://boards.greenhouse.io/spacex/jobs/8730567002?utm_source=Simplify&ref=Simplify) | Hawthorne, CA | 3mo |
+| SpaceX | [Software Engineer New Grad - Software](https://boards.greenhouse.io/spacex/jobs/8729121002?utm_source=Simplify&ref=Simplify) | Brownsville, TX | 3mo |
+| Stripe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/No?utm_source=github-vansh-ouckah) | San Francisco, CA, Seattle, WA, New York, NY | 3mo |
 | Stripe | [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8128744&utm_source=Simplify&ref=Simplify) | Seattle, WA SF NYC | 3mo |
 | Stripe | [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8157838&utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 3mo |
-| Stripe | [Software Engineer New Grad](https://stripe.com/jobs/search?gh_jid=8130930&utm_source=Simplify&ref=Simplify) | London, UK | 3mo |
-| Stripe | [New Grad 2027: Software Engineer](https://go.vansh.nyc/No?utm_source=github-vansh-ouckah) | San Francisco, CA, Seattle, WA, New York, NY | 3mo |
 | Textron | [Software Engineer 1 - Electronic Systems](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=342666&utm_source=Simplify&ref=Simplify) | Hunt Valley, Cockeysville, MD | 3mo |
 | TikTok | [Backend Software Engineer New Grad - Creator Strategy](https://lifeattiktok.com/search/7672976491146004741?utm_source=Simplify&ref=Simplify) | San Jose, CA | 3mo |
 | Trinzic | [Junior Software Engineer](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Chantilly-Virginia/JR-Software-Engineer_R2128745?utm_source=Simplify&ref=Simplify) | 7 locationsKing of Prussia, PA Chantilly, VA San Antonio, TX Clearfield, UT Columbia, MD Beavercreek, OH El Segundo, CA | 3mo |
-| True Anomaly | [Software Engineer 1 New Grad - Full Stack](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007?utm_source=Simplify&ref=Simplify) | Long Beach, CA Denver, CO | 3mo |
 | True Anomaly | [Software Engineer 1 New Grad - Spacecraft Simulation](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5221555007?utm_source=Simplify&ref=Simplify) | Long Beach, CA Denver, CO | 3mo |
+| True Anomaly | [Software Engineer 1 New Grad - Full Stack](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5092069007?utm_source=Simplify&ref=Simplify) | Long Beach, CA Denver, CO | 3mo |
 | Veeva Systems | [New Grad 2027: Associate Software Engineer 🛂](https://go.vansh.nyc/P0?utm_source=github-vansh-ouckah) | Pleasanton, CA | 3mo |
 | Voleon | [New Grad 2027: Software Engineer, University Hire](https://go.vansh.nyc/Pm?utm_source=github-vansh-ouckah) | Berkeley, CA, New York, NY | 3mo |
 | WhatNot | [Software Engineer New Grad](https://jobs.ashbyhq.com/whatnot/29bad846-de60-4be7-a222-69b97e044930/application?embed=true&utm_source=Simplify&ref=Simplify) | 4 locationsSeattle, WA SF LA NYC | 3mo |
@@ -692,14 +691,14 @@ Total Listings: **838**
 | Arondite | [Deployed Software Engineer New Grad](https://apply.workable.com/arondite/j/5C5C551ADA/apply?utm_source=Simplify&ref=Simplify) | London, UK | 4mo |
 | Artera | [Software Developer Associate](https://go.vansh.nyc/Ai?utm_source=github-vansh-ouckah) | Seattle, WA | 4mo |
 | Bridger | [Early Career Product Engineer](https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f/application?embed=true&utm_source=Simplify&ref=Simplify) | NYC | 4mo |
-| ByteDance | [Backend Inference Runtime Engineer New Grad - AML Inference](https://jobs.bytedance.com/en/position/7669789046777940229/detail?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
-| ByteDance | [Software Engineer New Grad - AI Infra Compute 🎓](https://jobs.bytedance.com/en/position/7667303429264115973/detail?utm_source=Simplify&ref=Simplify) | Seattle, WA | 4mo |
 | ByteDance | [Software Engineer New Grad - AI Infrastructure-Compute Efficiency & Scheduling](https://jobs.bytedance.com/en/position/7668799020705679669/detail?utm_source=Simplify&ref=Simplify) | Seattle, WA | 4mo |
+| ByteDance | [Software Engineer New Grad - AI Infra Compute 🎓](https://jobs.bytedance.com/en/position/7667303429264115973/detail?utm_source=Simplify&ref=Simplify) | Seattle, WA | 4mo |
+| ByteDance | [Backend Inference Runtime Engineer New Grad - AML Inference](https://jobs.bytedance.com/en/position/7669789046777940229/detail?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
+| Cadence Design Systems | [Multibody Dynamics Application Software Developer New Grad - Adams](https://cadence.wd1.myworkdayjobs.com/University_Talent/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788-3?utm_source=Simplify&ref=Simplify) | Livonia, MI | 4mo |
 | Cadence Design Systems | [Multibody Dynamics Application Software Developer New Grad - Adams](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788?utm_source=Simplify&ref=Simplify) | Livonia, MI | 4mo |
 | Cadence Design Systems | [Multibody Dynamics Application Software Developer New Grad - Adams](https://cadence.wd1.myworkdayjobs.com/University_Talent_NCG/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788-2?utm_source=Simplify&ref=Simplify) | Livonia, MI | 4mo |
-| Cadence Design Systems | [Multibody Dynamics Application Software Developer New Grad - Adams](https://cadence.wd1.myworkdayjobs.com/University_Talent/job/LIVONIA-01/Adams-MultiBody-Dynamics-Application-Software-Developer--Recent-Grad-2026-_R55788-3?utm_source=Simplify&ref=Simplify) | Livonia, MI | 4mo |
-| EAi Technologies | [Entry Level .NET Software Developer](https://eaiti.applytojob.com/apply/9RStfnAuq4/Entry-Level-NET-Software-Developer?utm_source=Simplify&ref=Simplify) | Vienna, VA | 4mo |
 | EAi Technologies | [Entry Level Software Developer](https://eaiti.applytojob.com/apply/Y16NUsHVnd/Entry-Level-Software-Developer?utm_source=Simplify&ref=Simplify) | Vienna, VA | 4mo |
+| EAi Technologies | [Entry Level .NET Software Developer](https://eaiti.applytojob.com/apply/9RStfnAuq4/Entry-Level-NET-Software-Developer?utm_source=Simplify&ref=Simplify) | Vienna, VA | 4mo |
 | Faros AI | [Software Engineer New Grad](https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066/application?embed=true&utm_source=Simplify&ref=Simplify) | San Mateo, CA | 4mo |
 | Freedom Technology Solutions Group | [Junior Software Engineer](https://job-boards.greenhouse.io/freedomconsulting/jobs/5199607007?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 4mo |
 | Garmin | [Software Engineer 1 - Connect IQ Applications](https://careers.garmin.com/jobs/18475?icims=1&utm_source=Simplify&ref=Simplify) | Olathe, KS | 4mo |
@@ -707,12 +706,13 @@ Total Listings: **838**
 | HarmonyTech | [Junior Software Developer - .NET](https://harmonytech.applytojob.com/apply/uhDb8hMR9P/Junior-Software-Developer-NET?utm_source=Simplify&ref=Simplify) | Herndon, VA | 4mo |
 | InstaLILY | [Software Engineer 1 - General](https://job-boards.greenhouse.io/instalilyai/jobs/4271757009?utm_source=Simplify&ref=Simplify) | SF NYC | 4mo |
 | IntelliGenesis | [Software Engineer 0](http://intelligenesis.applytojob.com/apply/JgkJsYNePv/Software-Engineer-Level-0?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 4mo |
+| LPL Financial Holdings | [Software Engineering New Grad](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/New-Grad-2027---Software-Engineering_R-052475?utm_source=Simplify&ref=Simplify) | Austin, TX Fort Mill, SC Charlotte, NC | 4mo |
 | ManTech | [Software Engineer 1](https://mantech.avature.net/en_US/careers/JobDetail/61501?utm_source=Simplify&ref=Simplify) | Crane, IN | 4mo |
 | NVIDIA | [Backend Compiler Engineer New Grad](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Backend-Compiler-Engineer---New-College-Grad-2026_JR2021242?utm_source=Simplify&ref=Simplify) | Canada Santa Clara, CA | 4mo |
 | NewsBreak | [Software Engineer Junior New Grad - ML Infra](https://job-boards.greenhouse.io/newsbreak/jobs/4615879006?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 4mo |
 | Nooks | [Software Engineer New Grad](https://jobs.ashbyhq.com/nooks/311d6e70-5cfa-4e80-89f6-fe00ac1f9f53/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 4mo |
-| Palantir | [Software Engineer – New Grad](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e/apply?utm_source=Simplify&ref=Simplify) | London, UK | 4mo |
 | Palantir | [Forward Deployed Software Engineer New Grad - UK Government](https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a/apply?utm_source=Simplify&ref=Simplify) | London, UK | 4mo |
+| Palantir | [Software Engineer – New Grad](https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e/apply?utm_source=Simplify&ref=Simplify) | London, UK | 4mo |
 | Pennsylvania State University | [DevSecOps Research Computing Software Engineer](https://go.vansh.nyc/Al?utm_source=github-vansh-ouckah) | State College, PA | 4mo |
 | Peterson Technologies | [Junior Software Engineer](https://petersontechnologies.applytojob.com/apply/ma86Yof82u/Junior-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 4mo |
 | Peterson Technologies | [Junior Software Engineer](https://petersontechnologies.applytojob.com/apply/Y3TD9CDM0V/Junior-Software-Engineer?utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 4mo |
@@ -721,35 +721,34 @@ Total Listings: **838**
 | Rollout | [Founding Software Engineer](https://jobs.ashbyhq.com/rollout/ac255ccb-888f-46d9-8d57-5e7334a5ee46/application?embed=true&utm_source=Simplify&ref=Simplify) | Louisville, KY NYC | 4mo |
 | Strada | [Software Engineer New Grad](https://jobs.ashbyhq.com/stradahq/626411c6-808e-4eb2-b28d-76f5d88e0af6/application?embed=true&utm_source=Simplify&ref=Simplify) | SF | 4mo |
 | Supernova Technology | [Junior Software Engineer](https://ats.rippling.com/supernova-technology/jobs/7ea1a05c-b0e6-4f1a-b53c-193ce3d91502?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
-| TikTok | [Software Engineer New Grad - Ads Measurement Signal Technology](https://lifeattiktok.com/search/7668717356843977013?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
-| TikTok | [Backend Software Engineer New Grad - Trust & Safety](https://lifeattiktok.com/search/7665994926887291189?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
-| TikTok | [Software Engineer New Grad - Business Integrity](https://lifeattiktok.com/search/7668592494649690421?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
 | TikTok | [Software Engineer New Grad - Ads Infrastructure](https://lifeattiktok.com/search/7668879883938203957?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
-| TikTok | [Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration](https://lifeattiktok.com/search/7668701834807101749?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
+| TikTok | [Software Engineer New Grad - Business Integrity](https://lifeattiktok.com/search/7668592494649690421?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
 | TikTok | [Backend Software Engineer New Grad - Feed Safety](https://lifeattiktok.com/search/7663028952600807733?utm_source=Simplify&ref=Simplify) | Seattle, WA | 4mo |
+| TikTok | [Backend Software Engineer New Grad - Trust & Safety](https://lifeattiktok.com/search/7665994926887291189?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
 | TikTok | [Frontend Software Engineer New Grad - Ads Interface](https://lifeattiktok.com/search/7668569995571726597?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
-| TikTok | [Software Engineer New Grad - Ads Signal & Measurement](https://lifeattiktok.com/search/7668724383120804149?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
+| TikTok | [Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration](https://lifeattiktok.com/search/7668701834807101749?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
 | TikTok | [Backend Software Engineer New Grad - Emerging Products & AI Safety](https://lifeattiktok.com/search/7663036952090347829?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
+| TikTok | [Software Engineer New Grad - Ads Signal & Measurement](https://lifeattiktok.com/search/7668724383120804149?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
 | TikTok | [Backend Software Engineer New Grad - Trust & Safety](https://lifeattiktok.com/search/7664533229944178949?utm_source=Simplify&ref=Simplify) | Seattle, WA | 4mo |
+| TikTok | [Software Engineer New Grad - Ads Measurement Signal Technology](https://lifeattiktok.com/search/7668717356843977013?utm_source=Simplify&ref=Simplify) | San Jose, CA | 4mo |
 | WonderBotz | [Junior Software Engineer](https://wonderbotz.applytojob.com/apply/RrI9QanYDY/Junior-Software-Engineer?utm_source=Simplify&ref=Simplify) | Princeton, NJ | 4mo |
 | Cerebras | [Software Engineer New Grad](https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac/application?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada Sunnyvale, CA | 5mo |
 | Citadel | [Software Engineer – University Graduate](https://www.citadel.com/careers/details/software-engineer-university-graduate-us/?utm_source=Simplify&ref=Simplify) | 4 locationsGreenwich, CT Houston, TX Miami, FL NYC | 5mo |
 | Cylake | [Software Engineer – University Grad](https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735/application?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 5mo |
 | EXL | [Junior Software Developer](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/15785?utm_source=Simplify&ref=Simplify) | United States | 5mo |
 | Notion | [Software Engineer – Early Career - AI](https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28/application?utm_source=Simplify&ref=Simplify) | SF | 5mo |
-| Palantir | [Software Engineer New Grad](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
-| Palantir | [Software Engineer New Grad - Defense](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
-| Palantir | [Forward Deployed Software Engineer New Grad - Commercial](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
 | Palantir | [Forward Deployed Software Engineer New Grad](https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382/apply?utm_source=Simplify&ref=Simplify) | Washington, DC | 5mo |
-| Palantir | [Forward Deployed Software Engineer New Grad - Commercial](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40/apply?utm_source=Simplify&ref=Simplify) | Chicago, IL | 5mo |
-| Palantir | [Software Engineer New Grad](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply?utm_source=Simplify&ref=Simplify) | Denver, CO | 5mo |
-| Palantir | [Software Engineer New Grad - Defense](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3/apply?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 5mo |
-| Palantir | [Software Engineer New Grad - Defense](https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply?utm_source=Simplify&ref=Simplify) | Washington, DC | 5mo |
-| Palantir | [Forward Deployed Software Engineer New Grad](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb/apply?utm_source=Simplify&ref=Simplify) | Washington, DC | 5mo |
 | Palantir | [Forward Deployed Software Engineer New Grad](https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
+| Palantir | [Forward Deployed Software Engineer New Grad - Commercial](https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40/apply?utm_source=Simplify&ref=Simplify) | Chicago, IL | 5mo |
+| Palantir | [Software Engineer New Grad](https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
+| Palantir | [Forward Deployed Software Engineer New Grad - Commercial](https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
+| Palantir | [Software Engineer New Grad](https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29/apply?utm_source=Simplify&ref=Simplify) | Denver, CO | 5mo |
+| Palantir | [Software Engineer New Grad - Defense](https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278/apply?utm_source=Simplify&ref=Simplify) | NYC | 5mo |
+| Palantir | [Software Engineer New Grad - Defense](https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3/apply?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 5mo |
+| Palantir | [Forward Deployed Software Engineer New Grad](https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb/apply?utm_source=Simplify&ref=Simplify) | Washington, DC | 5mo |
+| Palantir | [Software Engineer New Grad - Defense](https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79/apply?utm_source=Simplify&ref=Simplify) | Washington, DC | 5mo |
 | Peraton | [Junior Software Engineer](https://careers-peraton.icims.com/jobs/168379/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 5mo |
 | Pylon | [Software Engineer New Grad](https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d/application?utm_source=Simplify&ref=Simplify) | SF | 5mo |
-| Quantiq | [Software Developer New Grad](https://job-boards.greenhouse.io/quantiq/jobs/4280650009?utm_source=Simplify&ref=Simplify) | Austin, TX | 5mo |
 | Solerity | [JavaScript Developer Software Engineer 1](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4272488?utm_source=Simplify&ref=Simplify) | Fort Meade, MD | 5mo |
 | Solerity | [JavaScript Software Engineer 1 - TS/SCI with Poly](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4272523?utm_source=Simplify&ref=Simplify) | Fort Meade, MD | 5mo |
 | Julius AI | [Refresh Software Engineer New Grad - Product](https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6/application?utm_source=Simplify&ref=Simplify) | SF | 6mo |
@@ -757,6 +756,7 @@ Total Listings: **838**
 | Mytos | [Junior/Mid Software Engineer](https://jobs.lever.co/mytos/bbb558c0-d769-4b5f-a3a7-025642c2626d/apply?utm_source=Simplify&ref=Simplify) | London, UK | 6mo |
 | NVIDIA | [Software Engineer New Grad - Hardware Tools and Methodology 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659?utm_source=Simplify&ref=Simplify) | Santa Clara, CA | 6mo |
 | Peraton | [Junior Software Engineer](https://careers-peraton.icims.com/jobs/147065/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Annapolis Junction, MD | 6mo |
+| Quantiq | [Software Developer New Grad](https://job-boards.greenhouse.io/quantiq/jobs/4280650009?utm_source=Simplify&ref=Simplify) | Austin, TX | 6mo |
 | Wonderschool | [Early Career Software Engineer - Applied AI](https://job-boards.greenhouse.io/wonderschool/jobs/6359139003?utm_source=Simplify&ref=Simplify) | SF | 7mo |
 | Base-2 Solutions | [Software Engineer 🇺🇸](https://go.vansh.nyc/zP?utm_source=github-vansh-ouckah) | Annapolis Junction, MD | 8mo |
 | IXL Learning | [New Grad: Software Engineer](https://go.vansh.nyc/yL?utm_source=github-vansh-ouckah) | Raleigh, NC | 11mo |
@@ -779,15 +779,15 @@ Total Listings: **838**
 | IBM | [Software Developer](https://go.vansh.nyc/rg?utm_source=github-vansh-ouckah) | Sandy Springs, GA, Poughkeepsie, NY, Lowell, MA, Rochester, MN, Tucson, AZ, Research Triangle Park, NC, Durham, NC, Hopewell Junction, NY, San Jose, CA, Dallas, TX, Houston, TX, Austin, TX, Herndon, VA, New York, NY | 15mo |
 | MetroStar | [Associate Software Developer 🛂](https://go.vansh.nyc/rI?utm_source=github-vansh-ouckah) | Reston, VA | 15mo |
 | N1 | [New Grad Software Engineer - Backend Rust](https://go.vansh.nyc/rf?utm_source=github-vansh-ouckah) | Oakland, CA, New York, NY | 15mo |
-| PayPal | [New Grad: Software Engineer](https://go.vansh.nyc/pV?utm_source=github-vansh-ouckah) | San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ, Austin, TX | 15mo |
 | PayPal | [New Grad: Software Engineer](https://go.vansh.nyc/qK?utm_source=github-vansh-ouckah) | San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ, Austin, TX | 15mo |
+| PayPal | [New Grad: Software Engineer](https://go.vansh.nyc/pV?utm_source=github-vansh-ouckah) | San Jose, CA, Chicago, IL, Omaha, NE, Scottsdale, AZ, Austin, TX | 15mo |
 | Qualcomm Canada ULC | [CPU Software Telemetry Tools Developer](https://go.vansh.nyc/qi?utm_source=github-vansh-ouckah) | Markham, Canada | 15mo |
 | SoFi | [New Grad 2025: Fullstack Software Engineer](https://go.vansh.nyc/pQ?utm_source=github-vansh-ouckah) | Seattle, WA, Helena, MT | 15mo |
 | Tripadvisor | [Android Engineer](https://go.vansh.nyc/sO?utm_source=github-vansh-ouckah) | Ottawa, Canada | 15mo |
 | BRM | [Entry Level Software Engineer](https://go.vansh.nyc/ow?utm_source=github-vansh-ouckah) | San Francisco, CA | 16mo |
-| Boston Scientific | [Software Engineer I - Engineering - Development](https://go.vansh.nyc/oE?utm_source=github-vansh-ouckah) | Roseville, MN | 16mo |
-| Boston Scientific | [Software Engineer I - Engineering - Development](https://go.vansh.nyc/pe?utm_source=github-vansh-ouckah) | Roseville, MN | 16mo |
 | Boston Scientific | [Software Engineer I - Engineering - Development](https://go.vansh.nyc/oD?utm_source=github-vansh-ouckah) | Roseville, MN | 16mo |
+| Boston Scientific | [Software Engineer I - Engineering - Development](https://go.vansh.nyc/pe?utm_source=github-vansh-ouckah) | Roseville, MN | 16mo |
+| Boston Scientific | [Software Engineer I - Engineering - Development](https://go.vansh.nyc/oE?utm_source=github-vansh-ouckah) | Roseville, MN | 16mo |
 | Citadel Securities | [C++ Software Engineer](https://go.vansh.nyc/pr?utm_source=github-vansh-ouckah) | Miami, FL | 16mo |
 | Hudson River Trading | [New Grad 2026: Algorithm Developer](https://go.vansh.nyc/pz?utm_source=github-vansh-ouckah) | New York, NY | 16mo |
 | Jacobs | [Software Engineer, Entry](https://go.vansh.nyc/op?utm_source=github-vansh-ouckah) | Kennedy Space Center, FL | 16mo |
@@ -800,52 +800,50 @@ Total Listings: **838**
 | Da Vinci | [Graduate C++ Software Engineer](https://go.vansh.nyc/l1?utm_source=github-vansh-ouckah) | Miami, FL | 17mo |
 | Meta | [Software Engineer](https://go.vansh.nyc/l9?utm_source=github-vansh-ouckah) | Menlo Park, CA | 17mo |
 | Old Mission | [New Grad 2026: Junior Software Engineer](https://go.vansh.nyc/md?utm_source=github-vansh-ouckah) | Chicago, IL | 17mo |
-| Palantir | [New Grad: Software Engineer](https://go.vansh.nyc/lH?utm_source=github-vansh-ouckah) | New York, NY | 17mo |
-| Palantir | [New Grad: Software Engineer](https://go.vansh.nyc/m0?utm_source=github-vansh-ouckah) | Seattle, WA | 17mo |
 | Palantir | [New Grad: Software Engineer](https://go.vansh.nyc/lC?utm_source=github-vansh-ouckah) | New York, NY | 17mo |
-| Palantir | [New Grad: Software Engineer 🇺🇸](https://go.vansh.nyc/lD?utm_source=github-vansh-ouckah) | New York, NY | 17mo |
-| Palantir | [New Grad: Software Engineer 🇺🇸](https://go.vansh.nyc/lE?utm_source=github-vansh-ouckah) | Palo Alto, CA | 17mo |
-| Palantir | [New Grad: Software Engineer 🇺🇸](https://go.vansh.nyc/lF?utm_source=github-vansh-ouckah) | Washington, DC | 17mo |
+| Palantir | [New Grad: Software Engineer](https://go.vansh.nyc/m0?utm_source=github-vansh-ouckah) | Seattle, WA | 17mo |
 | Palantir | [New Grad: Software Engineer](https://go.vansh.nyc/lA?utm_source=github-vansh-ouckah) | Denver, CO | 17mo |
+| Palantir | [New Grad: Software Engineer](https://go.vansh.nyc/lH?utm_source=github-vansh-ouckah) | New York, NY | 17mo |
+| Palantir | [New Grad: Software Engineer 🇺🇸](https://go.vansh.nyc/lF?utm_source=github-vansh-ouckah) | Washington, DC | 17mo |
+| Palantir | [New Grad: Software Engineer 🇺🇸](https://go.vansh.nyc/lE?utm_source=github-vansh-ouckah) | Palo Alto, CA | 17mo |
+| Palantir | [New Grad: Software Engineer 🇺🇸](https://go.vansh.nyc/lD?utm_source=github-vansh-ouckah) | New York, NY | 17mo |
 | Porter | [Full Stack Engineer](https://go.vansh.nyc/mp?utm_source=github-vansh-ouckah) | New York, NY | 17mo |
-| Qualcomm | [Software Engineer - Hypervisor](https://go.vansh.nyc/lR?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
-| Qualcomm | [IOT Software Engineer](https://go.vansh.nyc/lg?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
-| Qualcomm | [Product Software Engineer](https://go.vansh.nyc/kX?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
 | Qualcomm | [Modem Software and System Engineer](https://go.vansh.nyc/kY?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
+| Qualcomm | [Product Software Engineer](https://go.vansh.nyc/kX?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
+| Qualcomm | [IOT Software Engineer](https://go.vansh.nyc/lg?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
 | Qualcomm | [Software Product Application Engineer](https://go.vansh.nyc/lb?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
+| Qualcomm | [Software Engineer - Hypervisor](https://go.vansh.nyc/lR?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
 | Qualcomm Technologies, Inc. | [CPU Software Architecture Engineer](https://go.vansh.nyc/m8?utm_source=github-vansh-ouckah) | San Diego, CA | 17mo |
-| Doppel | [Software Engineer](https://go.vansh.nyc/jo?utm_source=github-vansh-ouckah) | San Francisco, CA, New York, NY | 18mo |
 | Greenboard (W24) | [New Grad: Software Engineer](https://go.vansh.nyc/km?utm_source=github-vansh-ouckah) | New York, NY | 18mo |
-| IXL Learning | [New Grad: Software Engineer](https://go.vansh.nyc/k4?utm_source=github-vansh-ouckah) | Raleigh, NC | 18mo |
 | IXL Learning | [New Grad: Software Engineer](https://go.vansh.nyc/k3?utm_source=github-vansh-ouckah) | San Mateo, CA | 18mo |
+| IXL Learning | [New Grad: Software Engineer](https://go.vansh.nyc/k4?utm_source=github-vansh-ouckah) | Raleigh, NC | 18mo |
 | KBR | [Full Stack Software Engineer](https://go.vansh.nyc/jC?utm_source=github-vansh-ouckah) | Moffett Field, CA | 18mo |
 | Lumafield | [Backend Engineer 🛂](https://go.vansh.nyc/kC?utm_source=github-vansh-ouckah) | San Francisco, CA | 18mo |
 | Lyft | [Software Engineer, Rider](https://go.vansh.nyc/kO?utm_source=github-vansh-ouckah) | New York, NY | 18mo |
 | N1 | [Software Engineer (Backend Rust)](https://go.vansh.nyc/kv?utm_source=github-vansh-ouckah) | New York, NY | 18mo |
 | N1 | [Software Engineer (Full Stack)](https://go.vansh.nyc/ku?utm_source=github-vansh-ouckah) | New York, NY | 18mo |
-| Qualcomm | [Software Engineer](https://go.vansh.nyc/jI?utm_source=github-vansh-ouckah) | San Diego, CA | 18mo |
 | Qualcomm | [Graphics Software Engineer](https://go.vansh.nyc/jJ?utm_source=github-vansh-ouckah) | San Diego, CA | 18mo |
-| Qualcomm | [Software Engineer, Gaming AI, PC Compute](https://go.vansh.nyc/jK?utm_source=github-vansh-ouckah) | San Diego, CA | 18mo |
 | Qualcomm | [Graphics Software Kernel Mode Engineer](https://go.vansh.nyc/jL?utm_source=github-vansh-ouckah) | San Diego, CA | 18mo |
-| Oracle | [Software Developer](https://go.vansh.nyc/iS?utm_source=github-vansh-ouckah) | Remote, Canada | 19mo |
+| Qualcomm | [Software Engineer, Gaming AI, PC Compute](https://go.vansh.nyc/jK?utm_source=github-vansh-ouckah) | San Diego, CA | 18mo |
+| Qualcomm | [Software Engineer](https://go.vansh.nyc/jI?utm_source=github-vansh-ouckah) | San Diego, CA | 18mo |
+| Doppel | [Software Engineer](https://go.vansh.nyc/jo?utm_source=github-vansh-ouckah) | San Francisco, CA, New York, NY | 19mo |
 | Oracle | [Software Developer - Rotational Program - NetSuite](https://go.vansh.nyc/iR?utm_source=github-vansh-ouckah) | Kitchiner, Canada | 19mo |
+| Oracle | [Software Developer](https://go.vansh.nyc/iS?utm_source=github-vansh-ouckah) | Remote, Canada | 19mo |
 | Tower Research Capital | [New Grad: C++ Software Engineer, MTL](https://go.vansh.nyc/j2?utm_source=github-vansh-ouckah) | Montreal, Canada | 19mo |
 | 21CS | [Graduate Software Engineer](https://go.vansh.nyc/iL?utm_source=github-vansh-ouckah) | Morehead City, NC | 20mo |
 | LinkSquares | [Software Engineer](https://go.vansh.nyc/iO?utm_source=github-vansh-ouckah) | Remote, United States | 20mo |
 | Qualcomm | [Embedded DSP Software Engineer](https://go.vansh.nyc/i2?utm_source=github-vansh-ouckah) | San Diego, CA | 20mo |
 | Tesla | [Software Engineer, Traction Control & Stability](https://go.vansh.nyc/ig?utm_source=github-vansh-ouckah) | Palo Alto, CA | 20mo |
 | Thor Solutions | [Software Engineer I](https://go.vansh.nyc/iP?utm_source=github-vansh-ouckah) | Philadelphia, PA | 20mo |
-| ByteDance | [Software Engineer Graduate (Infrastructure Distributed Storage) - 2027 Start](https://zapply.jobs/l/d/bytedance-7714132455716948277?s=gh-new-grad-software-engineering-jobs-2027) | San Jose, California | Date unknown |
-| ByteDance | [Software Engineer - Graduate (CIS) - 2027 Start](https://zapply.jobs/l/d/bytedance-7714218114375764277?s=gh-new-grad-software-engineering-jobs-2027) | San Jose, California | Date unknown |
-| Google | [Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud](https://zapply.jobs/l/d/google-138280387280282310?s=gh-new-grad-software-engineering-jobs-2027) | United States | Date unknown |
+| ByteDance | [Software Engineer Graduate (Infrastructure Distributed Storage) - 2027 Start](https://zapply.jobs/l/d/bytedance-7714132455716948277?s=gh-new-grad-software-engineering-jobs-2027) | San Jose, California | First seen 1w |
+| ByteDance | [Software Engineer - Graduate (CIS) - 2027 Start](https://zapply.jobs/l/d/bytedance-7714218114375764277?s=gh-new-grad-software-engineering-jobs-2027) | San Jose, California | First seen 1w |
+| Google | [Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud](https://zapply.jobs/l/d/google-138280387280282310?s=gh-new-grad-software-engineering-jobs-2027) | United States | First seen 1w |
 | Handshake | [AI Red Teamer, Cybersecurity (Remote)](https://zapply.jobs/l/d/ashby-handshake-7f607c0b-291d-4c17-9897-6d8c5d35eb00?s=gh-new-grad-software-engineering-jobs-2027) | Remote (USA) | 2026-09-05 |
 | OpenAI | [Researcher, Frontier Cybersecurity Risks](https://zapply.jobs/l/d/ashby-openai-66e76c14-bb6e-4e26-a333-744bbe35abbb?s=gh-new-grad-software-engineering-jobs-2027) | San Francisco | 2026-08-03 |
-| Opendoor | [IT Systems Specialist](https://zapply.jobs/l/d/rippling-opendoor-3b58b59e-7245-478b-8941-7ac2ec7035dd?s=gh-new-grad-software-engineering-jobs-2027) | Miami, FL | Date unknown |
-| Parsons | [Wing Information Security Support (Located in Qatar)](https://zapply.jobs/l/d/workday-parsons-search-R185875?s=gh-new-grad-software-engineering-jobs-2027) | Remote (Any Location), R185875 | Date unknown |
-| Parsons | [Junior Software Developer - TS/SCI](https://zapply.jobs/l/d/workday-parsons-search-R182648?s=gh-new-grad-software-engineering-jobs-2027) | VA, Herndon, R182648 | Date unknown |
-| Saalex Solutions | [Systems Engineer I](https://zapply.jobs/l/d/workable-saalex-245BFB87D7?s=gh-new-grad-software-engineering-jobs-2027) | Tidewater, Virginia | 2026-04-20 |
+| Opendoor | [IT Systems Specialist](https://zapply.jobs/l/d/rippling-opendoor-3b58b59e-7245-478b-8941-7ac2ec7035dd?s=gh-new-grad-software-engineering-jobs-2027) | Miami, FL | First seen 1w |
 | Saalex Solutions | [Junior Surveillance Systems Engineer](https://zapply.jobs/l/d/workable-saalex-EEE78C89A9?s=gh-new-grad-software-engineering-jobs-2027) | Lexington Park, Maryland | 2026-06-25 |
-| SpaceX | [Delivery Systems Specialist - Driver](https://zapply.jobs/l/d/greenhouse-spacex-8675197002?s=gh-new-grad-software-engineering-jobs-2027) | Redmond, WA | 2026-08-05 |
-| SpaceX | [New Graduate Engineer, Security Software (Starshield)](https://zapply.jobs/l/d/greenhouse-spacex-8802897002?s=gh-new-grad-software-engineering-jobs-2027) | Washington, DC | 2026-09-11 |
+| Saalex Solutions | [Systems Engineer I](https://zapply.jobs/l/d/workable-saalex-245BFB87D7?s=gh-new-grad-software-engineering-jobs-2027) | Tidewater, Virginia | 2026-04-20 |
 | SpaceX | [New Graduate Engineer, Security Software (Starshield)](https://zapply.jobs/l/d/greenhouse-spacex-8802882002?s=gh-new-grad-software-engineering-jobs-2027) | Hawthorne, CA | 2026-09-11 |
-| Trace3 | [DevOps](https://zapply.jobs/l/d/greenhouse-trace3-596239?s=gh-new-grad-software-engineering-jobs-2027) | United States | Date unknown |
+| SpaceX | [New Graduate Engineer, Security Software (Starshield)](https://zapply.jobs/l/d/greenhouse-spacex-8802897002?s=gh-new-grad-software-engineering-jobs-2027) | Washington, DC | 2026-09-11 |
+| SpaceX | [Delivery Systems Specialist - Driver](https://zapply.jobs/l/d/greenhouse-spacex-8675197002?s=gh-new-grad-software-engineering-jobs-2027) | Redmond, WA | 2026-08-05 |
+| Trace3 | [DevOps](https://zapply.jobs/l/d/greenhouse-trace3-596239?s=gh-new-grad-software-engineering-jobs-2027) | United States | First seen 1mo |
