@@ -53,6 +53,7 @@ func main() {
 		"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/refs/heads/main/README.md",
 		"https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/refs/heads/dev/README.md",
 		"https://raw.githubusercontent.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027/refs/heads/main/README.md",
+		"https://raw.githubusercontent.com/northwesternfintech/2027QuantInternships/refs/heads/main/README.md",
 	}
 
 	resultsChannel := make(chan string)
@@ -115,6 +116,11 @@ func main() {
 			fmt.Println("Processing zshah101 Repo...")
 			jobs := parseZShah(results)
 			fmt.Printf("-> Found %d active jobs in zshah101 Repo\n", len(jobs))
+			totalJobs = append(totalJobs, jobs...)
+		} else if strings.Contains(fetchedURL, "northwesternfintech") {
+			fmt.Println("Processing NUFT Quant Repo...")
+			jobs := parseNUFTQuant(results)
+			fmt.Printf("-> Found %d active jobs in NUFT Quant Repo\n", len(jobs))
 			totalJobs = append(totalJobs, jobs...)
 		} else {
 			fmt.Println("[WARN] URL with no available parser found for " + fetchedURL)
