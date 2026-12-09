@@ -565,6 +565,15 @@ func parseNUFTQuant(results string) []JobListing {
 				if lbl := strings.TrimSpace(label); lbl != "" {
 					role += " - " + lbl
 				}
+				cat := "Quant"
+				switch roleType {
+				case "SWE", "DevOps/SRE":
+					cat = "SWE"
+				case "ML":
+					cat = "AI_ML"
+				case "HW", "FPGA":
+					cat = "Other"
+				}
 				jobs = append(jobs, JobListing{
 					Company:  company,
 					Role:     role,
@@ -572,7 +581,7 @@ func parseNUFTQuant(results string) []JobListing {
 					Link:     strings.TrimSpace(link),
 					Age:      "N/A",
 					NewGrad:  false,
-					Category: "Quant",
+					Category: cat,
 				})
 			}
 		}
