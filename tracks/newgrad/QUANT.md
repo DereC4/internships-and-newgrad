@@ -16,28 +16,28 @@ Total Listings: **47**
 | Federal Reserve System | [New Grad 2027: Quantitative Fellowship Program (Master's)](https://go.vansh.nyc/1AM?utm_source=github-vansh-ouckah) | Minneapolis, MN | 22d |
 | Five Rings | [New Grad 2027: Quantitative Trader](https://go.vansh.nyc/Uf?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
 | Headlands Technologies | [New Grad: Quantitative Researcher](https://go.vansh.nyc/Uv?utm_source=github-vansh-ouckah) | Chicago, IL, New York, NY | 1mo |
+| Susquehanna International Group | [Quantitative Sports Researcher (Master's)](https://go.vansh.nyc/1hG?utm_source=github-vansh-ouckah) | Bala Cynwyd, PA | 1mo |
 | Susquehanna International Group | [New Grad 2027: Quantitative Strategy Developer](https://go.vansh.nyc/TA?utm_source=github-vansh-ouckah) | Bala Cynwyd, PA | 1mo |
 | Susquehanna International Group | [New Grad 2027: Trading System Engineer](https://go.vansh.nyc/Tz?utm_source=github-vansh-ouckah) | Bala Cynwyd, PA | 1mo |
-| Susquehanna International Group | [Quantitative Sports Researcher (Master's)](https://go.vansh.nyc/1hG?utm_source=github-vansh-ouckah) | Bala Cynwyd, PA | 1mo |
 | TransMarket Group | [New Grad 2027: Junior Quantitative Trader](https://go.vansh.nyc/Ue?utm_source=github-vansh-ouckah) | Chicago, IL | 1mo |
 | AMERICAN SYSTEMS | [Junior Operations Research Analyst](https://careers-americansystems.icims.com/jobs/5007/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Arlington County, Arlington, VA | 2mo |
 | Akuna Capital University | [New Grad 2027: Junior Quantitative Researcher](https://go.vansh.nyc/Kp?utm_source=github-vansh-ouckah) | Chicago, IL | 2mo |
 | Clearwater Analytics | [Quantitative Financial Analyst 1 (Master's)](https://go.vansh.nyc/KR?utm_source=github-vansh-ouckah) | Boise, ID | 2mo |
 | StepStone Group | [Junior Analyst - AI Solutions - R&D & Coding](https://boards.greenhouse.io/embed/job_app?token=8171272&utm_source=Simplify&ref=Simplify) | La Jolla, San Diego, CA | 3mo |
-| Susquehanna International Group | [Quantitative Strategy Developer New Grad](https://careers-sig.icims.com/jobs/11321/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Bala Cynwyd, PA | 3mo |
-| Susquehanna International Group | [Trading System Engineer New Grad](https://careers-sig.icims.com/jobs/11349/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Bala Cynwyd, PA | 3mo |
 | Susquehanna International Group | [Trading System Engineer](https://go.vansh.nyc/P9?utm_source=github-vansh-ouckah) | Bala Cynwyd, PA | 3mo |
 | Susquehanna International Group | [Quantitative Strategy Developer](https://go.vansh.nyc/Pa?utm_source=github-vansh-ouckah) | Bala Cynwyd, PA | 3mo |
+| Susquehanna International Group | [Trading System Engineer New Grad](https://careers-sig.icims.com/jobs/11349/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Bala Cynwyd, PA | 3mo |
+| Susquehanna International Group | [Quantitative Strategy Developer New Grad](https://careers-sig.icims.com/jobs/11321/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify) | Bala Cynwyd, PA | 3mo |
 | Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065007?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
-| Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065051?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
+| Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065014?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065123?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
+| Akuna Capital | [Junior Quantitative Researcher](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065206?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065025?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital | [Junior Quantitative Researcher](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065202?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
-| Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065014?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital | [Junior Quantitative Researcher](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065309?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
-| Akuna Capital | [Junior Quantitative Researcher](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065206?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
-| Akuna Capital | [Junior Quantitative Researcher - Harvard](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065211?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
+| Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065051?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital | [Junior Quantitative Developer & Strategist](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065049?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
+| Akuna Capital | [Junior Quantitative Researcher - Harvard](https://job-boards.greenhouse.io/akunacapitaloci/jobs/8065211?utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital University | [Junior Quantitative Researcher](https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541&utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Akuna Capital University | [Junior Quantitative Developer & Strategist](https://www.akunacapital.com/careers/job/8016687/?gh_jid=8016687&utm_source=Simplify&ref=Simplify) | Chicago, IL | 4mo |
 | Old Mission | [Quantitative Trader New Grad](https://jobs.ashbyhq.com/old-mission-capital/cec17eab-6e17-4248-aa35-3824392c056d/application?embed=true&utm_source=Simplify&ref=Simplify) | London, UK | 4mo |
