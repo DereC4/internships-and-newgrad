@@ -2,160 +2,160 @@
 
 > 🔙 [Back to All Internships](../../README.md)
 
-Total Listings: **495**
+Total Listings: **493**
 
 | Company | Role | Location | Age |
 | --- | --- | --- | --- |
+| Crowe | [AI Engineering Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-51782?s=gh-new-grad-software-engineering-jobs-2027) | Chicago IL USA | 0d (9:41 PM EST) |
+| Samsung Research America | [Machine Learning Research Engineer Intern - AI Agent Security 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 0d (9:41 PM EST) |
 | Intel | [SCPO Supply Chain Planning and AI Intern](https://zapply.jobs/l/d/workday-intel-external-JR0288879?s=gh-internships-2027) | California Folsom | 0d (6:39 PM EST) |
 | Woven by Toyota | [Machine Learning Engineer - Vehicle Pose Sensor Fusion - Internship](https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd) | Palo Alto, CA | 0d (6:39 PM EST) |
-| Crowe | [AI Engineering Intern](https://zapply.jobs/l/d/workday-crowe-external-careers-R-51782?s=gh-internships-2027) | Chicago IL USA | 0d (5:59 PM EST) |
 | Generac | [Intern AI Engineering](https://zapply.jobs/l/d/workday-generac-external-JR17511?s=gh-internships-2027) | Waukesha, WI - USA | 0d (5:59 PM EST) |
 | Lucid Motors | [Intern, IT AI Engineering, Summer 2027](https://zapply.jobs/l/d/greenhouse-lucidmotors-5290776007?s=gh-internships-2027) | Newark, CA | 0d (5:59 PM EST) |
 | Waymo | [2027 Summer Intern, BS/MS, Machine Learning Engineer](https://zapply.jobs/l/d/greenhouse-waymo-8464008?s=gh-internships-2027) | Mountain View, California | 0d (5:59 PM EST) |
-| Woven by Toyota | [Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)](https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd?s=gh-internships-2027) | Palo Alto, CA | 0d (5:59 PM EST) |
 
 <!-- DerexXD 0d divider -->
 
 | Company | Role | Location | Age |
 | --- | --- | --- | --- |
+| Intuitive | [Computer Vision Engineering Intern](https://zapply.jobs/l/d/sr-Intuitive-744000165830379?s=gh-new-grad-software-engineering-jobs-2027) | Sunnyvale, CA | 1d |
+| KLA | [AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI](https://zapply.jobs/l/d/workday-kla-search-2641389?s=gh-new-grad-software-engineering-jobs-2027) | Milpitas, CA | 1d |
+| Amazon.com Services LLC | [Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test, Vehicle...](https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22?s=gh-internships-2027) | Seattle, WA | 1d |
 | G2 | [AI Engineering Intern](https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537) | Chicago, IL | 1d |
 | Intuitive | [Computer Vision Engineering Intern](https://jobs.smartrecruiters.com/Intuitive/744000165830379-computer-vision-engineering-intern?oga=true) | Sunnyvale, CA | 1d |
 | Lilly | [AI PhD Causal Machine Learning and Digital Twins Internship](https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/US-Indianapolis-IN/AI-PhD-Causal-Machine-Learning-and-Digital-Twins-Internship_R-110847) | Indianapolis, IN | 1d |
 | Lilly | [AI PhD ML Engineering Intern](https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/US-Indianapolis-IN/AI-PhD-ML-Engineering-Intern_R-110863) | Indianapolis, IN | 1d |
 | XPENG | [Research Scientist Intern — Foundation Models - World Models - and Closed-Loop RL](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | Santa Clara, CA | 1d |
-| AeroVironment | [Data Analytics and Generative AI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513?utm_source=Simplify&ref=Simplify) | Simi Valley, CA | 1d |
-| AeroVironment | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=Simplify&ref=Simplify) | Albuquerque, NM | 1d |
 | AeroVironment | [Data Analytics and GenAI Intern](https://zapply.jobs/l/d/workday-avav-avav-9513?s=gh-internships-2027) | Simi Valley, CA | 1d |
 | AeroVironment | [Data Analytics and GenAI Intern](https://zapply.jobs/l/d/workday-avav-avav-9515?s=gh-internships-2027) | Albuquerque, NM | 1d |
-| Bristol Myers Squibb | [Deep Learning & Foundation Models for Drug Discovery Intern 🎓](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297?utm_source=Simplify&ref=Simplify) | Cambridge, MA | 1d |
 | CACI | [Finance Operations, Automation and AI Intern - Summer 2027](https://zapply.jobs/l/d/workday-caci-external-335566?s=gh-internships-2027) | Reston, VA, US | 1d |
 | CNX | [AI Intern](https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630) | Canonsburg, PA | 1d |
-| Intuitive | [Computer Vision Engineering Intern](https://zapply.jobs/l/d/sr-Intuitive-744000165830379?s=gh-internships-2027) | Sunnyvale, CA | 1d |
 | Intuitive Surgical | [Computer Vision Engineer Intern 🎓](https://jobs.smartrecruiters.com/Intuitive/744000165830379?utm_source=Simplify&ref=Simplify) | Sunnyvale, CA | 1d |
-| KLA | [AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI](https://zapply.jobs/l/d/workday-kla-search-2641389?s=gh-internships-2027) | Milpitas, CA | 1d |
-| KLA | [AI and Machine Learning Engineering Intern, Multiple Teams](https://go.vansh.nyc/1U0?utm_source=github-vansh-ouckah) | Milpitas, CA | 1d |
 | Proofpoint | [AI Engineer Intern](https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15099?s=gh-internships-2027) | Sunnyvale, CA | 1d |
 | S&P Global | [Machine Learning Engineer - Summer Intern 2027](https://zapply.jobs/l/d/workday-spgi-spgi-careers-331714?s=gh-internships-2027) | Cambridge, MA | 1d |
 | Waymo | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://zapply.jobs/l/d/greenhouse-waymo-8458009?s=gh-internships-2027) | Mountain View, California | 1d |
+| Woven by Toyota | [Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship)](https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd?s=gh-internships-2027) | Palo Alto, CA | 1d |
 | XPENG Motors | [Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL](https://zapply.jobs/l/d/greenhouse-xpengmotors-8975276002?s=gh-internships-2027) | Santa Clara, CA | 1d |
 | XPENG Motors | [Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL](https://go.vansh.nyc/1Ul?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1d |
+| AeroVironment | [Data Analytics and Generative AI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513?utm_source=Simplify&ref=Simplify) | Simi Valley, CA | 2d |
+| AeroVironment | [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515?utm_source=Simplify&ref=Simplify) | Albuquerque, NM | 2d |
+| Bristol Myers Squibb | [Deep Learning & Foundation Models for Drug Discovery Intern 🎓](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297?utm_source=Simplify&ref=Simplify) | Cambridge, MA | 2d |
+| KLA | [AI and Machine Learning Engineering Intern, Multiple Teams](https://go.vansh.nyc/1U0?utm_source=github-vansh-ouckah) | Milpitas, CA | 2d |
 | Seven Research | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008?utm_source=Simplify&ref=Simplify) | NYC | 3d |
-| Spotify | [Research Scientist Intern - Content Platform 🎓](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply?utm_source=Simplify&ref=Simplify) | NYC | 3d |
-| Spotify | [Research Scientist Intern - Personalization 🎓](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply?utm_source=Simplify&ref=Simplify) | NYC | 3d |
 | Seven Research | [Machine Learning Engineer - Summer Intern](https://zapply.jobs/l/d/greenhouse-sevenresearch-5503416008?s=gh-internships-2027) | New York | 3d |
 | Seven Research | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Tc?utm_source=github-vansh-ouckah) | New York, NY | 3d |
-| Spotify | [Research Scientist Intern - Personalization 🎓](https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply?utm_source=Simplify&ref=Simplify) | London, UK | 3d |
-| Spotify | [Research Scientist Intern - Content Platform 🎓](https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply?utm_source=Simplify&ref=Simplify) | London, UK | 3d |
 | McKinstry | [AI Intern](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false&utm_source=Simplify&ref=Simplify) | Seattle, WA | 4d |
+| Spotify | [Research Scientist Intern - Content Platform 🎓](https://jobs.lever.co/spotify/c71bde83-3569-4602-95ef-8bd438f24e56/apply?utm_source=Simplify&ref=Simplify) | NYC | 4d |
+| Spotify | [Research Scientist Intern - Personalization 🎓](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply?utm_source=Simplify&ref=Simplify) | NYC | 4d |
 | Meta | [Embodied AI Intern - Advanced Manufacturing - Reality Labs](https://www.metacareers.com/jobs/1788979895518004) | Seattle, WA | 4d |
-| Johnson & Johnson | [AI/ML Intern](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002?utm_source=Simplify&ref=Simplify) | Maidenhead, UK | 4d |
-| Keysight Technologies | [Machine Learning Engineer Intern 🎓](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Santa Rosa, CA | 4d |
 | Keysight Technologies | [Machine Learning Engineer - Internship](https://careers-keysight.icims.com/jobs/60404/job) | Santa Rosa, CA | 4d |
 | NVIDIA | [Agentic AI Engineer Intern - Summer 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028524?s=gh-internships-2027) | US, CA, Santa Clara | 4d |
+| Spotify | [Research Scientist Intern - Content Platform 🎓](https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply?utm_source=Simplify&ref=Simplify) | London, UK | 4d |
+| Spotify | [Research Scientist Intern - Personalization 🎓](https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply?utm_source=Simplify&ref=Simplify) | London, UK | 4d |
 | AbbVie | [2027 Agentic AI Intern (PhD)](https://zapply.jobs/l/d/sr-AbbVie-3743990017228406?s=gh-internships-2027) | Cambridge, MA | 5d |
-| Cambridge Associates | [Data Science & AI Engineer Intern](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493?utm_source=Simplify&ref=Simplify) | Boston, MA | 5d |
+| Johnson & Johnson | [AI/ML Intern](https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002?utm_source=Simplify&ref=Simplify) | Maidenhead, UK | 5d |
 | KLA | [Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and...](https://zapply.jobs/l/d/workday-kla-search-2642804?s=gh-internships-2027) | Ann Arbor, MI | 5d |
+| Keysight Technologies | [Machine Learning Engineer Intern 🎓](https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Santa Rosa, CA | 5d |
 | Meta | [Research Scientist Intern - Robotics Sim-to-Real Learning - PhD](https://www.metacareers.com/jobs/2080894872740181) | Redmond, WA | 5d |
 | Meta | [Research Scientist Intern - Agentic Robot Policy - PhD](https://www.metacareers.com/jobs/2145755106044175) | Redmond, WA | 5d |
 | SOCOTEC UK & Ireland | [AI Intern](https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689?utm_source=Simplify&ref=Simplify) | London, UK Altrincham, UK Bretby, Burton-on-Trent, UK | 5d |
-| Calico Labs | [Machine Learning and Genomics Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967953002&utm_source=Simplify&ref=Simplify) | South SF | 6d |
 | Calico Labs | [Machine Learning for Molecule Design Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967962002&utm_source=Simplify&ref=Simplify) | South SF | 6d |
 | Calico Labs | [Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967959002&utm_source=Simplify&ref=Simplify) | South SF | 6d |
+| Calico Labs | [Machine Learning and Genomics Intern 🎓](https://www.calicolabs.com/careers/?gh_jid=8967953002&utm_source=Simplify&ref=Simplify) | South SF | 6d |
 | GoFundMe | [Machine Learning Engineer Intern 🎓](https://job-boards.greenhouse.io/gofundme/jobs/8438752?utm_source=Simplify&ref=Simplify) | SF | 6d |
-| Calpion/Plutus Health | [AI Engineering Intern, Python & Agentic AI](https://go.vansh.nyc/1OS?utm_source=github-vansh-ouckah) | Dallas, TX | 6d |
-| KLA | [Computer Vision / Algorithm Engineering Intern](https://zapply.jobs/l/d/workday-kla-search-2643019?s=gh-internships-2027) | Milpitas, CA | 6d |
-| Micron | [Intern - AI Engineer Platform](https://zapply.jobs/l/d/eightfold-micron-45166482?s=gh-internships-2027) | Boise, Idaho, United States of... | 6d |
-| Peripheral | [ML Engineering Intern, Reconstruction](https://go.vansh.nyc/1P5?utm_source=github-vansh-ouckah) | Toronto, Canada | 6d |
-| Peripheral | [ML Engineering Intern, Infrastructure](https://go.vansh.nyc/1P4?utm_source=github-vansh-ouckah) | Toronto, Canada | 6d |
-| Peripheral | [ML Engineering Intern, Motion Capture](https://go.vansh.nyc/1P6?utm_source=github-vansh-ouckah) | Toronto, Canada | 6d |
+| KLA | [Computer Vision / Algorithm Engineering Intern](https://zapply.jobs/l/d/workday-kla-search-2643019?s=gh-new-grad-software-engineering-jobs-2027) | Milpitas, CA | 6d |
+| Cambridge Associates | [Data Science & AI Engineer Intern](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493?utm_source=Simplify&ref=Simplify) | Boston, MA | 6d |
 | TMEIC Corporation Americas | [Intern - Applications - AI and Machine Learning - Spring 2027 - ET26075](https://apply.workable.com/tmeic-corporation-americas/j/6FDBF2FD32/) | Roanoke, VA | 6d |
 | Moloco | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/moloco/jobs/8220103003?utm_source=Simplify&ref=Simplify) | Seattle, WA Menlo Park, CA | 7d |
-| Netflix | [Machine Learning/Artificial Intelligence Scientist Intern 🎓](https://explore.jobs.netflix.net/careers/job/790319819645?utm_source=Simplify&ref=Simplify) | LA Los Gatos, CA NYC | 7d |
 | Netflix | [Machine Learning Engineer Intern 🎓](https://explore.jobs.netflix.net/careers/job/790319819644?utm_source=Simplify&ref=Simplify) | LA Los Gatos, CA NYC | 7d |
+| Netflix | [Machine Learning/Artificial Intelligence Scientist Intern 🎓](https://explore.jobs.netflix.net/careers/job/790319819645?utm_source=Simplify&ref=Simplify) | LA Los Gatos, CA NYC | 7d |
 | Texas Instruments | [Machine Learning Research Engineer Intern - Kilby Labs 🎓](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328?utm_source=Simplify&ref=Simplify) | Dallas, TX | 7d |
-| ABB | [AI Engineering - Business Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) | Cary, NC | 7d |
 | ABB | [AI Engineering - ERP Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) | Cary, NC | 7d |
+| ABB | [AI Engineering - Business Systems Intern- Summer 2027](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) | Cary, NC | 7d |
 | By Light | [AI Intern](https://jobs-vincir.icims.com/jobs/11365/ai-intern/job) | Orlando, FL | 7d |
+| Calpion/Plutus Health | [AI Engineering Intern, Python & Agentic AI](https://go.vansh.nyc/1OS?utm_source=github-vansh-ouckah) | Dallas, TX | 7d |
 | Magna | [AI Vision & Machine Learning Co-op](https://go.vansh.nyc/1Ob?utm_source=github-vansh-ouckah) | Brampton, Canada | 7d |
-| Meta | [Research Scientist Intern - Applied Perception Science - PhD](https://www.metacareers.com/jobs/1416472113892601) | Redmond, WA | 7d |
 | Meta | [Research Scientist Intern - MSL - Multimodal Agentic Post-Training - PhD](https://www.metacareers.com/jobs/4748097332169551) | Menlo Park, CA +1 | 7d |
-| NVIDIA | [Deep Learning Applied Research Intern 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 7d |
-| RaceTrac | [Fuels and Energy Data and AI Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 7d |
-| Spotify | [2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)](https://zapply.jobs/l/d/lever-spotify-47c5651e-c37c-4bcd-bee5-2a1e701b0c94?s=gh-internships-2027) | New York, NY | 7d |
+| Meta | [Research Scientist Intern - Applied Perception Science - PhD](https://www.metacareers.com/jobs/1416472113892601) | Redmond, WA | 7d |
+| Micron | [Intern - AI Engineer Platform](https://zapply.jobs/l/d/eightfold-micron-45166482?s=gh-internships-2027) | Boise, Idaho, United States of... | 7d |
+| Peripheral | [ML Engineering Intern, Motion Capture](https://go.vansh.nyc/1P6?utm_source=github-vansh-ouckah) | Toronto, Canada | 7d |
+| Peripheral | [ML Engineering Intern, Reconstruction](https://go.vansh.nyc/1P5?utm_source=github-vansh-ouckah) | Toronto, Canada | 7d |
+| Peripheral | [ML Engineering Intern, Infrastructure](https://go.vansh.nyc/1P4?utm_source=github-vansh-ouckah) | Toronto, Canada | 7d |
 | Spotify | [2027 Summer Internship, Research Scientist - PhD, Content Platform (New York City)](https://zapply.jobs/l/d/lever-spotify-c71bde83-3569-4602-95ef-8bd438f24e56?s=gh-internships-2027) | New York, NY | 7d |
+| Spotify | [2027 Summer Internship, Research Scientist - PhD, Personalization (New York City)](https://zapply.jobs/l/d/lever-spotify-47c5651e-c37c-4bcd-bee5-2a1e701b0c94?s=gh-internships-2027) | New York, NY | 7d |
 | W.W. Grainger | [Applied Machine Learning Intern - Applied Machine Learning](https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors&utm_source=Simplify&ref=Simplify) | Chicago, IL | 7d |
-| Wayve | [Spatial AI Intern 🎓](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA Vancouver, BC, Canada | 7d |
 | Coco Robotics | [ML Engineer Internship](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) | Los Angeles, CA | 8d |
 | Intuitive | [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059-ai-ml-engineer-intern?oga=true) | Sunnyvale, CA | 8d |
 | Keysight Technologies | [Applied AI Intern - RAG & Agents](https://careers-keysight.icims.com/jobs/58554/job) | Santa Rosa, CA | 8d |
 | Meta | [Research Scientist Intern - AI Core Machine Learning - PhD](https://www.metacareers.com/jobs/2725531314532977) | New York City, NY | 8d |
-| Thornton Tomasetti | [AI & Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675?utm_source=Simplify&ref=Simplify) | NYC | 8d |
+| NVIDIA | [Deep Learning Applied Research Intern 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214?utm_source=Simplify&ref=Simplify) | Toronto, ON, Canada | 8d |
+| RaceTrac | [Fuels and Energy Data and AI Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Fuels-and-Energy-Data-and-AI-Intern_R10021038?utm_source=Simplify&ref=Simplify) | Atlanta, GA | 8d |
+| Wayve | [Spatial AI Intern 🎓](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true&utm_source=Simplify&ref=Simplify) | Sunnyvale, CA Vancouver, BC, Canada | 8d |
 | Meta | [Research Scientist Intern - PyTorch On-Device - PhD](https://www.metacareers.com/jobs/1446699654285629) | Menlo Park, CA | 9d |
-| TikTok | [Machine Learning Engineer Intern - PhD 🎓](https://lifeattiktok.com/search/7712192759532357893?utm_source=Simplify&ref=Simplify) | Seattle, WA | 12d |
+| Thornton Tomasetti | [AI & Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675?utm_source=Simplify&ref=Simplify) | NYC | 9d |
+| TikTok | [Machine Learning Engineer Intern - PhD 🎓](https://lifeattiktok.com/search/7712192759532357893?utm_source=Simplify&ref=Simplify) | Seattle, WA | 13d |
 | Harvard Maintenance | [AI Engineering Intern-41029](https://hmi-harvard.icims.com/jobs/41029/ai-engineering-intern-41029/job) | Miami, FL | 13d |
-| Marvell | [Applied AI/ML Research Scientist Intern](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847) | Santa Clara, CA | 13d |
 | Marvell | [Applied AI/ML Research Scientist Intern](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1) | Santa Clara, CA | 13d |
+| Marvell | [Applied AI/ML Research Scientist Intern](https://marvell.wd1.myworkdayjobs.com/en-US/marvellcareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847) | Santa Clara, CA | 13d |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) | Redmond, WA | 13d |
 | SambaNova Systems | [Machine Learning Engineer Intern](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) | Austin, TX +1 | 13d |
-| Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=Simplify&ref=Simplify) | Chicago, IL Lincolnshire, IL | 14d |
 | FormFactor | [AI/ML Engineering Intern](https://go.vansh.nyc/1K1?utm_source=github-vansh-ouckah) | Livermore, CA | 14d |
 | Johns Hopkins Applied Physics Laboratory | [Artificial Intelligence and Complex Systems Intern](https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 14d |
 | Meta | [Research Scientist Intern - Machine Learning for Robust 3D Perception - PhD](https://www.metacareers.com/jobs/1482835147112669) | Redmond, WA | 14d |
 | UMB | [AI Intern](https://go.vansh.nyc/1L1?utm_source=github-vansh-ouckah) | Kansas City, MO | 14d |
 | Varian | [Research Intern, Computer Vision and Robotics for Interventional AI](https://go.vansh.nyc/1L6?utm_source=github-vansh-ouckah) | United States | 14d |
+| Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=Simplify&ref=Simplify) | Chicago, IL Lincolnshire, IL | 15d |
 | Samsung Research America | [Computer Vision Intern 🎓](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 15d |
 | ASML | [Internship/Co-Op: AI Engineer](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00358475) | San Diego, CA | 15d |
 | ASML | [Internship/Co-Op: AI Engineer](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Jose-CA-USA/Internship-Co-Op--AI-Engineer_J-00358477) | San Jose, CA | 15d |
-| Artefact | [AI Engineering Intern](https://go.vansh.nyc/1I4?utm_source=github-vansh-ouckah) | New York, NY | 15d |
 | FormFactor | [AI/ML Engineering Intern](https://formfactor.wd1.myworkdayjobs.com/en-US/ffi-careers/job/Livermore-CA/AI-ML-Engineering-Intern_JR101434) | Livermore, CA | 15d |
 | JP Morgan Chase | [Applied AI Intern - HR CDAO 🎓](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549?utm_source=Simplify&ref=Simplify) | NYC | 15d |
-| MITRE | [Generative and Agentic AI Intern](https://go.vansh.nyc/1GB?utm_source=github-vansh-ouckah) | McLean, VA | 15d |
 | Meta | [Research Scientist Intern - Spatial-temporal Consistent 4D Generation - PhD](https://www.metacareers.com/jobs/2357948038329505) | Redmond, WA | 15d |
+| Artefact | [AI Engineering Intern](https://go.vansh.nyc/1I4?utm_source=github-vansh-ouckah) | New York, NY | 16d |
+| MITRE | [Generative and Agentic AI Intern](https://go.vansh.nyc/1GB?utm_source=github-vansh-ouckah) | McLean, VA | 16d |
 | Biohub | [AI Research Scientist Intern 🎓](https://job-boards.greenhouse.io/biohub/jobs/8400682?utm_source=Simplify&ref=Simplify) | Redwood City, CA NYC | 18d |
 | Lucid Motors | [AI/ML Intern - Vehicle Infotainment - Summer 2027](https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007&utm_source=Simplify&ref=Simplify) | Newark, CA | 18d |
-| Microsoft | [Research Intern - Deep Learning Group 🎓](https://apply.careers.microsoft.com/careers/job/1970393557076095?utm_source=Simplify&ref=Simplify) | Redmond, WA | 18d |
-| LinkedIn | [AI/ML Engineer Intern 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 18d |
-| LinkedIn | [AI/ML Engineer Intern - Generative AI 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 18d |
-| LinkedIn | [Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162623368?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 18d |
 | Meta | [Research Scientist Intern - Security & Integrity - PhD](https://www.metacareers.com/jobs/4110138665949300) | Redmond, WA +1 | 18d |
 | Meta | [Research Scientist Intern - Optical Metrology - PhD](https://www.metacareers.com/jobs/1454731929468335) | Redmond, WA | 18d |
 | Microsoft | [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076215) | Mountain View, CA +1 | 18d |
 | The SilverLogic | [AI Engineer/Consultant Intern](https://go.vansh.nyc/1EE?utm_source=github-vansh-ouckah) | Boca Raton, FL | 18d |
 | UMB Bank | [AI Intern](https://umb.wd1.myworkdayjobs.com/en-US/umbexternal/job/Kansas-City-MO/AI-Intern_R-9796) | Kansas City, MO | 18d |
 | Zoox | [Supply Chain AI Intern - Summer 2027](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) | Foster City, CA | 18d |
+| Microsoft | [Research Intern - Deep Learning Group 🎓](https://apply.careers.microsoft.com/careers/job/1970393557076095?utm_source=Simplify&ref=Simplify) | Redmond, WA | 19d |
 | Hewlett Packard Enterprise | [AI Engineering Technical Intern](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California/AI-Engineering-Technical-Intern_1218702) | Sunnyvale, CA | 19d |
+| LinkedIn | [AI/ML Engineer Intern 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 19d |
+| LinkedIn | [AI/ML Engineer Intern - Generative AI 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162623639?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 19d |
+| LinkedIn | [Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems 🎓](https://jobs.smartrecruiters.com/LinkedIn3/744000162623368?utm_source=Simplify&ref=Simplify) | Mountain View, CA | 19d |
 | Lutron | [Data Science and Machine Learning Intern](https://go.vansh.nyc/1Dl?utm_source=github-vansh-ouckah) | Philadelphia, PA | 19d |
-| Meta | [Research Scientist Intern - Machine Learning for Robotics - PhD](https://www.metacareers.com/jobs/1766347491109788) | Burlingame, CA | 19d |
 | Meta | [Research Scientist Intern - Physics-Grounded Multimodal Robot Learning - PhD](https://www.metacareers.com/jobs/994911809842621) | Redmond, WA | 19d |
+| Meta | [Research Scientist Intern - Machine Learning for Robotics - PhD](https://www.metacareers.com/jobs/1766347491109788) | Burlingame, CA | 19d |
 | Meta | [Research Scientist Intern - AI Agents for Autonomous Laboratories - PhD](https://www.metacareers.com/jobs/29481973694788756) | Redmond, WA | 19d |
 | Microsoft | [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) | Redmond, WA +1 | 19d |
-| Schnucks | [Data Science Generative AI Intern 🎓](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971?utm_source=Simplify&ref=Simplify) | 4 locationsSt. Louis, MO Missouri Indiana Illinois | 19d |
 | Deccan AI | [ML Intern](https://app.dover.io/apply/job/ce8443ee-b86c-4187-a051-40d0787cdc39/) | Mountain View, CA | 20d |
 | Meta | [Research Scientist Intern - Computational Mechanics - PhD](https://www.metacareers.com/jobs/1283598853967973) | Redmond, WA +1 | 20d |
 | Microsoft | [Research Intern, Computer Vision and Deep Learning](https://go.vansh.nyc/1Cv?utm_source=github-vansh-ouckah) | Redmond, WA | 20d |
 | Microsoft | [Research Intern - Computer Vision and Deep Learning](https://apply.careers.microsoft.com/careers/job/1970393557075490) | Redmond, WA | 20d |
+| Schnucks | [Data Science Generative AI Intern 🎓](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971?utm_source=Simplify&ref=Simplify) | 4 locationsSt. Louis, MO Missouri Indiana Illinois | 20d |
 | Anduril | [2027 Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007) | Santa Ana, CA | 21d |
 | Anduril | [Machine Learning Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?utm_source=Simplify&ref=Simplify) | Santa Ana, CA | 21d |
 | Anduril | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Bo?utm_source=github-vansh-ouckah) | Santa Ana, CA | 21d |
 | Camping World | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/jobs/job/Chicago-IL/AI-Intern_26_09302) | Chicago, IL | 21d |
-| Exowatt | [Robotics & Physical AI Intern](https://go.vansh.nyc/1Bq?utm_source=github-vansh-ouckah) | Miami, FL | 21d |
 | Pathlabs | [Software and AI Engineering Intern](https://jobs.pathlabs.com/apply/qW73dwA0iS/Software-And-AI-Engineering-Intern) | Missoula, MT | 21d |
 | Riot Games | [Machine Learning Engineering Intern (Masters/PhD) - Summer 2027](https://zapply.jobs/l/d/greenhouse-riotgames-8356771?s=gh-new-grad-software-engineering-jobs-2027) | Los Angeles, USA | 21d |
 | Texas Instruments | [Analog IC Design - AI/ML Engineering Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020319) | Dallas, TX | 21d |
-| Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 22d |
-| Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 22d |
+| Exowatt | [Robotics & Physical AI Intern](https://go.vansh.nyc/1Bq?utm_source=github-vansh-ouckah) | Miami, FL | 22d |
 | Meta | [Research Scientist Intern - Intelligent Camera Systems - PhD](https://www.metacareers.com/jobs/971210335715482) | Redmond, WA | 22d |
 | Meta | [Research Scientist Intern - Perception - Displays and Graphics - PhD](https://www.metacareers.com/jobs/1500136678656794) | Sunnyvale, CA | 22d |
 | Toyota Research Institute | [Automated Driving Advanced Development Intern - Machine Learning Research - Cambridge](https://jobs.lever.co/tri/3a7510ff-7cef-4d6e-8c32-0b6e6b8a2476) | Cambridge, MA | 22d |
-| Amazon | [Robotics Applied Scientist 2 Intern - Robotics 🎓](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states?utm_source=Simplify&ref=Simplify) | 6 locationsSeattle, WA North Reading, MA NYC Bellevue, WA Sunnyvale, CA Westborough, MA | 24d |
-| TikTok | [Machine Learning Scientist Intern - Local Services 🎓](https://lifeattiktok.com/search/7703925583541979445?utm_source=Simplify&ref=Simplify) | San Jose, CA | 25d |
+| Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 23d |
+| Carnegie Mellon University | [AI Engineer Intern - Mission Innovation Lab](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364?utm_source=Simplify&ref=Simplify) | Pittsburgh, PA | 23d |
 | TikTok | [Machine Learning Engineer Intern](https://lifeattiktok.com/search/7698822572474583301?utm_source=Simplify&ref=Simplify) | San Jose, CA | 25d |
+| TikTok | [Machine Learning Scientist Intern - Local Services 🎓](https://lifeattiktok.com/search/7703925583541979445?utm_source=Simplify&ref=Simplify) | San Jose, CA | 25d |
+| Amazon | [Robotics Applied Scientist 2 Intern - Robotics 🎓](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states?utm_source=Simplify&ref=Simplify) | 6 locationsSeattle, WA North Reading, MA NYC Bellevue, WA Sunnyvale, CA Westborough, MA | 25d |
 | Bask | [Machine Learning Engineering Intern](https://go.vansh.nyc/1ys?utm_source=github-vansh-ouckah) | United States | 25d |
 | Bask | [AI Engineering Intern](https://go.vansh.nyc/1yt?utm_source=github-vansh-ouckah) | United States | 25d |
-| Meta | [Research Scientist Intern - Materials Architecture & Device Integration - PhD](https://www.metacareers.com/jobs/1674297360998408) | Redmond, WA | 25d |
 | Meta | [Research Scientist Intern - Diffractive Optics - PhD](https://www.metacareers.com/jobs/1158829233342350) | Redmond, WA | 25d |
-| Micron Technology | [AI Engineer Platform Intern](https://go.vansh.nyc/1z5?utm_source=github-vansh-ouckah) | Boise, ID | 25d |
-| TikTok | [Machine Learning Engineer Intern, Data-Global E-Commerce-Search](https://go.vansh.nyc/1ym?utm_source=github-vansh-ouckah) | San Jose, CA | 25d |
+| Meta | [Research Scientist Intern - Materials Architecture & Device Integration - PhD](https://www.metacareers.com/jobs/1674297360998408) | Redmond, WA | 25d |
 | Bask | [AI Engineering Intern](https://apply.workable.com/bask-health-1/j/F0E122E877/) | USA | 26d |
 | Bask | [Machine Learning Engineering Intern](https://apply.workable.com/bask-health-1/j/71AEBBCADE/) | USA | 26d |
 | Bask Health | [AI Engineering Intern](https://go.vansh.nyc/1yi?utm_source=github-vansh-ouckah) | Remote, United States | 26d |
@@ -164,54 +164,54 @@ Total Listings: **495**
 | Intermountain Healthcare | [AI/ML Engineer Intern](https://go.vansh.nyc/1xt?utm_source=github-vansh-ouckah) | United States | 26d |
 | Intermountain Healthcare | [Machine Learning Operations (MLOps) Intern](https://go.vansh.nyc/1xu?utm_source=github-vansh-ouckah) | United States | 26d |
 | Meta | [Research Scientist Intern - TPU- PhD](https://www.metacareers.com/jobs/2690374264750493) | Menlo Park, CA | 26d |
+| Micron Technology | [AI Engineer Platform Intern](https://go.vansh.nyc/1z5?utm_source=github-vansh-ouckah) | Boise, ID | 26d |
+| TikTok | [Machine Learning Engineer Intern, Data-Global E-Commerce-Search](https://go.vansh.nyc/1ym?utm_source=github-vansh-ouckah) | San Jose, CA | 26d |
 | TikTok | [Research Scientist Intern - TikTok - Content Ecology - Local Services - 2027 Start - PhD](https://lifeattiktok.com/search/7707222170826623285) | San Jose, CA | 26d |
 | Riot Games | [Machine Learning Engineer Intern 🎓](https://www.riotgames.com/en/work-with-us/job/8356771?gh_jid=8356771&utm_source=Simplify&ref=Simplify) | Remote in USA | 27d |
-| DwyerOmega | [Applied AI Intern](https://go.vansh.nyc/1sC?utm_source=github-vansh-ouckah) | Remote, United States | 27d |
 | EP Wealth Advisors | [Data AI Engineering Intern](https://go.vansh.nyc/1F4?utm_source=github-vansh-ouckah) | Torrance, CA, Austin, TX | 27d |
-| HUB International | [AI Engineering Intern](https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Chicago-IL/AI-Engineering-Intern_R0039470) | Chicago, IL | 27d |
 | HUB International | [AI Engineering Intern](https://go.vansh.nyc/1vr?utm_source=github-vansh-ouckah) | Chicago, IL | 27d |
+| HUB International | [AI Engineering Intern](https://hubinternational.wd1.myworkdayjobs.com/en-US/hubinternational/job/Chicago-IL/AI-Engineering-Intern_R0039470) | Chicago, IL | 27d |
 | ICF | [2027 Summer Intern - AI Engineer - Master's Degree - Reston - VA](https://icf.wd5.myworkdayjobs.com/en-US/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--AI-Engineer--Reston--VA-_R2603312-1) | Reston, VA | 27d |
 | Ingersoll Rand | [AI Engineer Intern](https://go.vansh.nyc/1x4?utm_source=github-vansh-ouckah) | United States | 27d |
 | Meta | [Research Scientist Intern - LLM Memory and Skills - PhD](https://www.metacareers.com/jobs/1676116714093186) | Bellevue, WA +2 | 27d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Mall - 2027 Start](https://lifeattiktok.com/search/7706693387932633397) | San Jose, CA | 27d |
-| TikTok | [Machine Learning Engineer Intern, E-Commerce Recommendation Mall](https://go.vansh.nyc/1sI?utm_source=github-vansh-ouckah) | San Jose, CA | 27d |
 | Toyota Research Institute | [Automated Driving Advanced Development Intern - Machine Learning Research](https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495) | Los Altos, CA | 27d |
 | AIM Defence | [Computer Vision Engineering Intern](https://go.vansh.nyc/1va?utm_source=github-vansh-ouckah) | Vancouver, Canada | 28d |
 | Clarios | [IT Digital/AI Intern - Summer 2027](https://clarios.wd5.myworkdayjobs.com/en-US/clarioscareers/job/United-States-Wisconsin-Milwaukee/IT-Digital-AI-Intern--Summer-2027-_WD49910) | Milwaukee, WI | 28d |
 | Clarios | [IT Digital/AI Intern 🛂](https://go.vansh.nyc/1qy?utm_source=github-vansh-ouckah) | Milwaukee, WI | 28d |
+| DwyerOmega | [Applied AI Intern](https://go.vansh.nyc/1sC?utm_source=github-vansh-ouckah) | Remote, United States | 28d |
 | Hook Music | [Machine Learning Engineering Intern, Recommendation Systems](https://go.vansh.nyc/1sf?utm_source=github-vansh-ouckah) | Remote, United States | 28d |
 | International | [Artificial Intelligence/Machine Learning Intern](https://careers.international.com/jobs/60456?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Lisle, IL | 28d |
 | Kiewit | [Machine Learning Intern, Kiewit Data Services](https://go.vansh.nyc/1v4?utm_source=github-vansh-ouckah) | La Vista, NE | 28d |
 | Medpace | [AI Engineering Intern - Summer 2027](https://uscareers-medpace.icims.com/jobs/12729/job) | Cincinnati, OH | 28d |
-| Meta | [Research Scientist Intern - Foundation Model Optimization - PhD](https://www.metacareers.com/jobs/997597222780035) | Sunnyvale, CA +2 | 28d |
 | Meta | [Research Scientist Intern - Audio Systems - PhD](https://www.metacareers.com/jobs/1100150399514897) | Sunnyvale, CA | 28d |
 | Meta | [Research Scientist Intern - AI Core Machine Learning - PhD](https://www.metacareers.com/jobs/2432079507324778) | Sunnyvale, CA +1 | 28d |
+| Meta | [Research Scientist Intern - Foundation Model Optimization - PhD](https://www.metacareers.com/jobs/997597222780035) | Sunnyvale, CA +2 | 28d |
 | SigIQ.ai | [Machine Learning Intern/Resident](https://go.vansh.nyc/1rw?utm_source=github-vansh-ouckah) | Berkeley, CA | 28d |
+| TikTok | [Machine Learning Engineer Intern, E-Commerce Recommendation Mall](https://go.vansh.nyc/1sI?utm_source=github-vansh-ouckah) | San Jose, CA | 28d |
 | Analog Devices | [Machine Learning for Computational Sensing Research Intern](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371) | Boston, MA | 29d |
-| Biodesix | [Software Development & AI Internship - Undergrad/Graduate](https://www.biodesix.com/careers/current-openings?gh_jid=4485410009) | Louisville, CO | 29d |
-| Haskell | [AI Engineering Design Intern](https://go.vansh.nyc/1tj?utm_source=github-vansh-ouckah) | Jacksonville, FL | 29d |
 | Haskell | [AI Engineering Design Intern for Facility Design](https://careers.haskell.com/jobs/7415?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Jacksonville, FL | 29d |
+| Haskell | [AI Engineering Design Intern](https://go.vansh.nyc/1tj?utm_source=github-vansh-ouckah) | Jacksonville, FL | 29d |
 | Haskell | [AI Engineering Design Intern for Facility Design](https://haskell.jibeapply.com/jobs/7415?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Jacksonville, FL | 29d |
 | Johns Hopkins APL | [Artificial Intelligence Intern, Information Fusion](https://go.vansh.nyc/1oQ?utm_source=github-vansh-ouckah) | Laurel, MD | 29d |
 | Johns Hopkins Applied Physics Laboratory | [Artificial Intelligence Intern - Information Fusion](https://careers.jhuapl.edu/jobs/60673?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify) | Laurel, MD | 29d |
 | Meta | [Research Scientist Intern - Computational Photography & Computer Vision - PhD](https://www.metacareers.com/jobs/1670489511324528) | Redmond, WA | 29d |
-| Sharp Electronics | [IT AI Intern 🛂](https://go.vansh.nyc/1ot?utm_source=github-vansh-ouckah) | Montvale, NJ | 29d |
 | Trilogy Health Services | [Information Systems Developer of AI Intern](https://trilogycareers-trilogyhs.icims.com/jobs/214624/job) | Louisville, KY | 29d |
 | TikTok | [Research Scientist Intern - Monetization Technology - Ads Core 🎓](https://lifeattiktok.com/search/7703777085291415813?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern 🎓](https://lifeattiktok.com/search/7703899923206867205?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
 | Tinder | [Machine Learning Engineer Intern](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply?utm_source=Simplify&ref=Simplify) | Palo Alto, CA | 1mo |
 | Waymo | [Machine Learning Intern - Generative World Models & Controllable Simulation 🎓](https://careers.withwaymo.com/jobs?gh_jid=8351210&utm_source=Simplify&ref=Simplify) | Mountain View, CA | 1mo |
+| Nissan | [Financial AI Engineering Intern - Summer 2027 - Franklin, TN](https://zapply.jobs/l/d/workday-alliance-nissanjobs-R00214241?s=gh-new-grad-software-engineering-jobs-2027) | Franklin, Tennessee - United... | 1mo |
 | Adobe | [Machine Learning Engineer Intern](https://go.vansh.nyc/BO?utm_source=github-vansh-ouckah) | San Jose, CA, Waltham, MA, San Francisco, CA, Austin, TX, Seattle, WA, Lehi, UT, New York, NY | 1mo |
 | AeroVironment | [Machine Learning Engineering Intern 🇺🇸](https://go.vansh.nyc/cz?utm_source=github-vansh-ouckah) | Centreville, VA | 1mo |
 | Aerospace Corporation | [AI Intern](https://go.vansh.nyc/1jf?utm_source=github-vansh-ouckah) | Kanata, Canada | 1mo |
 | Amazon | [Software Development Engineer Intern, Machine Learning/Automated Reasoning](https://go.vansh.nyc/10y?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | Americo Financial Life and Annuity | [Artificial Intelligence Intern](https://go.vansh.nyc/Qh?utm_source=github-vansh-ouckah) | Kansas City, MO | 1mo |
 | Aon | [IT/AI Engineer Intern](https://go.vansh.nyc/dU?utm_source=github-vansh-ouckah) | Chicago, IL | 1mo |
-| ByteDance | [Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US](https://go.vansh.nyc/149?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | ByteDance | [Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US](https://go.vansh.nyc/147?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [Machine Learning Engineer Intern, AML-Engine-Orchestration](https://go.vansh.nyc/17K?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| ByteDance | [Machine Learning Engineer Intern, AML-Engine-Orchestration](https://go.vansh.nyc/144?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | ByteDance | [Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US](https://go.vansh.nyc/14f?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| ByteDance | [Machine Learning Engineer Intern, AML-Engine-Orchestration](https://go.vansh.nyc/17K?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| ByteDance | [Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US](https://go.vansh.nyc/149?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| ByteDance | [Machine Learning Engineer Intern, AML-Engine-Orchestration](https://go.vansh.nyc/144?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | ByteDance | [Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern, AML-Ark-US](https://go.vansh.nyc/14m?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | CWAN | [Gen AI Intern](https://go.vansh.nyc/1cn?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | Capital de Recherche Tower | [Machine Learning Intern](https://go.vansh.nyc/1te?utm_source=github-vansh-ouckah) | Montreal, Canada | 1mo |
@@ -220,7 +220,6 @@ Total Listings: **495**
 | Enovation Controls | [Embedded Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257?utm_source=Simplify&ref=Simplify) | Tulsa, OK | 1mo |
 | Ericsson | [Technology and AI Intern 🛂](https://go.vansh.nyc/1gz?utm_source=github-vansh-ouckah) | Plano, TX | 1mo |
 | Eulerity | [AI Intern, Office of CEO & Head of Product](https://go.vansh.nyc/aH?utm_source=github-vansh-ouckah) | New York, NY | 1mo |
-| Expedia Group | [Machine Learning Science Intern 🎓](https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2?utm_source=Simplify&ref=Simplify) | London, UK | 1mo |
 | Flagship Pioneering | [ML Intern](https://go.vansh.nyc/19J?utm_source=github-vansh-ouckah) | Cambridge, MA | 1mo |
 | General Motors | [AI/ML Engineer Intern, Autonomous Vehicles](https://go.vansh.nyc/ZG?utm_source=github-vansh-ouckah) | Seattle, WA, Sunnyvale, CA | 1mo |
 | Graco | [AI Intern](https://go.vansh.nyc/1cx?utm_source=github-vansh-ouckah) | Dayton, MN | 1mo |
@@ -234,28 +233,26 @@ Total Listings: **495**
 | MSA Safety | [AI Engineer Co-op](https://go.vansh.nyc/hD?utm_source=github-vansh-ouckah) | Cranberry Township, PA | 1mo |
 | Match Group | [Machine Learning Engineer Intern](https://go.vansh.nyc/1kl?utm_source=github-vansh-ouckah) | Palo Alto, CA | 1mo |
 | Microsoft | [Applied Scientist Intern, Turing](https://go.vansh.nyc/Z4?utm_source=github-vansh-ouckah) | Redmond, WA | 1mo |
-| NVIDIA | [Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI 🎓](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548?utm_source=Simplify&ref=Simplify) | Canada Santa Clara, CA United States | 1mo |
-| NVIDIA | [Deep Learning Computer Architecture Intern](https://go.vansh.nyc/Rn?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | NVIDIA | [Deep Learning Intern](https://go.vansh.nyc/12j?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
+| NVIDIA | [Deep Learning Computer Architecture Intern](https://go.vansh.nyc/Rn?utm_source=github-vansh-ouckah) | Santa Clara, CA | 1mo |
 | Nissan | [Financial AI Engineer Intern](https://go.vansh.nyc/GH?utm_source=github-vansh-ouckah) | Franklin, TN | 1mo |
 | One Robot | [Machine Learning Intern](https://go.vansh.nyc/13h?utm_source=github-vansh-ouckah) | San Francisco, CA | 1mo |
 | PayPal | [Machine Learning Engineer Intern](https://go.vansh.nyc/1hz?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| PayPal | [Machine Learning Engineer PhD Intern 🎓](https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-PhD-Intern---Summer-2027_R0138579?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
-| PayPal | [Machine Learning Engineer PhD Intern 🎓](https://paypal.eightfold.ai/careers/job/274922983152?utm_source=Simplify&ref=Simplify) | San Jose, CA | 1mo |
 | Powertown | [Machine Learning Engineer Intern](https://go.vansh.nyc/13k?utm_source=github-vansh-ouckah) | Boston, MA | 1mo |
 | Q2 | [Machine Learning Engineer Intern 🛂](https://go.vansh.nyc/1dh?utm_source=github-vansh-ouckah) | Cary, NC | 1mo |
 | Q2 | [Machine Learning Engineer Intern 🛂](https://go.vansh.nyc/1de?utm_source=github-vansh-ouckah) | Austin, TX | 1mo |
-| Qualcomm | [Deep Learning Research Intern, Embodied AI Systems](https://go.vansh.nyc/ZM?utm_source=github-vansh-ouckah) | Markham, Canada | 1mo |
-| Qualcomm | [Deep Learning Research Intern, Interim Engineering Systems](https://go.vansh.nyc/Yh?utm_source=github-vansh-ouckah) | Markham, Canada | 1mo |
-| Qualcomm | [Machine Learning AISW Intern](https://go.vansh.nyc/c8?utm_source=github-vansh-ouckah) | Markham, ON, Canada | 1mo |
+| Qualcomm | [Applied AI Engineer Intern](https://go.vansh.nyc/el?utm_source=github-vansh-ouckah) | Markham, ON, Canada | 1mo |
 | Qualcomm | [Machine Learning Compiler & Performance Engineering Intern](https://go.vansh.nyc/Rw?utm_source=github-vansh-ouckah) | Markham, Canada | 1mo |
+| Qualcomm | [Applied AI Engineering Intern, Hardware Systems](https://go.vansh.nyc/et?utm_source=github-vansh-ouckah) | Vancouver, BC, Canada | 1mo |
+| Qualcomm | [Deep Learning Research Intern, Embodied AI Systems](https://go.vansh.nyc/ZM?utm_source=github-vansh-ouckah) | Markham, Canada | 1mo |
+| Qualcomm | [Machine Learning AISW Intern](https://go.vansh.nyc/c8?utm_source=github-vansh-ouckah) | Markham, ON, Canada | 1mo |
 | Qualcomm | [Machine Learning & Artificial Intelligence Engineering Intern](https://go.vansh.nyc/Rr?utm_source=github-vansh-ouckah) | San Diego, CA, Austin, TX, Boxborough, MA, United States, New York, NY, Raleigh, NC, Santa Clara, CA | 1mo |
 | Qualcomm | [Machine Learning Engineering Intern](https://go.vansh.nyc/1ho?utm_source=github-vansh-ouckah) | Markham, Canada | 1mo |
-| Qualcomm | [Applied AI Engineer Intern](https://go.vansh.nyc/el?utm_source=github-vansh-ouckah) | Markham, ON, Canada | 1mo |
-| Qualcomm | [Applied AI Engineering Intern, Hardware Systems](https://go.vansh.nyc/et?utm_source=github-vansh-ouckah) | Vancouver, BC, Canada | 1mo |
+| Qualcomm | [Deep Learning Research Intern, Interim Engineering Systems](https://go.vansh.nyc/Yh?utm_source=github-vansh-ouckah) | Markham, Canada | 1mo |
 | Raft Company Website | [AI/ML Intern 🇺🇸](https://go.vansh.nyc/1Qd?utm_source=github-vansh-ouckah) | McLean, VA | 1mo |
 | Scale AI | [Machine Learning Research Intern](https://go.vansh.nyc/br?utm_source=github-vansh-ouckah) | New York, NY, San Francisco, CA | 1mo |
 | Scout AI | [AI Engineer Intern, Fury Team](https://go.vansh.nyc/hV?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 1mo |
+| Sharp Electronics | [IT AI Intern 🛂](https://go.vansh.nyc/1ot?utm_source=github-vansh-ouckah) | Montvale, NJ | 1mo |
 | Simbe Robotics | [Computer Vision / Applied AI Intern](https://go.vansh.nyc/hJ?utm_source=github-vansh-ouckah) | Burlingame, CA | 1mo |
 | Skydio | [Autonomy Engineer Intern, Deep Learning / Computer Vision](https://go.vansh.nyc/BL?utm_source=github-vansh-ouckah) | San Mateo, CA | 1mo |
 | Symbotic | [Machine Learning Ops Co-op](https://go.vansh.nyc/f4?utm_source=github-vansh-ouckah) | Wilmington, MA | 1mo |
@@ -263,23 +260,23 @@ Total Listings: **495**
 | TWG Global | [AI Engineering Intern](https://go.vansh.nyc/1eY?utm_source=github-vansh-ouckah) | Santa Monica, CA | 1mo |
 | Terranova | [AI Intern](https://go.vansh.nyc/1gY?utm_source=github-vansh-ouckah) | Berkeley, CA | 1mo |
 | The Mosaic Company | [Artificial Intelligence Co-op](https://go.vansh.nyc/1dB?utm_source=github-vansh-ouckah) | Tampa, FL | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Global E-Commerce Search 🛂](https://go.vansh.nyc/18r?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Search Quality 🛂](https://go.vansh.nyc/18p?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Recommendation 🛂](https://go.vansh.nyc/18B?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Research Scientist Intern, Monetization Technology - Business Integrity](https://go.vansh.nyc/185?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Recommendation Global E-Commerce 🛂](https://go.vansh.nyc/18l?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Visual Search 🛂](https://go.vansh.nyc/18j?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Lead Ads](https://go.vansh.nyc/182?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, E-Commerce Recommendation Mall](https://go.vansh.nyc/Cw?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, E-Commerce Knowledge Graph](https://go.vansh.nyc/Cv?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | TikTok | [Machine Learning Engineer Intern, TikTok-Data-Search-Basic Ranking 🛂](https://go.vansh.nyc/18c?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, E-Commerce Supply Chain & Logistics LLM/Agent](https://go.vansh.nyc/Cu?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, E-Commerce User Growth](https://go.vansh.nyc/Cn?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Performance Monetization](https://go.vansh.nyc/181?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Visual Search 🛂](https://go.vansh.nyc/18j?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, E-Commerce Knowledge Graph](https://go.vansh.nyc/Cv?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Recommendation Global E-Commerce 🛂](https://go.vansh.nyc/18l?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | TikTok | [Machine Learning Engineer Intern, TikTok-Data-Search-Local Service 🛂](https://go.vansh.nyc/189?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
-| TikTok | [Machine Learning Engineer Intern, Search Ads](https://go.vansh.nyc/180?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Search Quality 🛂](https://go.vansh.nyc/18p?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Global E-Commerce Search 🛂](https://go.vansh.nyc/18r?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Recommendation 🛂](https://go.vansh.nyc/18B?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, E-Commerce Recommendation Mall](https://go.vansh.nyc/Cw?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | TikTok | [Machine Learning Engineer Intern, Brand Ads](https://go.vansh.nyc/17N?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Research Scientist Intern, Monetization Technology - Business Integrity](https://go.vansh.nyc/185?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Lead Ads](https://go.vansh.nyc/182?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Performance Monetization](https://go.vansh.nyc/181?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, Search Ads](https://go.vansh.nyc/180?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | TikTok | [Machine Learning Engineer Intern, Ads Signal & Measurement](https://go.vansh.nyc/17Q?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, E-Commerce User Growth](https://go.vansh.nyc/Cn?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
+| TikTok | [Machine Learning Engineer Intern, E-Commerce Supply Chain & Logistics LLM/Agent](https://go.vansh.nyc/Cu?utm_source=github-vansh-ouckah) | Seattle, WA | 1mo |
 | TikTok | [Machine Learning Engineer Intern, Commerce Ads](https://go.vansh.nyc/17Z?utm_source=github-vansh-ouckah) | San Jose, CA | 1mo |
 | Tower Research Capital | [Machine Learning Intern](https://go.vansh.nyc/9U?utm_source=github-vansh-ouckah) | Montreal, QC | 1mo |
 | Toyota Research Institute | [Automated Driving Advanced Development Intern - Machine Learning Research 🎓](https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b/apply?utm_source=Simplify&ref=Simplify) | Los Altos, CA | 1mo |
@@ -293,25 +290,26 @@ Total Listings: **495**
 | Docusign | [Agentic AI Engineer Intern](https://uscareers-docusign.icims.com/jobs/30587/agentic-ai-engineer-intern/job) | San Francisco, CA | 32d |
 | Docusign | [Agentic AI Engineer Intern](https://uscareers-docusign.icims.com/jobs/30587/job) | San Francisco, CA | 32d |
 | Keysight Technologies | [Machine Learning — PhD Intern - Modeling and Data Analysis](https://careers-keysight.icims.com/jobs/54742/job) | Calabasas, CA | 32d |
-| Meta | [Research Scientist Intern - Generative AI & 3D Generation - PhD](https://www.metacareers.com/jobs/1406087328180524) | Seattle, WA +1 | 32d |
-| Meta | [Research Scientist Intern - Optical System Design - PhD](https://www.metacareers.com/jobs/1895256495232542) | Sunnyvale, CA | 32d |
 | Meta | [Research Scientist Intern - Robotics Foundation Models - Agentic RL - PhD](https://www.metacareers.com/jobs/1414987577372371) | Menlo Park, CA | 32d |
 | Meta | [Research Scientist Intern - AI Agents and Machine Learning - PhD](https://www.metacareers.com/jobs/1826604892017856) | Sunnyvale, CA +1 | 32d |
+| Meta | [Research Scientist Intern - Optical System Design - PhD](https://www.metacareers.com/jobs/1895256495232542) | Sunnyvale, CA | 32d |
+| Meta | [Research Scientist Intern - Generative AI & 3D Generation - PhD](https://www.metacareers.com/jobs/1406087328180524) | Seattle, WA +1 | 32d |
 | Parspec | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504) | San Mateo, CA | 32d |
 | Raft | [AI/ML Intern - Summer 2027](https://job-boards.greenhouse.io/raft/jobs/6240555004) | McLean, VA | 32d |
 | Meta | [Research Scientist Intern - Synthetic Data for Computer Use Agents - PhD](https://www.metacareers.com/jobs/1667187061776108) | Menlo Park, CA | 33d |
 | Elucid | [Machine Learning PhD Intern: Spring 2027](https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027) | Boston, MA | 34d |
-| Meta | [Research Scientist Intern - Monetization Ranking & AI Foundations - PhD](https://www.metacareers.com/jobs/1920724172670221) | Sunnyvale, CA +2 | 34d |
-| Meta | [Research Scientist Intern - Spatial Reasoning & Localization - PhD](https://www.metacareers.com/jobs/1218542847568705) | Redmond, WA +1 | 34d |
 | Meta | [Research Scientist Intern - Generative AI & Computational Photography - PhD](https://www.metacareers.com/jobs/2862704290847533) | Redmond, WA | 34d |
+| Meta | [Research Scientist Intern - Monetization Ranking & AI Foundations - PhD](https://www.metacareers.com/jobs/1920724172670221) | Sunnyvale, CA +2 | 34d |
 | Meta | [Research Scientist Intern - Generative AI & Computational Photography - PhD](https://www.metacareers.com/jobs/2572072169967580) | Sunnyvale, CA +3 | 34d |
+| Meta | [Research Scientist Intern - Spatial Reasoning & Localization - PhD](https://www.metacareers.com/jobs/1218542847568705) | Redmond, WA +1 | 34d |
 | Thomson Reuters | [Research Scientist Intern](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/external_career_site/job/United-States-of-America-Eagan-Minnesota/Research-Scientist-Intern_JREQ205119) | Eagan, MN +1 | 34d |
+| TikTok | [Machine Learning Engineer - Intern - TikTok BRIC - 2027 Start - PhD](https://lifeattiktok.com/search/7703899923206867205) | San Jose, CA | 35d |
 | General Dynamics Mission Systems | [AI Engineering Intern- Summer 2027](https://careers-gdms.icims.com/jobs/76081/ai-engineering-intern--summer-2027/job) | Middletown, RI | 35d |
+| Meta | [Research Scientist Intern - AI Maps - PhD](https://www.metacareers.com/jobs/2439439363131036) | Seattle, WA | 35d |
+| Meta | [Research Scientist Intern PhD - PAR Safety Evals and Red Teaming](https://www.metacareers.com/jobs/1903232531024141) | Bellevue, WA +2 | 35d |
 | Meta | [Research Scientist Intern - FM Quality ML - PhD](https://www.metacareers.com/jobs/1125383989877928) | Menlo Park, CA | 35d |
 | Meta | [Research Scientist Intern - Ads Quality - PhD](https://www.metacareers.com/jobs/1838454487574865) | Menlo Park, CA | 35d |
-| Meta | [Research Scientist Intern - AI Maps - PhD](https://www.metacareers.com/jobs/2439439363131036) | Seattle, WA | 35d |
 | Meta | [Research Scientist Intern - GenAI Safety - PhD](https://www.metacareers.com/jobs/993713283787464) | Menlo Park, CA +1 | 35d |
-| Meta | [Research Scientist Intern PhD - PAR Safety Evals and Red Teaming](https://www.metacareers.com/jobs/1903232531024141) | Bellevue, WA +2 | 35d |
 | RoboForce | [Machine Learning Engineer Intern - AI & Robotics](https://job-boards.greenhouse.io/roboforce/jobs/5470001008) | Milpitas, CA | 35d |
 | Terranova | [AI Intern — Part-Time - Temporary - In Person](https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942) | Berkeley, CA | 35d |
 | Apriori Bio | [Flagship Pioneering ML Internship](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002?gh_jid=8782467002) | Cambridge, MA | 36d |
@@ -320,52 +318,52 @@ Total Listings: **495**
 | Meta | [Research Scientist Intern - Computer Vision - Video Intelligence - PhD](https://www.metacareers.com/jobs/1126899676481179) | Bellevue, WA +1 | 39d |
 | Meta | [Research Scientist Intern - Video RecSys - PhD](https://www.metacareers.com/jobs/1553890293163197) | Bellevue, WA | 39d |
 | Meta | [Research Scientist Intern - Photorealistic Telepresence - PhD](https://www.metacareers.com/jobs/957720287051540) | Burlingame, CA | 39d |
-| Stripe | [Master's Machine Learning Engineer - Intern](https://stripe.com/jobs/search?gh_jid=8333074) | San Francisco, CA | 39d |
 | Stripe | [PhD Machine Learning Engineer - Intern](https://stripe.com/jobs/search?gh_jid=8328662) | San Francisco, CA | 39d |
+| Stripe | [Master's Machine Learning Engineer - Intern](https://stripe.com/jobs/search?gh_jid=8333074) | San Francisco, CA | 39d |
 | Waymo | [2027 Summer Intern - PhD - Research Scientist Intern](https://careers.withwaymo.com/jobs?gh_jid=8337719) | Mountain View, CA | 39d |
-| Meta | [Research Scientist Intern - Photorealistic Telepresence - PhD](https://www.metacareers.com/jobs/1358944629494375) | Pittsburgh, PA +1 | 40d |
-| Meta | [Research Scientist Intern - ML Innovation for Products - PhD](https://www.metacareers.com/jobs/1060093353751700) | Sunnyvale, CA +1 | 40d |
 | Meta | [Research Scientist Intern - Integrity - Trust and Safety AI - PhD](https://www.metacareers.com/jobs/1105933535765181) | Bellevue, WA +2 | 40d |
-| Microsoft | [Research Intern - Machine Learning and Optimization - Redmond](https://apply.careers.microsoft.com/careers/job/1970393557049981) | Redmond, WA | 41d |
+| Meta | [Research Scientist Intern - ML Innovation for Products - PhD](https://www.metacareers.com/jobs/1060093353751700) | Sunnyvale, CA +1 | 40d |
+| Meta | [Research Scientist Intern - Photorealistic Telepresence - PhD](https://www.metacareers.com/jobs/1358944629494375) | Pittsburgh, PA +1 | 40d |
 | Microsoft | [Applied Scientist: Internship Opportunities - Turing](https://apply.careers.microsoft.com/careers/job/1970393557050150) | Redmond, WA | 41d |
+| Microsoft | [Research Intern - Machine Learning and Optimization - Redmond](https://apply.careers.microsoft.com/careers/job/1970393557049981) | Redmond, WA | 41d |
 | T-Mobile | [Summer 2027 Assoc AI Engineer Internship](https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Overland-Park-Kansas/Summer-2027-Assoc-AI-Engineer-Internship_REQ380492) | Overland Park, KS +1 | 41d |
-| Meta | [Research Scientist Intern - Ads Recommendations - PhD](https://www.metacareers.com/jobs/1691709792593561) | Menlo Park, CA +1 | 42d |
-| Meta | [Research Scientist Intern - FAIR - Video Generation Self-Improvement - PhD](https://www.metacareers.com/jobs/29358420983776961) | Menlo Park, CA +1 | 42d |
-| Meta | [Research Scientist Intern - AI Research - Speech & Audio - PhD](https://www.metacareers.com/jobs/1567168005156007) | Menlo Park, CA +1 | 42d |
-| Meta | [Research Scientist Intern - Ranking & Recommendations - PhD](https://www.metacareers.com/jobs/1625515955324134) | Bellevue, WA +2 | 42d |
-| Meta | [Research Scientist Intern - Video Intelligence for GenAI/Computer Vision - Phd](https://www.metacareers.com/jobs/1789380188995838) | Bellevue, WA +1 | 42d |
 | Meta | [Research Scientist Intern - Neural Representations Compression](https://www.metacareers.com/jobs/2368433610564528) | Redmond, WA | 42d |
 | Meta | [Research Scientist Intern - User Modeling and Reinforcement Learning - PhD](https://www.metacareers.com/jobs/1751935042548465) | Bellevue, WA +1 | 42d |
+| Meta | [Research Scientist Intern - Ads Recommendations - PhD](https://www.metacareers.com/jobs/1691709792593561) | Menlo Park, CA +1 | 42d |
+| Meta | [Research Scientist Intern - Video Intelligence for GenAI/Computer Vision - Phd](https://www.metacareers.com/jobs/1789380188995838) | Bellevue, WA +1 | 42d |
+| Meta | [Research Scientist Intern - Ranking & Recommendations - PhD](https://www.metacareers.com/jobs/1625515955324134) | Bellevue, WA +2 | 42d |
+| Meta | [Research Scientist Intern - FAIR - Video Generation Self-Improvement - PhD](https://www.metacareers.com/jobs/29358420983776961) | Menlo Park, CA +1 | 42d |
+| Meta | [Research Scientist Intern - AI Research - Speech & Audio - PhD](https://www.metacareers.com/jobs/1567168005156007) | Menlo Park, CA +1 | 42d |
 | Saviynt | [Research Scientist Intern - PhD](https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7) | Milpitas, CA | 42d |
-| Meta | [Research Scientist Intern - Generative Recommendation Systems - PhD](https://www.metacareers.com/jobs/3265378000517806) | Menlo Park, CA | 43d |
-| Meta | [Research Scientist Intern - Search - PhD](https://www.metacareers.com/jobs/2171476533578976) | Menlo Park, CA | 43d |
-| Meta | [Research Scientist Intern - Audio AI - PhD](https://www.metacareers.com/jobs/1160814043168431) | Bellevue, WA +1 | 43d |
 | Meta | [Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/1471718241508516) | Burlingame, CA | 43d |
+| Meta | [Research Scientist Intern - Search - PhD](https://www.metacareers.com/jobs/2171476533578976) | Menlo Park, CA | 43d |
+| Meta | [Research Scientist Intern - Generative Recommendation Systems - PhD](https://www.metacareers.com/jobs/3265378000517806) | Menlo Park, CA | 43d |
+| Meta | [Research Scientist Intern - Audio AI - PhD](https://www.metacareers.com/jobs/1160814043168431) | Bellevue, WA +1 | 43d |
 | Skydio | [PhD Autonomy Engineer Intern - Deep Learning / Computer Vision - 2027](https://jobs.ashbyhq.com/skydio/f1a72f5b-6157-47c1-8de9-379a32c7419f) | San Mateo, CA | 44d |
 | Meta | [Research Scientist Intern - Meta Recommendation Systems - Core ML - PhD](https://www.metacareers.com/jobs/1023154190171838) | Bellevue, WA +2 | 46d |
 | Meta | [Research Scientist Intern - Meta Recommendation Systems - PhD](https://www.metacareers.com/jobs/1416549056773684) | Menlo Park, CA | 46d |
 | Insperity | [Rotational AI Intern](https://insperity.wd12.myworkdayjobs.com/en-US/nsp/job/Kingwood-TX/Rotational-AI-Intern_JR103460) | Texas, USA | 47d |
+| Meta | [Research Scientist Intern - AI Core Machine Learning - PhD](https://www.metacareers.com/jobs/1648122343381284) | Sunnyvale, CA +1 | 47d |
+| Meta | [Research Scientist Intern - Feed Recommendations - PhD](https://www.metacareers.com/jobs/29044546168568671) | Bellevue, WA +1 | 47d |
+| Meta | [Research Scientist Intern - Central Applied Science - PhD](https://www.metacareers.com/jobs/1582569213186235) | Menlo Park, CA +1 | 47d |
 | Meta | [Research Scientist Intern - FAIR Chemistry](https://www.metacareers.com/jobs/2162858564439476) | San Francisco, CA | 47d |
 | Meta | [Research Scientist Intern - MSL Agents - PhD](https://www.metacareers.com/jobs/1136354555738164) | Menlo Park, CA | 47d |
 | Meta | [Research Scientist Intern - FAIR - Physical Engineering AI - PhD](https://www.metacareers.com/jobs/1081255008061721) | Seattle, WA +1 | 47d |
 | Meta | [Research Scientist Intern - Video Recommendations - PhD](https://www.metacareers.com/jobs/932919123033502) | Bellevue, WA +1 | 47d |
-| Meta | [Research Scientist Intern - Central Applied Science - PhD](https://www.metacareers.com/jobs/1582569213186235) | Menlo Park, CA +1 | 47d |
-| Meta | [Research Scientist Intern - Feed Recommendations - PhD](https://www.metacareers.com/jobs/29044546168568671) | Bellevue, WA +1 | 47d |
-| Meta | [Research Scientist Intern - AI Core Machine Learning - PhD](https://www.metacareers.com/jobs/1648122343381284) | Sunnyvale, CA +1 | 47d |
-| Meta | [Research Scientist Intern - Multimodal Learning for Robotics - PhD](https://www.metacareers.com/jobs/1656954472496223) | Burlingame, CA | 48d |
 | Meta | [Research Scientist Intern - FAIR - Multi-Agent Systems and Memory - PhD](https://www.metacareers.com/jobs/2615214025585454) | Bellevue, WA +2 | 48d |
+| Meta | [Research Scientist Intern - Multimodal Learning for Robotics - PhD](https://www.metacareers.com/jobs/1656954472496223) | Burlingame, CA | 48d |
 | Promega | [Research Scientist Intern](https://careers-promega.icims.com/jobs/4356/job) | Madison, WI | 48d |
 | AeroVironment | [Machine Learning Engineering Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941) | Centreville, VA | 49d |
 | K1 | [AI Intern](https://k1im.applytojob.com/apply/mCBPNVUJu4/AI-Intern) | Manhattan Beach, CA | 49d |
-| Meta | [Research Scientist Intern - PhD — Meta Superintelligence Labs](https://www.metacareers.com/jobs/1510576574212840) | Menlo Park, CA | 49d |
-| Meta | [Research Scientist Intern - FAIR - Multimodal Foundations - PhD](https://www.metacareers.com/jobs/2322361288548512) | Bellevue, WA +5 | 49d |
 | Meta | [Research Scientist Intern - Multimodal Behavioral AI - PhD](https://www.metacareers.com/jobs/1428978125312655) | Redmond, WA | 49d |
+| Meta | [Research Scientist Intern - FAIR - Multimodal Foundations - PhD](https://www.metacareers.com/jobs/2322361288548512) | Bellevue, WA +5 | 49d |
+| Meta | [Research Scientist Intern - PhD — Meta Superintelligence Labs](https://www.metacareers.com/jobs/1510576574212840) | Menlo Park, CA | 49d |
 | Meta | [AI Research Scientist Intern - Neural Interfaces- PhD](https://www.metacareers.com/jobs/1436615821934863) | Burlingame, CA +2 | 49d |
-| Meta | [Research Scientist Intern - Smart Glasses in Wearables AI - PhD](https://www.metacareers.com/jobs/1584033410435097) | Redmond, WA +3 | 50d |
-| Meta | [Research Scientist Intern - Audio User Experience - PhD](https://www.metacareers.com/jobs/1736386761384394) | Redmond, WA | 50d |
 | Meta | [Research Scientist Intern - On-Device AI Model Optimization - PhD](https://www.metacareers.com/jobs/4455569504707135) | Menlo Park, CA +1 | 50d |
-| Meta | [Research Scientist Intern - Multimodal LLM and Speech-to-Speech Translation - PhD](https://www.metacareers.com/jobs/4723409617931131) | Redmond, WA | 50d |
 | Meta | [Research Scientist Intern - AI Alignment](https://www.metacareers.com/jobs/2356892281747003) | Bellevue, WA +5 | 50d |
+| Meta | [Research Scientist Intern - Smart Glasses in Wearables AI - PhD](https://www.metacareers.com/jobs/1584033410435097) | Redmond, WA +3 | 50d |
+| Meta | [Research Scientist Intern - Multimodal LLM and Speech-to-Speech Translation - PhD](https://www.metacareers.com/jobs/4723409617931131) | Redmond, WA | 50d |
+| Meta | [Research Scientist Intern - Audio User Experience - PhD](https://www.metacareers.com/jobs/1736386761384394) | Redmond, WA | 50d |
 | Scale AI | [Machine Learning Research Intern - Summer 2027](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | New York City, NY +1 | 50d |
 | Meta | [Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science - PhD](https://www.metacareers.com/jobs/1141752241867684) | Redmond, WA | 53d |
 | Microsoft | [Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145) | New York City, NY +1 | 53d |
@@ -373,26 +371,26 @@ Total Listings: **495**
 | Rivian | [Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op](https://us-careers-rivian.icims.com/jobs/33801/job) | Palo Alto, CA | 54d |
 | Amazon | [Software Development Engineer Intern - Machine Learning/Automated Reasoning- Summer 2027](https://www.amazon.jobs/jobs/10593521/apply) | Seattle, WA | 55d |
 | Field AI | [Robotics Research - Embodied AI Intern - Spring & Summer 2027](https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704) | Irvine, CA | 55d |
-| Meta | [Research Scientist Intern - Audio - Numerical Acoustics - PhD](https://www.metacareers.com/jobs/2237519230439134) | Redmond, WA | 55d |
 | Meta | [Research Scientist Intern - Wireless Research - PhD](https://www.metacareers.com/jobs/2374839409720164) | Sunnyvale, CA | 55d |
+| Meta | [Research Scientist Intern - Audio - Numerical Acoustics - PhD](https://www.metacareers.com/jobs/2237519230439134) | Redmond, WA | 55d |
 | Microsoft | [Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502) | Cambridge, MA +1 | 55d |
 | Simbe Robotics | [Computer Vision / Applied AI Intern — Summer 2027](https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8) | San Francisco, CA | 55d |
 | Vecna AI | [Applied Scientist Intern](https://jobs.gusto.com/postings/vecna-ai-applied-scientist-intern-98494fff-2e4f-4ba2-be09-eb1e8e2303c3) | Chicago, IL | 55d |
-| Meta | [Research Scientist Intern - Robotics Hardware - PhD](https://www.metacareers.com/jobs/2105411693413958) | Redmond, WA | 56d |
-| Meta | [Research Scientist Intern - AI & System Co-Design - PhD](https://www.metacareers.com/jobs/1062032900196411) | Menlo Park, CA | 56d |
-| Meta | [Research Scientist Intern - VLM and Omni Model Post-Training - PhD](https://www.metacareers.com/jobs/2988199118196184) | Sunnyvale, CA | 56d |
-| Meta | [Research Scientist Intern - AI & Compute Foundation - MTIA SW - PhD](https://www.metacareers.com/jobs/1866761794487684) | Bellevue, WA +2 | 56d |
 | Meta | [Research Scientist Intern - 3D World Modeling - Robotics and Generative AI - PhD](https://www.metacareers.com/jobs/1839680137188723) | Redmond, WA | 56d |
 | Meta | [Research Scientist Intern - Language and Agents - PhD](https://www.metacareers.com/jobs/2168438160696161) | Bellevue, WA +1 | 56d |
+| Meta | [Research Scientist Intern - AI & Compute Foundation - MTIA SW - PhD](https://www.metacareers.com/jobs/1866761794487684) | Bellevue, WA +2 | 56d |
+| Meta | [Research Scientist Intern - AI & System Co-Design - PhD](https://www.metacareers.com/jobs/1062032900196411) | Menlo Park, CA | 56d |
+| Meta | [Research Scientist Intern - VLM and Omni Model Post-Training - PhD](https://www.metacareers.com/jobs/2988199118196184) | Sunnyvale, CA | 56d |
+| Meta | [Research Scientist Intern - Robotics Hardware - PhD](https://www.metacareers.com/jobs/2105411693413958) | Redmond, WA | 56d |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333) | Cambridge, MA | 56d |
 | Wing | [Machine Learning Engineering Intern - Summer 2027](https://wing.com/careers/8872479002?gh_jid=8872479002) | Palo Alto, CA | 56d |
+| Meta | [Research Scientist Intern - Multimodal Generative AI and Robotics - PhD](https://www.metacareers.com/jobs/1139865145249047) | Redmond, WA +1 | 57d |
 | Meta | [Research Scientist Intern - Egocentric Vision-Language Models - PhD](https://www.metacareers.com/jobs/2067000203934229) | Redmond, WA | 57d |
 | Meta | [Research Scientist Intern - Robotics - Meta Reality Labs Research - PhD](https://www.metacareers.com/jobs/2586686598441521) | Redmond, WA | 57d |
-| Meta | [Research Scientist Intern - Multimodal Generative AI and Robotics - PhD](https://www.metacareers.com/jobs/1139865145249047) | Redmond, WA +1 | 57d |
 | Astera Labs | [Applied AI Intern, Non-Silicon](https://go.vansh.nyc/Fc?utm_source=github-vansh-ouckah) | San Jose, CA | 2mo |
 | Bedrock Robotics | [Behavior Machine Learning Engineer Intern, World Models](https://go.vansh.nyc/1eF?utm_source=github-vansh-ouckah) | San Francisco, CA | 2mo |
-| General Motors | [AI/ML Engineer Intern, Autonomous Vehicle Simulation](https://go.vansh.nyc/1od?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 2mo |
 | General Motors | [Machine Learning Engineer Intern, AV/AI Platform](https://go.vansh.nyc/1sp?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 2mo |
+| General Motors | [AI/ML Engineer Intern, Autonomous Vehicle Simulation](https://go.vansh.nyc/1od?utm_source=github-vansh-ouckah) | Sunnyvale, CA | 2mo |
 | Honeywell | [Artificial Intelligence/Machine Learning Co-op](https://go.vansh.nyc/1o5?utm_source=github-vansh-ouckah) | United States | 2mo |
 | IMC Trading | [Machine Learning Engineer Intern](https://go.vansh.nyc/1nv?utm_source=github-vansh-ouckah) | New York, NY | 2mo |
 | Lyft | [Software Engineer Intern, Machine Learning](https://go.vansh.nyc/Qo?utm_source=github-vansh-ouckah) | Toronto, Canada | 2mo |
@@ -406,21 +404,21 @@ Total Listings: **495**
 | IMC Trading | [Machine Learning Engineer Intern - Summer 2027](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) | New York City, NY | 61d |
 | Meta | [Research Scientist Intern - Spatial Audio Capture and Reproduction - PhD](https://www.metacareers.com/jobs/1674394627579563) | Redmond, WA | 61d |
 | Roblox | [2027 Applied Scientist - PhD Intern](https://careers.roblox.com/jobs/8242621?gh_jid=8242621) | San Mateo, CA | 61d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce User Growth - 2027 Start - PhD](https://lifeattiktok.com/search/7694356134081972533) | Seattle, WA | 61d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce User Growth - 2027 Summer](https://lifeattiktok.com/search/7694357619162532149) | Seattle, WA | 61d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Live- 2027 Summer](https://lifeattiktok.com/search/7694360097210861829) | Seattle, WA | 61d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce User Growth - 2027 Start - PhD](https://lifeattiktok.com/search/7694354937320868149) | San Jose, CA | 61d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent - 2027 Summer](https://lifeattiktok.com/search/7694365861943953717) | Seattle, WA | 61d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Governance- 2027 Summer](https://lifeattiktok.com/search/7694366551807265029) | Seattle, WA | 61d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Mall- 2027 Summer](https://lifeattiktok.com/search/7694362229701069109) | Seattle, WA | 61d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Video- 2027 Summer](https://lifeattiktok.com/search/7694362230074673461) | Seattle, WA | 61d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance - 2027 Summer](https://lifeattiktok.com/search/7694360101507762485) | Seattle, WA | 61d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Live - 2027 Start - PhD](https://lifeattiktok.com/search/7694048048843147573) | San Jose, CA | 62d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Video - 2027 Start - PhD）](https://lifeattiktok.com/search/7694040502082521397) | Seattle, WA | 62d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Live - 2027 Start - PhD](https://lifeattiktok.com/search/7694045969844209973) | Seattle, WA | 62d |
-| TikTok | [Machine Learning Engineer Intern - E-Commerce Governance - 2027 Start - PhD](https://lifeattiktok.com/search/7694045969156426037) | San Jose, CA | 62d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Governance- 2027 Summer](https://lifeattiktok.com/search/7694366551807265029) | Seattle, WA | 61d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce User Growth - 2027 Summer](https://lifeattiktok.com/search/7694357619162532149) | Seattle, WA | 61d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce User Growth - 2027 Start - PhD](https://lifeattiktok.com/search/7694356134081972533) | Seattle, WA | 61d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM / Agent - 2027 Summer](https://lifeattiktok.com/search/7694365861943953717) | Seattle, WA | 61d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Video- 2027 Summer](https://lifeattiktok.com/search/7694362230074673461) | Seattle, WA | 61d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance - 2027 Start - PhD](https://lifeattiktok.com/search/7694045967754889477) | San Jose, CA | 62d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Video - 2027 Start - PhD）](https://lifeattiktok.com/search/7694044547207268661) | San Jose, CA | 62d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Video - 2027 Start - PhD）](https://lifeattiktok.com/search/7694040502082521397) | Seattle, WA | 62d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Live - 2027 Start - PhD](https://lifeattiktok.com/search/7694048048843147573) | San Jose, CA | 62d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Governance - 2027 Start - PhD](https://lifeattiktok.com/search/7694045969156426037) | San Jose, CA | 62d |
+| TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Live - 2027 Start - PhD](https://lifeattiktok.com/search/7694045969844209973) | Seattle, WA | 62d |
 | Lyft | [PhD Machine Learning Software Engineer Intern - Summer 2027](https://app.careerpuck.com/job-board/lyft/job/8817974002?gh_jid=8817974002) | San Francisco, CA | 63d |
 | Bobyard | [Computer Vision Research Engineer - Intern](https://jobs.ashbyhq.com/bobyard/ae7aa71b-5ed2-4066-b173-fc0618f2ed8f) | San Francisco, CA | 64d |
 | Figma | [PhD Intern - AI Applied Scientist - 2027](https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004) | San Francisco, CA +1 | 64d |
@@ -435,8 +433,8 @@ Total Listings: **495**
 | GenScript | [AI Intern - Enterprise Agent Development](https://job-boards.greenhouse.io/genscript/jobs/5253581007) | Piscataway, NJ | 69d |
 | Honeywell | [Spring 2027 Artificial Intelligence/Machine Learning Co-Op](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158958) | USA | 70d |
 | Lyft | [Applied Scientist Intern - PhD - Summer 2027](https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002) | San Francisco, CA | 71d |
-| Amazon | [2027 Applied Science Internship - Recommender Systems/ Information Retrieval - Machine Learning - United States - PhD Student Science Recruiting](https://www.amazon.jobs/jobs/10564598/apply) | Seattle, WA | 74d |
 | Amazon | [2027 Applied Science Internship - Computer Vision - United States - PhD Student Science Recruiting](https://www.amazon.jobs/jobs/10564601/apply) | Seattle, WA | 74d |
+| Amazon | [2027 Applied Science Internship - Recommender Systems/ Information Retrieval - Machine Learning - United States - PhD Student Science Recruiting](https://www.amazon.jobs/jobs/10564598/apply) | Seattle, WA | 74d |
 | Amazon | [2027 Applied Science Internship - Reinforcement Learning & Optimization - Machine Learning - United States - PhD Student Science Recruiting](https://www.amazon.jobs/jobs/10564597/apply) | Seattle, WA | 74d |
 | DoorDash | [Machine Learning Intern - PhD - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | San Francisco, CA +3 | 74d |
 | DoorDash | [Machine Learning Intern - Masters - Summer 2027](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) | San Francisco, CA +3 | 75d |
@@ -457,18 +455,18 @@ Total Listings: **495**
 | Bedrock Robotics | [2027 Internship Behavior Machine Learning Engineer - World Models](https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1) | San Francisco, CA | 89d |
 | Meta | [Software Engineer Intern - Machine Learning - PhD](https://www.metacareers.com/jobs/2180490782513668) | Sunnyvale, CA +3 | 89d |
 | Aerospace Corporation | [Software AI Intern 🇺🇸](https://go.vansh.nyc/OR?utm_source=github-vansh-ouckah) | United States | 3mo |
-| American Express | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/7c?utm_source=github-vansh-ouckah) | New York, NY | 3mo |
-| American Express | [AI Engineer Intern, Enterprise Technology Services](https://go.vansh.nyc/7b?utm_source=github-vansh-ouckah) | Sunrise, FL | 3mo |
-| American Express | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/78?utm_source=github-vansh-ouckah) | New York, NY | 3mo |
 | American Express | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/77?utm_source=github-vansh-ouckah) | Sunrise, FL | 3mo |
+| American Express | [AI Engineer Intern, Enterprise Technology Services](https://go.vansh.nyc/7b?utm_source=github-vansh-ouckah) | Sunrise, FL | 3mo |
+| American Express | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/7c?utm_source=github-vansh-ouckah) | New York, NY | 3mo |
+| American Express | [AI Engineer Intern, Enterprise Technology Services 🛂](https://go.vansh.nyc/78?utm_source=github-vansh-ouckah) | New York, NY | 3mo |
 | Aramco Americas | [AI/ML Engineering Intern](https://go.vansh.nyc/Mo?utm_source=github-vansh-ouckah) | Houston, TX | 3mo |
 | Campbell Soup Company | [Agentic AI Engineer Co-Op](https://go.vansh.nyc/7J?utm_source=github-vansh-ouckah) | Remote | 3mo |
 | DV Trading | [AI Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/dvtrading/jobs/4732429005) | Chicago, IL | 90d |
 | Epic Games | [Machine Learning Research Intern 🛂](https://go.vansh.nyc/7w?utm_source=github-vansh-ouckah) | Montreal, Canada | 3mo |
 | Graco | [AI intern](https://graco.wd501.myworkdayjobs.com/en-US/graco_careers/job/Dayton-Minnesota-USA-French-Lake/AI-intern_R0023512) | Dayton, MN | 90d |
 | Honeywell Aerospace | [Software AI Intern 🛂](https://go.vansh.nyc/1wr?utm_source=github-vansh-ouckah) | United States | 3mo |
-| Millennium | [Applied AI Engineer Intern](https://go.vansh.nyc/7f?utm_source=github-vansh-ouckah) | Miami, FL | 3mo |
 | Millennium | [Applied AI Engineer Intern](https://go.vansh.nyc/7h?utm_source=github-vansh-ouckah) | New York, NY | 3mo |
+| Millennium | [Applied AI Engineer Intern](https://go.vansh.nyc/7f?utm_source=github-vansh-ouckah) | Miami, FL | 3mo |
 | Springs Window Fashions | [AI Intern, Information Technology](https://go.vansh.nyc/N4?utm_source=github-vansh-ouckah) | Middleton, WI | 3mo |
 | Allen Control Systems | [Computer Vision/Machine Learning Intern - 2027](https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037) | Austin, TX | 91d |
 | Coinbase | [Machine Learning Engineer Intern](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) | San Francisco, CA | 91d |
@@ -482,27 +480,27 @@ Total Listings: **495**
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Knowledge Graph - 2027 Start - PhD](https://lifeattiktok.com/search/7676650607912601861) | Seattle, WA | 108d |
 | SimIS | [Aerospace/Aviation Artificial Intelligence Developer - Intern](https://simisinc.applytojob.com/apply/U1yOSyvkvH/AerospaceAviation-Artificial-Intelligence-Developer-Intern) | Suffolk, VA | 109d |
 | Crowe | [Machine Learning Intern](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/Chicago-IL-USA/Machine-Learning-Intern_R-71005) | Chicago, IL +36 | 110d |
-| NVIDIA | [NVIDIA 2027 Internships: Deep Learning Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) | Santa Clara, CA | 111d |
 | NVIDIA | [NVIDIA 2027 Internships: Deep Learning](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning_JR2023497-1) | Santa Clara, CA | 111d |
+| NVIDIA | [NVIDIA 2027 Internships: Deep Learning Computer Architecture](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Deep-Learning-Computer-Architecture_JR2023491) | Santa Clara, CA | 111d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - 2027 Start - PhD](https://lifeattiktok.com/search/7675845333947812149) | Seattle, WA | 111d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Supply Chain & Logistics-LLM/Agent - 2027 Start - PhD](https://lifeattiktok.com/search/7675847556668295429) | San Jose, CA | 111d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Governance- 2027 Start - PhD](https://lifeattiktok.com/search/7674029136531015941) | Seattle, WA | 116d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Mall - 2027 Start - PhD](https://lifeattiktok.com/search/7672920375646488885) | Seattle, WA | 118d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Foundation - 2027 Start - PhD）](https://lifeattiktok.com/search/7672883129493948677) | San Jose, CA | 119d |
 | TikTok | [Machine Learning Engineer Intern - E-Commerce Recommendation Foundation - 2027 Start - PhD）](https://lifeattiktok.com/search/7672881840860940597) | Seattle, WA | 119d |
-| Jane Street | [Machine Learning Engineer Intern](https://go.vansh.nyc/3Z?utm_source=github-vansh-ouckah) | New York, NY | 4mo |
 | Jane Street | [Machine Learning Researcher Intern](https://go.vansh.nyc/40?utm_source=github-vansh-ouckah) | New York, NY | 4mo |
+| Jane Street | [Machine Learning Engineer Intern](https://go.vansh.nyc/3Z?utm_source=github-vansh-ouckah) | New York, NY | 4mo |
 | ShyftLabs | [AI Engineer Intern](https://go.vansh.nyc/3I?utm_source=github-vansh-ouckah) | Toronto, Canada | 4mo |
 | IMC Trading | [Machine Learning Research Intern (Summer 2027)](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | Chicago, IL | 5mo |
 | Two Sigma | [AI Research Scientist Intern (MS / PhD)](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-AI-Research-Scientist-Internship-2027-Summer/14022) | New York, NY | 5mo |
 | Trata | [Research Scientist Intern 🇺🇸](https://go.vansh.nyc/2C?utm_source=github-vansh-ouckah) | San Francisco, CA, New York, NY | 6mo |
 | Pinterest | [Machine Learning Intern, PhD](https://go.vansh.nyc/1C?utm_source=github-vansh-ouckah) | San Francisco, CA, Palo Alto, CA, Seattle, WA, New York, NY | 7mo |
-| TikTok | [Applied Scientist Intern, Monetization Technology (PhD, 2027 Start)](https://lifeattiktok.com/search/7629248119245261061) | San Jose, CA | 7mo |
+| TikTok | [Research Scientist Intern, TikTok Recommendation NextGen LLM (PhD, 2027 Start)](https://lifeattiktok.com/search/7633668061979543813) | San Jose, CA | 7mo |
+| TikTok | [Applied Scientist Intern, Trust & Safety Multimodal Foundation Model (PhD, 2027 Start)](https://lifeattiktok.com/search/7633668456744503557) | San Jose, CA / Seattle, WA | 7mo |
+| TikTok | [Applied Scientist Intern, Business Integrity (PhD, 2027 Start)](https://lifeattiktok.com/search/7631063087262419205) | San Jose, CA | 7mo |
 | TikTok | [Research Scientist Intern, E-commerce Recommendation LLM (PhD, 2027 Start)](https://lifeattiktok.com/search/7629187524074342709) | San Jose, CA / Seattle, WA | 7mo |
 | TikTok | [Applied Scientist Intern, Monetization GenAI (PhD, 2027 Start)](https://lifeattiktok.com/search/7631062649025857797) | San Jose, CA | 7mo |
-| TikTok | [Applied Scientist Intern, Business Integrity (PhD, 2027 Start)](https://lifeattiktok.com/search/7631063087262419205) | San Jose, CA | 7mo |
-| TikTok | [Applied Scientist Intern, Trust & Safety Multimodal Foundation Model (PhD, 2027 Start)](https://lifeattiktok.com/search/7633668456744503557) | San Jose, CA / Seattle, WA | 7mo |
-| TikTok | [Research Scientist Intern, TikTok Recommendation NextGen LLM (PhD, 2027 Start)](https://lifeattiktok.com/search/7633668061979543813) | San Jose, CA | 7mo |
+| TikTok | [Applied Scientist Intern, Monetization Technology (PhD, 2027 Start)](https://lifeattiktok.com/search/7629248119245261061) | San Jose, CA | 7mo |
 | Gecko Robotics | [AI/Machine Learning Engineering Intern](https://zapply.jobs/l/d/ashby-gecko-robotics-c097505b-0a28-4a33-a917-268f463641e8?s=gh-new-grad-software-engineering-jobs-2027) | New York City | 2026-09-16 |
 | Qualcomm | [Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027](https://zapply.jobs/l/d/qualcomm-3095746?s=gh-new-grad-software-engineering-jobs-2027) | San Diego, CA | 2026-09-18 |
 | Trata | [Research Scientist Intern ⏳](https://www.workatastartup.com/jobs/94620) | San Francisco, CA / New York, NY | N/A |
