@@ -515,3 +515,67 @@ func parseZShah(rawMarkdown string) []JobListing {
 //     Request          *Request
 //     TLS              *tls.ConnectionState
 // }
+
+func parseNUFTQuant(results string) []JobListing {
+	var jobs []JobListing
+	sections := strings.Split(results, "\n## ")
+
+	for _, sec := range sections[1:] {
+		company, body, ok := strings.Cut(sec, "\n")
+		if !ok {
+			continue
+		}
+		company = cleanCompanyName(company)
+
+		_, afterLoc, hasLoc := strings.Cut(body, "**Locations**:")
+		if !hasLoc {
+			continue
+		}
+		location, _, _ := strings.Cut(afterLoc, "\n")
+		location = strings.TrimSpace(location)
+		if location == "" {
+			location = "N/A"
+		}
+
+		_, tableBody, hasTable := strings.Cut(body, "|Role|Links|")
+		if !hasTable {
+			continue
+		}
+
+		for _, line := range strings.Split(tableBody, "\n") {
+			line = strings.TrimSpace(line)
+			if !strings.HasPrefix(line, "|") || strings.HasPrefix(line, "|---") {
+				continue
+			}
+			cols := strings.Split(line, "|")
+			if len(cols) < 3 {
+				continue
+			}
+			roleType := strings.TrimSpace(cols[1])
+			for _, part := range strings.Split(cols[2], "[✅") {
+				label, afterBracket, found := strings.Cut(part, "](")
+				if !found {
+					continue
+				}
+				link, _, hasEnd := strings.Cut(afterBracket, ")")
+				if !hasEnd || link == "" {
+					continue
+				}
+				role := roleType + " Intern"
+				if lbl := strings.TrimSpace(label); lbl != "" {
+					role += " - " + lbl
+				}
+				jobs = append(jobs, JobListing{
+					Company:  company,
+					Role:     role,
+					Location: location,
+					Link:     strings.TrimSpace(link),
+					Age:      "N/A",
+					NewGrad:  false,
+					Category: "Quant",
+				})
+			}
+		}
+	}
+	return jobs
+}
