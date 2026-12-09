@@ -157,10 +157,6 @@ func main() {
 	seen := loadSeen("seen.json")
 	nextSeen := make(map[string]int64)
 	now := time.Now().Unix()
-	estLoc, err := time.LoadLocation("America/New_York")
-	if err != nil {
-		estLoc = time.FixedZone("EST", -5*3600)
-	}
 
 	uniqueJobs := keepLiveJobs(deduplicateJobs(internshipJobs))
 	applyFirstSeen(uniqueJobs, seen, nextSeen, now)
@@ -178,8 +174,8 @@ func main() {
 	badges.WriteString(fmt.Sprintf(" ![Unique Listings](https://img.shields.io/badge/Unique_Listings-%d-brightgreen?style=for-the-badge&logo=briefcase)", len(uniqueJobs)))
 	badges.WriteString(fmt.Sprintf(" ![Companies](https://img.shields.io/badge/Companies-%d-blue?style=for-the-badge&logo=building) ", uniqueCompanyCount))
 
-	writeTrackFiles(uniqueJobs, "internships", "README.md", "Internships", estLoc)
-	internshipMarkdown := renderMainMarkdown(uniqueJobs, false, estLoc)
+	writeTrackFiles(uniqueJobs, "internships", "README.md", "Internships")
+	internshipMarkdown := renderMainMarkdown(uniqueJobs, false)
 
 	content, _ := os.ReadFile("../README.md")
 	updatedReadme := string(content)
@@ -205,8 +201,8 @@ func main() {
 	applyFirstSeen(uniqueNewGradJobs, seen, nextSeen, now)
 	slices.SortFunc(uniqueNewGradJobs, compareJobListings)
 
-	writeTrackFiles(uniqueNewGradJobs, "newgrad", "NEWGRAD.md", "New Grad Roles", estLoc)
-	newGradMarkdown := renderMainMarkdown(uniqueNewGradJobs, true, estLoc)
+	writeTrackFiles(uniqueNewGradJobs, "newgrad", "NEWGRAD.md", "New Grad Roles")
+	newGradMarkdown := renderMainMarkdown(uniqueNewGradJobs, true)
 
 	newGradContent, _ := os.ReadFile("../NEWGRAD.md")
 	updatedNewGrad := string(newGradContent)
@@ -233,7 +229,7 @@ var coreTracks = []categoryTrack{
 	{key: "Data", title: "Data Science & Analytics", filename: "DATA.md"},
 }
 
-func writeTrackFiles(jobs []JobListing, subfolder, parentDoc, label string, estLoc *time.Location) {
+func writeTrackFiles(jobs []JobListing, subfolder, parentDoc, label string) {
 	os.MkdirAll("../tracks/"+subfolder, 0755)
 
 	categoryMap := make(map[string][]JobListing)
@@ -269,14 +265,14 @@ func writeTrackFiles(jobs []JobListing, subfolder, parentDoc, label string, estL
 			}
 
 			roleLink := fmt.Sprintf("[%s](%s)", job.Role, job.Link)
-			sb.WriteString(fmt.Sprintf("| %s | %s | %s | %s |\n", job.Company, roleLink, job.Location, formatAge(job, estLoc)))
+			sb.WriteString(fmt.Sprintf("| %s | %s | %s | %s |\n", job.Company, roleLink, job.Location, job.Age))
 		}
 
 		os.WriteFile(fmt.Sprintf("../tracks/%s/%s", subfolder, track.filename), []byte(sb.String()), 0644)
 	}
 }
 
-func renderMainMarkdown(jobs []JobListing, isNewGrad bool, estLoc *time.Location) string {
+func renderMainMarkdown(jobs []JobListing, isNewGrad bool) string {
 	categoryMap := make(map[string][]JobListing)
 	for _, job := range jobs {
 		categoryMap[job.Category] = append(categoryMap[job.Category], job)
@@ -323,7 +319,7 @@ func renderMainMarkdown(jobs []JobListing, isNewGrad bool, estLoc *time.Location
 		}
 
 		roleLink := fmt.Sprintf("[%s](%s)", job.Role, job.Link)
-		sb.WriteString(fmt.Sprintf("| %s | %s | %s | %s |\n", job.Company, roleLink, job.Location, formatAge(job, estLoc)))
+		sb.WriteString(fmt.Sprintf("| %s | %s | %s | %s |\n", job.Company, roleLink, job.Location, job.Age))
 	}
 
 	return sb.String()

@@ -61,13 +61,6 @@ func applyFirstSeen(jobs []JobListing, seen, nextSeen map[string]int64, now int6
 	}
 }
 
-func formatAge(job JobListing, loc *time.Location) string {
-	if job.Age == "0d" && job.FirstSeen > 0 {
-		return fmt.Sprintf("0d (%s)", time.Unix(job.FirstSeen, 0).In(loc).Format("3:04 PM EST"))
-	}
-	return job.Age
-}
-
 func cleanHTML(val string) string {
 	val = strings.ReplaceAll(val, "<br>", " ")
 	val = strings.ReplaceAll(val, "<br/>", " ")
