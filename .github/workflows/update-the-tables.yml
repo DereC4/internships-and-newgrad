@@ -3,6 +3,8 @@ name: Update the tables
 on:
   schedule:
     - cron: '6,37 * * * *'
+  watch:
+    types: [started]
   workflow_dispatch:   
 
 jobs:
@@ -27,6 +29,12 @@ jobs:
           working-directory: ./go
           run: go run .
 
+        - name: Update Star History
+          uses: narayann7/star-history-action@v1
+          with:
+            repos: ${{ github.repository }}
+            output-dir: _static/star-history
+
           # Only commit and push if there are actual changes to avoid failing the job
           # merge the old ones so we dont clutter the logs
         - name: Commit and push
@@ -35,6 +43,10 @@ jobs:
             git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
             git pull --rebase --autostash
+
+            if [ "$(git log -1 --pretty=%s)" = "chore: update star history [skip ci]" ]; then
+              git reset --soft HEAD~1
+            fi
 
             git add -A
 
