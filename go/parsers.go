@@ -328,7 +328,7 @@ func parseZapply(rawMarkdown string, isNewGrad bool) []JobListing {
 			continue
 		}
 
-		if strings.Contains(sec, "Other Internships") || strings.Contains(sec, "Business & Operations") {
+		if strings.Contains(sec, "Other Internships") || strings.Contains(sec, "Other Jobs") || strings.Contains(sec, "Business & Operations") {
 			continue
 		}
 
