@@ -53,6 +53,7 @@ func main() {
 		"https://raw.githubusercontent.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/refs/heads/main/README.md",
 		"https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/refs/heads/dev/README.md",
 		"https://raw.githubusercontent.com/zapplyjobs/New-Grad-Software-Engineering-Jobs-2027/refs/heads/main/README.md",
+		"https://raw.githubusercontent.com/zapplyjobs/New-Grad-Jobs-2027/refs/heads/main/README.md",
 		"https://raw.githubusercontent.com/northwesternfintech/2027QuantInternships/refs/heads/main/README.md",
 	}
 
