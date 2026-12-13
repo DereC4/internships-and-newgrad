@@ -30,6 +30,7 @@ jobs:
           run: go run .
 
         - name: Update Star History
+          continue-on-error: true
           uses: narayann7/star-history-action@v1
           with:
             repos: ${{ github.repository }}
